@@ -1,9 +1,16 @@
 # Registro por rede
 
-Atualizado 10/12 13:17. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **40** (2 por dia → ~20 dias)
+Atualizado 12/12 12:30. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **47** (2 por dia → ~24 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn |
 |---|---|---|---|---|
+| 2026-12-11-20 Carrossel: Lance alto é rasgar dinheiro | carrossel | [2026-12-12](https://www.instagram.com/p/Dg2oTp5DNJU/) | —   | —   |
+| 2026-12-11-16 Lance alto é rasgar dinheiro | reel | [2026-12-11](https://www.instagram.com/reel/Dg0gmbeBXzd/) | —   | —   |
+| 2026-12-11-13 Oferta numero [950000] | imagem | [2026-12-11](https://www.instagram.com/p/Dg0DpDFDGke/) | —   | —   |
+| 2026-12-11-11 Estático: Lance fidelidade | imagem | [2026-12-11](https://www.instagram.com/p/Dgz47AfjJNH/) | —   | —   |
+| 2026-12-11-06 Lance fidelidade | reel | [2026-12-11](https://www.instagram.com/reel/DgzW4veNgIP/) | —   | —   |
+| 2026-12-10-20 Carrossel: Lance fixo | carrossel | [2026-12-10](https://www.instagram.com/p/DgySXqYjHVb/) | —   | —   |
+| 2026-12-10-16 Lance fixo | reel | [2026-12-10](https://www.instagram.com/reel/Dgx2y1qMKXy/) | —   | —   |
 | 2026-12-10-13 Oferta detalhe [650000] | imagem | [2026-12-10](https://www.instagram.com/p/Dgxe8OiD1Y3/) | —   | —   |
 | 2026-12-10-11 Carrossel: Lance não é custo | carrossel | [2026-12-10](https://www.instagram.com/p/DgxUnkQCZLm/) | —   | —   |
 | 2026-12-09-06 Taxa não é juros | reel | [2026-12-09](https://www.instagram.com/reel/DguNVVyK-PY/) | —   | —   |

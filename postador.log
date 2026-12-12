@@ -891,3 +891,7 @@
 2026-12-11 17:53:38 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Av8XfuQn5SjtHPX2Nx51vg1"}}); tentando de novo em 120 s
 2026-12-11 17:56:14 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AYKe3i0lH1EwEcaiKbQXdQ7"}}); tentando de novo em 120 s
 2026-12-11 17:59:11 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AhHlEMOTMqLigfHIQYOPwGS"}}); tentando de novo em 120 s
+2026-12-12 12:29:57 publicando 2026-12-11-20 (carrossel)
+2026-12-12 12:30:39 ok 2026-12-11-20 -> https://www.instagram.com/p/Dg2oTp5DNJU/
+2026-12-12 12:30:39 facebook 2026-12-11-20 (carrossel)
+2026-12-12 12:30:49 ok FB 2026-12-11-20 -> https://www.facebook.com/164943927543787_2221757385387760
