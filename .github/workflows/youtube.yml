@@ -3,8 +3,8 @@ name: Enviar aula ao YouTube
 on:
   workflow_dispatch:
     inputs:
-      rascunho:
-        description: 'Nome do rascunho de release que tem o vídeo anexado'
+      envio:
+        description: 'Ramo com a aula cifrada (envio/NOME), feito por youtube/empacota.py'
         required: false
         default: ''
       codigo:
@@ -41,29 +41,36 @@ jobs:
             !/videos/
             !/slides/
 
+      - name: Baixar a aula cifrada
+        if: ${{ inputs.codigo == '' && startsWith(inputs.envio, 'envio/') }}
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.envio }}
+          path: _pacote
+          fetch-depth: 1
+
       - name: Enviar
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          GH_TOKEN: ${{ github.token }}
           CODIGO: ${{ inputs.codigo }}
-          RASCUNHO: ${{ inputs.rascunho }}
+          ENVIO: ${{ inputs.envio }}
           PYTHONUNBUFFERED: "1"
         run: |
           if [ -n "$CODIGO" ]; then
             python3 youtube/envio.py --autoriza "$CODIGO"
-          elif [ -n "$RASCUNHO" ]; then
-            python3 youtube/envio.py --envia "$RASCUNHO"
+          elif [ -n "$ENVIO" ]; then
+            python3 youtube/envio.py --envia "$ENVIO" _pacote
           else
-            echo "Nada a fazer: informe o rascunho ou o código."
+            echo "Nada a fazer: informe o ramo envio/NOME ou o código."
           fi
 
-      - name: Salvar token
+      - name: Salvar token e chave
         if: ${{ inputs.codigo != '' }}
         run: |
           git config user.name "postador"
           git config user.email "postador@users.noreply.github.com"
-          git add tokens/youtube.enc
+          git add tokens/youtube.enc tokens/youtube_chave.enc youtube/chave_publica.pem
           if ! git diff --cached --quiet; then
             git commit -m "youtube: autorização"
             git pull --rebase origin main && git push origin HEAD:main

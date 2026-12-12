@@ -4,32 +4,27 @@
 Nada secreto fica neste repositório público:
   - YT_CLIENT_ID e YT_CLIENT_SECRET ficam nos secrets do GitHub;
   - o refresh token fica cifrado (com o client secret) em tokens/youtube.enc;
-  - o vídeo chega como anexo de um RASCUNHO de release (rascunho só é visível para quem tem acesso
-    de escrita ao repositório) e é apagado depois do envio;
-  - o link do vídeo não vai para o log público: fica no texto do próprio rascunho.
+  - o vídeo chega CIFRADO num ramo envio/NOME (feito por youtube/empacota.py com a chave pública
+    youtube/chave_publica.pem); só esta rotina tem a chave privada (cifrada com o client secret em
+    tokens/youtube_chave.enc), então ninguém que veja o repositório consegue assistir;
+  - o resultado (link) volta cifrado para quem empacotou, no mesmo ramo; o log público não mostra o link.
 
 Uso (pelo workflow "Enviar aula ao YouTube"):
   python3 youtube/envio.py --autoriza CODIGO     # uma vez: troca o código da tela do Google pelo token
-  python3 youtube/envio.py --envia NOME_DO_RASCUNHO
+  python3 youtube/envio.py --envia envio/NOME PASTA_DO_RAMO
 
-Texto do rascunho (JSON): {"titulo": "...", "descricao": "...", "privacidade": "unlisted"}
+Dentro do pacote vai meta.json: {"titulo": "...", "descricao": "...", "privacidade": "unlisted"}
 Privacidade aceita: unlisted (padrão) ou private. Nunca público por aqui.
 """
-import json, os, subprocess, sys, time, urllib.parse
+import glob, json, os, shutil, subprocess, sys, tarfile, tempfile, time, urllib.parse
 import requests
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ENC = os.path.join(BASE, 'tokens', 'youtube.enc')
+CHAVE_ENC = os.path.join(BASE, 'tokens', 'youtube_chave.enc')
+CHAVE_PUB = os.path.join(BASE, 'youtube', 'chave_publica.pem')
 REDIRECT = 'http://localhost'
-REPO = os.environ.get('GITHUB_REPOSITORY', 'leoscaldini-posts/postador')
-GH = 'https://api.github.com'
 PEDACO = 16 * 1024 * 1024
-
-
-def gh_headers(extra=None):
-    h = {'Authorization': f"Bearer {os.environ['GH_TOKEN']}", 'Accept': 'application/vnd.github+json'}
-    h.update(extra or {})
-    return h
 
 
 def _openssl(dados, decifra=False):
@@ -61,6 +56,50 @@ def autoriza(codigo):
     open(ENC, 'w').write(_openssl(json.dumps({'refresh_token': r['refresh_token'],
                                               'em': time.strftime('%Y-%m-%dT%H:%M:%S%z')})))
     print('YouTube autorizado. Token guardado cifrado.')
+    garante_chaves()
+
+
+def garante_chaves():
+    """Cria (uma vez) o par de chaves que protege os vídeos no caminho até aqui."""
+    if os.path.exists(CHAVE_ENC) and os.path.exists(CHAVE_PUB):
+        return
+    os.makedirs(os.path.dirname(CHAVE_ENC), exist_ok=True)
+    d = tempfile.mkdtemp()
+    priv = os.path.join(d, 'priv.pem')
+    subprocess.run(['openssl', 'genpkey', '-algorithm', 'RSA', '-pkeyopt', 'rsa_keygen_bits:4096', '-out', priv],
+                   check=True, capture_output=True)
+    subprocess.run(['openssl', 'pkey', '-in', priv, '-pubout', '-out', CHAVE_PUB], check=True, capture_output=True)
+    open(CHAVE_ENC, 'w').write(_openssl(open(priv).read()))
+    shutil.rmtree(d)
+    print('Chave dos vídeos criada.')
+
+
+def _decifra_pacote(dir_pacote, priv_pem, saida):
+    """chave.enc (RSA-OAEP) abre a chave do AES; partes .partNNN juntas = tar cifrado."""
+    chave = os.path.join(dir_pacote, '_chave.bin')
+    subprocess.run(['openssl', 'pkeyutl', '-decrypt', '-inkey', priv_pem, '-pkeyopt', 'rsa_padding_mode:oaep',
+                    '-in', os.path.join(dir_pacote, 'chave.enc'), '-out', chave], check=True, capture_output=True)
+    cifrado = os.path.join(dir_pacote, '_tudo.enc')
+    with open(cifrado, 'wb') as out:
+        for parte in sorted(glob.glob(os.path.join(dir_pacote, 'pacote.part*'))):
+            with open(parte, 'rb') as f:
+                shutil.copyfileobj(f, out)
+    subprocess.run(['openssl', 'enc', '-d', '-aes-256-cbc', '-pbkdf2', '-pass', f'file:{chave}',
+                    '-in', cifrado, '-out', saida], check=True, capture_output=True)
+    os.remove(chave)
+    os.remove(cifrado)
+
+
+def _cifra_para(pub_pem, dados, destino_dir):
+    """Cifra dados (bytes) para quem tem a chave privada de pub_pem: resultado.enc + resultado.chave."""
+    chave = os.urandom(32).hex()
+    kf = os.path.join(destino_dir, '_k')
+    open(kf, 'w').write(chave)
+    subprocess.run(['openssl', 'pkeyutl', '-encrypt', '-pubin', '-inkey', pub_pem, '-pkeyopt', 'rsa_padding_mode:oaep',
+                    '-in', kf, '-out', os.path.join(destino_dir, 'resultado.chave')], check=True, capture_output=True)
+    subprocess.run(['openssl', 'enc', '-aes-256-cbc', '-pbkdf2', '-salt', '-pass', f'file:{kf}',
+                    '-out', os.path.join(destino_dir, 'resultado.enc')], input=dados, check=True, capture_output=True)
+    os.remove(kf)
 
 
 def token():
@@ -124,51 +163,70 @@ def sobe_video(arquivo, meta):
             feito = int(faixa.split('-')[1]) + 1 if faixa else 0
 
 
-def envia(nome):
-    rels = requests.get(f'{GH}/repos/{REPO}/releases?per_page=100', headers=gh_headers(), timeout=60).json()
-    rel = next((r for r in rels if r.get('draft') and (r.get('name') == nome or r.get('tag_name') == nome)), None)
-    if not rel:
-        sys.exit(f'Rascunho "{nome}" não encontrado.')
-    try:
-        meta = json.loads(rel.get('body') or '{}')
-    except json.JSONDecodeError:
-        sys.exit('Texto do rascunho não é JSON válido.')
-    if meta.get('resultado'):
-        print('Esse rascunho já foi enviado antes; nada a fazer.')
+def _git(*args, cwd=None):
+    return subprocess.run(['git', *args], cwd=cwd, check=True, capture_output=True, text=True).stdout
+
+
+def envia(ramo, pac):
+    """pac = pasta onde o workflow já baixou o ramo envio/NOME (com permissão de push)."""
+    if not ramo.startswith('envio/'):
+        sys.exit('O ramo precisa começar com envio/.')
+    _cliente()
+    if not os.path.exists(CHAVE_ENC):
+        sys.exit('Chave dos vídeos ainda não existe (autorize primeiro).')
+    trab = tempfile.mkdtemp()
+    if os.path.exists(os.path.join(pac, 'resultado.enc')):
+        print('Esse pacote já foi enviado antes; nada a fazer.')
         return
-    videos = [a for a in rel.get('assets', []) if a['name'].lower().endswith(('.mp4', '.mov', '.m4v', '.mkv', '.webm'))]
+    priv = os.path.join(trab, 'priv.pem')
+    open(priv, 'w').write(_openssl(open(CHAVE_ENC).read(), decifra=True))
+    tar = os.path.join(trab, 'pacote.tar')
+    _decifra_pacote(pac, priv, tar)
+    os.remove(priv)
+    conteudo = os.path.join(trab, 'conteudo')
+    with tarfile.open(tar) as t:
+        for m in t.getmembers():
+            if not m.isfile() or '/' in m.name or m.name.startswith('.'):
+                sys.exit('Pacote com conteúdo inesperado.')
+        t.extractall(conteudo)
+    os.remove(tar)
+    meta = json.load(open(os.path.join(conteudo, 'meta.json')))
+    videos = [f for f in os.listdir(conteudo) if f.lower().endswith(('.mp4', '.mov', '.m4v', '.mkv', '.webm'))]
     if not videos:
-        sys.exit('Rascunho sem vídeo anexado.')
-    a = videos[0]
-    destino = f"/tmp/{a['name']}"
-    with requests.get(a['url'], headers=gh_headers({'Accept': 'application/octet-stream'}), stream=True, timeout=900) as d:
-        d.raise_for_status()
-        with open(destino, 'wb') as f:
-            for bloco in d.iter_content(1024 * 1024):
-                f.write(bloco)
-    print(f"Vídeo baixado ({os.path.getsize(destino) // 1024 // 1024} MB). Enviando ao YouTube...", flush=True)
+        sys.exit('Pacote sem vídeo.')
+    video = os.path.join(conteudo, videos[0])
+    print(f"Vídeo aberto ({os.path.getsize(video) // 1024 // 1024} MB). Enviando ao YouTube...", flush=True)
     try:
-        v, priv = sobe_video(destino, meta)
-        meta['resultado'] = {'ok': True, 'id': v['id'], 'link': f"https://youtu.be/{v['id']}",
-                             'canal': v['snippet'].get('channelTitle'), 'privacidade_pedida': priv,
-                             'privacidade_no_youtube': v['status'].get('privacyStatus'),
-                             'em': time.strftime('%Y-%m-%dT%H:%M:%S%z')}
-        print('Enviado ao YouTube. Resultado guardado no rascunho.')
+        v, priv_pedida = sobe_video(video, meta)
+        res = {'ok': True, 'id': v['id'], 'link': f"https://youtu.be/{v['id']}",
+               'canal': v['snippet'].get('channelTitle'), 'titulo': v['snippet'].get('title'),
+               'privacidade_pedida': priv_pedida,
+               'privacidade_no_youtube': v['status'].get('privacyStatus'),
+               'em': time.strftime('%Y-%m-%dT%H:%M:%S%z')}
+        print('Enviado ao YouTube. Resultado devolvido cifrado no ramo.')
     except Exception as e:  # noqa
-        meta['resultado'] = {'ok': False, 'erro': str(e)[:500], 'em': time.strftime('%Y-%m-%dT%H:%M:%S%z')}
-        print('Falhou; detalhe guardado no rascunho.')
-    requests.patch(f"{GH}/repos/{REPO}/releases/{rel['id']}", headers=gh_headers(), timeout=60,
-                   json={'body': json.dumps(meta, ensure_ascii=False, indent=1)})
-    if meta['resultado']['ok']:
-        requests.delete(f"{GH}/repos/{REPO}/releases/assets/{a['id']}", headers=gh_headers(), timeout=60)
-    else:
+        res = {'ok': False, 'erro': str(e)[:800], 'em': time.strftime('%Y-%m-%dT%H:%M:%S%z')}
+        print('Falhou; detalhe devolvido cifrado no ramo.')
+    # troca o conteúdo do ramo pelo resultado cifrado (o vídeo cifrado sai do ramo)
+    resp_pub = os.path.join(conteudo, 'resposta.pem')
+    for f in os.listdir(pac):
+        if f != '.git':
+            os.remove(os.path.join(pac, f))
+    _cifra_para(resp_pub, json.dumps(res, ensure_ascii=False).encode(), pac)
+    _git('checkout', '--quiet', '--orphan', 'resultado', cwd=pac)
+    _git('add', '-A', cwd=pac)
+    _git('-c', 'user.name=postador', '-c', 'user.email=postador@users.noreply.github.com',
+         'commit', '--quiet', '-m', 'youtube: resultado', cwd=pac)
+    _git('push', '--quiet', '--force', 'origin', f'HEAD:refs/heads/{ramo}', cwd=pac)
+    shutil.rmtree(trab)
+    if not res['ok']:
         sys.exit(1)
 
 
 if __name__ == '__main__':
     if len(sys.argv) == 3 and sys.argv[1] == '--autoriza':
         autoriza(sys.argv[2])
-    elif len(sys.argv) == 3 and sys.argv[1] == '--envia':
-        envia(sys.argv[2])
+    elif len(sys.argv) == 4 and sys.argv[1] == '--envia':
+        envia(sys.argv[2], os.path.abspath(sys.argv[3]))
     else:
         sys.exit(__doc__)
