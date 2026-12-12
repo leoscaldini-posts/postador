@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 12/12 16:40. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **49** (2 por dia → ~25 dias)
+Atualizado 12/12 18:33. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **50** (2 por dia → ~25 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn |
 |---|---|---|---|---|
+| 2026-12-12-13 Oferta detalhe [700000] | imagem | [2026-12-12](https://www.instagram.com/p/Dg3RzHNDMe6/) | —   | —   |
 | 2026-12-12-11 Estático: Escolha pela demanda, não pelo | imagem | [2026-12-12](https://www.instagram.com/p/Dg3E3Gvl_bJ/) | —   | —   |
 | 2026-12-12-06 Imóvel bonito pode dar prejuízo | reel | [2026-12-12](https://www.instagram.com/reel/Dg214I7MyML/) | —   | —   |
 | 2026-12-11-20 Carrossel: Lance alto é rasgar dinheiro | carrossel | [2026-12-12](https://www.instagram.com/p/Dg2oTp5DNJU/) | —   | —   |
