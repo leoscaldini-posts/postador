@@ -1,0 +1,48 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER AIRBNB DE R$ 600 MIL",
+   "titulo": "Turismo não é só praia",
+   "sub": "A cidade turística de trabalho"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "O que é",
+   "titulo": "Turística de trabalho",
+   "texto": [
+    "Não é cidade de lazer, não tem praia.",
+    "Mas recebe **muita gente** por outros motivos."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Exemplo",
+   "titulo": "Evento lota a cidade",
+   "texto": [
+    "Um evento grande traz gente do Brasil inteiro.",
+    "Os hotéis da cidade **não comportam**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "Resultado",
+   "titulo": "Prédio só pra Airbnb",
+   "texto": [
+    "Já tem prédio sendo construído **só pra Airbnb**.",
+    "E a cidade ainda é polo por outros motivos, como CTA e ITA."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Olha a demanda, não a paisagem",
+   "texto": [
+    "Onde tem gente chegando, tem Airbnb crescendo."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

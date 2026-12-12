@@ -1,0 +1,48 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER INVESTIR R$ 1 MILHÃO",
+   "titulo": "A bola da vez é kitnet",
+   "sub": "Surfa essa onda"
+  },
+  {
+   "tipo": "topico",
+   "kicker": "Por quê",
+   "titulo": "Entra no fluxo",
+   "texto": [
+    "A situação econômica do país vai continuar assim **por muitos anos**.",
+    "E o imóvel **não perde valor**."
+   ]
+  },
+  {
+   "tipo": "lista",
+   "badge": "1",
+   "kicker": "Caminho 1",
+   "titulo": "Kitnet convencional",
+   "itens": [
+    "Compra um terreno",
+    "Constrói as kitnets",
+    "Aluga normal ou por temporada"
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Caminho 2",
+   "titulo": "Baixo padrão no leilão",
+   "texto": [
+    "Arremata apartamento de **baixo padrão**.",
+    "Pra locação, **não vai de alto padrão**."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Surfa essa onda",
+   "texto": [
+    "Kitnet é o que eu recomendo agora."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

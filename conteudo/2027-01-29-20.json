@@ -1,0 +1,53 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER IMÓVEL DE R$ 500 MIL",
+   "titulo": "3 perguntas **antes de comprar**",
+   "sub": "E as minhas respostas diretas"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Pergunta 1",
+   "titulo": "Alto ou baixo padrão?",
+   "texto": [
+    "Se for pra aluguel: **baixo padrão**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Pergunta 2",
+   "titulo": "Apartamento ou casa?",
+   "texto": [
+    "Pra locação, eu prefiro sempre **apartamento**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "Pergunta 3",
+   "titulo": "Comercial ou residencial?",
+   "texto": [
+    "O foco aqui é o **residencial**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "kicker": "Bônus",
+   "titulo": "E o formato?",
+   "texto": [
+    "**Kitnet.** Acho muito mais interessante porque cabe em qualquer lugar."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "O imóvel certo **se paga sozinho**",
+   "texto": [
+    "Escolhe com esse filtro antes de comprar."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

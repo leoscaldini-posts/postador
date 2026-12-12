@@ -1,0 +1,62 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE GANHA R$ 5.600 POR MÊS",
+   "titulo": "**3x** mais barato por ano",
+   "sub": "Consórcio x financiamento"
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "Custo por ano",
+   "titulo": "A diferença é enorme",
+   "colunas": [
+    {
+     "rotulo": "Consórcio",
+     "valor": "4,55%",
+     "nota": "ao ano, já com correção do INCC",
+     "destaque": true
+    },
+    {
+     "rotulo": "Financiamento",
+     "valor": "14%",
+     "nota": "ao ano"
+    }
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Só a taxa do consórcio",
+   "numero": "1,7%",
+   "texto": [
+    "Ao ano. Com as correções do INCC vai pra **4,55%**."
+   ]
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "Renda mínima",
+   "titulo": "Cabe no seu bolso",
+   "colunas": [
+    {
+     "rotulo": "Consórcio",
+     "valor": "R$ 5.600",
+     "nota": "de renda mínima",
+     "destaque": true
+    },
+    {
+     "rotulo": "Financiamento",
+     "valor": "R$ 17.800",
+     "nota": "de renda mínima"
+    }
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "3 vezes menor",
+   "texto": [
+    "Mesmo com as correções, o consórcio custa **um terço** do financiamento."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

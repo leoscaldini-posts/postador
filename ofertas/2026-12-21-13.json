@@ -1,0 +1,15 @@
+{
+ "kicker": "Você que quer imóvel de R$ 750 mil...",
+ "titulo": [
+  "Qual crédito",
+  "faz *sentido*",
+  "pra você?"
+ ],
+ "sub": "Imóvel pra morar ou pra alugar. *Sem entrada e sem taxa de adesão.*",
+ "modelo": "tabela",
+ "creditos": [
+  500000,
+  650000,
+  800000
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE TEM R$ 600 MIL PRA ALUGAR",
+   "titulo": "Casa é caixinha de surpresa",
+   "colunas": [
+    {
+     "rotulo": "Apartamento",
+     "valor": "Previsível",
+     "nota": "construção padronizada, menos surpresa",
+     "destaque": true
+    },
+    {
+     "rotulo": "Casa",
+     "valor": "Surpresa",
+     "nota": "teto, infiltração, piso de taco que estufa"
+    }
+   ],
+   "texto": [
+    "Pra alugar, **apartamento é mais previsível**."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE QUER ARREMATAR R$ 800 MIL",
+   "titulo": "Judicial ou extrajudicial?",
+   "colunas": [
+    {
+     "rotulo": "Extrajudicial",
+     "valor": "Banco",
+     "nota": "não pagamento; tende a ser mais simples",
+     "destaque": true
+    },
+    {
+     "rotulo": "Judicial",
+     "valor": "Processo",
+     "nota": "o juiz manda pro leilão, ex: trabalhista"
+    }
+   ],
+   "texto": [
+    "Dá pra arrematar nos dois usando o **consórcio da Ademicon**."
+   ]
+  }
+ ]
+}

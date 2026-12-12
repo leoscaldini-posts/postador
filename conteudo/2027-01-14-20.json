@@ -1,0 +1,57 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER IMÓVEL DE R$ 500 MIL",
+   "titulo": "Consórcio é só **a taxinha**?",
+   "sub": "O custo real, sem esconder nada"
+  },
+  {
+   "tipo": "topico",
+   "kicker": "Mito",
+   "titulo": "Você só paga a taxa",
+   "texto": [
+    "É o que o pessoal fala por aí.",
+    "Mas tem que ser **transparente**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "kicker": "Verdade",
+   "titulo": "Tem taxa e correções",
+   "texto": [
+    "Taxa de administração **mais** as correções.",
+    "No consórcio de R$ 500 mil, o custo final é **R$ 922 mil**."
+   ]
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "Mesmo com tudo isso",
+   "titulo": "Ainda sai muito menos",
+   "colunas": [
+    {
+     "rotulo": "Consórcio",
+     "valor": "R$ 922 mil",
+     "nota": "com taxa e correções",
+     "destaque": true
+    },
+    {
+     "rotulo": "Price",
+     "valor": "R$ 2,13 mi",
+     "nota": "financiamento"
+    }
+   ],
+   "texto": [
+    "Na SAC, **R$ 1,5 milhão**."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Não é de se jogar fora",
+   "texto": [
+    "É a diferença que paga uma **viagem pelo mundo** ou a faculdade dos filhos."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

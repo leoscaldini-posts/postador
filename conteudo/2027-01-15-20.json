@@ -1,0 +1,45 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE VAI FINANCIAR R$ 500 MIL",
+   "titulo": "A regra que **encolhe** o seu imóvel",
+   "sub": "Quando a taxa sobe, você perde"
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Limite da parcela",
+   "numero": "30%",
+   "texto": [
+    "A parcela do financiamento **não pode passar** disso da sua renda."
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Reação em cadeia",
+   "titulo": "Quando a taxa sobe",
+   "itens": [
+    "A parcela fica mais cara",
+    "Você aprova **menos crédito**",
+    "Conquista um **patrimônio menor**"
+   ]
+  },
+  {
+   "tipo": "topico",
+   "kicker": "E antes disso",
+   "titulo": "A barreira da entrada",
+   "texto": [
+    "20% de entrada: **R$ 100 mil** nesse exemplo.",
+    "A maioria não tem isso na conta."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Custo absurdamente maior",
+   "texto": [
+    "Parcela alta, entrada alta e **custo total muito maior**. Vale pensar duas vezes."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

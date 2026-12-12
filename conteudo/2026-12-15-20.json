@@ -1,0 +1,45 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE TEM R$ 800 MIL PRA INVESTIR",
+   "titulo": "Residencial ou comercial?",
+   "sub": "O que pesa na hora de escolher"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Ponto positivo",
+   "titulo": "Comercial é mais bem cuidado",
+   "texto": [
+    "O inquilino recebe clientes ali, então **cuida do ponto**.",
+    "Mantém pintado e conservado, mais do que num residencial."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Mas atenção",
+   "titulo": "Exige demanda de verdade",
+   "texto": [
+    "O comercial só funciona numa região com **demanda real**."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Aluguel do comercial",
+   "numero": "0,4 a 0,6%",
+   "texto": [
+    "Bem parecido com o residencial comum."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "O foco é o residencial",
+   "texto": [
+    "A demanda do residencial é **bem mais alta**."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

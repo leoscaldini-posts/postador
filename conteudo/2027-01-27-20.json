@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER AIRBNB DE R$ 600 MIL",
+   "titulo": "Cidade turística de **lazer x trabalho**"
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "Dois tipos de demanda",
+   "titulo": "Não precisa ter praia",
+   "colunas": [
+    {
+     "rotulo": "Lazer",
+     "valor": "Passeio",
+     "nota": "Campos do Jordão, Ubatuba, Caraguá"
+    },
+    {
+     "rotulo": "Trabalho",
+     "valor": "Eventos",
+     "nota": "e polos como CTA e ITA",
+     "destaque": true
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Checklist",
+   "titulo": "Sinais de turismo de trabalho",
+   "itens": [
+    "Eventos que trazem gente do **Brasil inteiro**",
+    "Hotéis que **não comportam**",
+    "Prédios construídos **só pra Airbnb**",
+    "Polos como CTA e ITA"
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "O Airbnb segue o fluxo",
+   "texto": [
+    "Onde vem gente de fora, **tem demanda**, com ou sem praia."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

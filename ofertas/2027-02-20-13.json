@@ -1,0 +1,12 @@
+{
+ "kicker": "Você que quer renda de aluguel...",
+ "titulo": [
+  "O *inquilino*",
+  "paga por você"
+ ],
+ "sub": "Compre pra alugar e use o aluguel pra *pagar a parcela*.",
+ "modelo": "detalhe",
+ "creditos": [
+  800000
+ ]
+}

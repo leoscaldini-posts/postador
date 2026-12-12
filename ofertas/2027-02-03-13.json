@@ -1,0 +1,15 @@
+{
+ "kicker": "Você que não tem entrada...",
+ "titulo": [
+  "Escolha o",
+  "*tamanho*",
+  "do seu sonho"
+ ],
+ "sub": "De R$ 500 mil a R$ 1 milhão pra *morar, alugar ou construir*.",
+ "modelo": "tabela",
+ "creditos": [
+  650000,
+  850000,
+  1000000
+ ]
+}

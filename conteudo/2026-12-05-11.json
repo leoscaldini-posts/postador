@@ -1,0 +1,47 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE GANHA R$ 18 MIL POR MÊS",
+   "titulo": "Compre **3 imóveis** em vez de 1",
+   "sub": "Mesma capacidade de pagamento"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "A regra do banco",
+   "titulo": "Parcela até **30% da renda**",
+   "texto": [
+    "A parcela não pode superar 30% da sua renda.",
+    "Parcela de R$ 5.343 exige renda mínima de **R$ 17.813**."
+   ]
+  },
+  {
+   "tipo": "lista",
+   "badge": "2",
+   "kicker": "Imóvel de R$ 500 mil",
+   "titulo": "Renda que você precisa comprovar",
+   "itens": [
+    "SAC: quase R$ 18 mil",
+    "Price: quase R$ 15 mil",
+    "**Consórcio: R$ 5.600**"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "No consórcio",
+   "numero": "1/3",
+   "texto": [
+    "Você precisa de quase **um terço** da renda exigida no financiamento."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Pode pagar R$ 10 mil de parcela?",
+   "texto": [
+    "Não financie um imóvel. **Compra três iguais** e deixa o inquilino pagar pra você."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

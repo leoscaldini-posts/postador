@@ -1,0 +1,42 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER R$ 5.800 POR MÊS",
+   "titulo": "Quem paga **seu imóvel**?",
+   "sub": "A conta dividida"
+  },
+  {
+   "tipo": "numero",
+   "kicker": "O inquilino paga",
+   "numero": "87,5%",
+   "texto": [
+    "Do seu patrimônio."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Você paga",
+   "numero": "12,5%",
+   "texto": [
+    "Você **não paga 100%** do valor do imóvel."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "E ainda sobra",
+   "numero": "R$ 5.800",
+   "texto": [
+    "**Todo mês**."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "O patrimônio é seu",
+   "texto": [
+    "Mas quem paga a maior parte **é o inquilino**."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

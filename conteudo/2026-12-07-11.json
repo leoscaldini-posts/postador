@@ -1,0 +1,45 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE VAI FINANCIAR R$ 500 MIL",
+   "titulo": "**R$ 1,2 milhão** no lixo",
+   "sub": "Em juros de financiamento"
+  },
+  {
+   "tipo": "lista",
+   "badge": "1",
+   "kicker": "Parcela inicial",
+   "titulo": "A diferença é brutal",
+   "itens": [
+    "SAC: R$ 5.343",
+    "Price: R$ 4.436",
+    "**Consórcio: R$ 1.686**"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Economia contra a SAC",
+   "numero": "R$ 600 mil",
+   "texto": [
+    "É o que você deixa de pagar indo pro consórcio."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Economia contra a Price",
+   "numero": "R$ 1,2 mi",
+   "texto": [
+    "Dinheiro pra comprar **mais dois imóveis** pra alugar."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Para de pagar juros",
+   "texto": [
+    "Tem como fazer muita coisa em vez de **jogar dinheiro no lixo** no financiamento."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER ARREMATAR R$ 1 MILHÃO",
+   "titulo": "O problema das 24 horas",
+   "sub": "Por que diziam que não dava"
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Pra pagar o boleto",
+   "numero": "24 horas",
+   "texto": [
+    "Não dá tempo de ir no cartório **alienar o imóvel**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "kicker": "A manobra antiga",
+   "titulo": "ITBI pago duas vezes",
+   "texto": [
+    "Comprava na pessoa física e pagava ITBI.",
+    "Vendia pra jurídica e **pagava de novo**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "kicker": "Resultado",
+   "titulo": "Lucro jogado fora",
+   "texto": [
+    "Seu lucro ia embora em **imposto pro governo**.",
+    "Uma manobra cara."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Hoje tem outro caminho",
+   "texto": [
+    "Segue pra ver como dá pra usar o consórcio no leilão."
+   ],
+   "cta": "Segue pra ver a parte 2"
+  }
+ ]
+}

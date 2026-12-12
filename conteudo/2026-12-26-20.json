@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER R$ 3 MIL DE ALUGUEL",
+   "titulo": "Posicione onde já tem fluxo",
+   "sub": "A lógica da bala na avenida"
+  },
+  {
+   "tipo": "topico",
+   "kicker": "A lógica",
+   "titulo": "Onde tem fluxo, vende",
+   "texto": [
+    "Bala, água, chocolate: **vai vender**.",
+    "Basta estar onde as pessoas já passam."
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Por que o aluguel tem fluxo",
+   "titulo": "A maioria não compra",
+   "itens": [
+    "Comprar imóvel tá caro",
+    "Não tem entrada",
+    "Não aprova financiamento",
+    "Tá endividada ou negativada"
+   ]
+  },
+  {
+   "tipo": "topico",
+   "kicker": "O que fazer",
+   "titulo": "Seu imóvel no meio",
+   "texto": [
+    "Posicione seu ativo **onde já tem gente procurando**."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "A demanda já existe",
+   "texto": [
+    "Você só precisa estar no caminho dela."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

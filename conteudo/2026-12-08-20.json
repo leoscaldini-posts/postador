@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE PAGA R$ 3 MIL DE ALUGUEL",
+   "titulo": "17 anos a menos",
+   "colunas": [
+    {
+     "rotulo": "Consórcio",
+     "valor": "18 anos",
+     "nota": "e o lucro vem já no 1º mês após a contemplação",
+     "destaque": true
+    },
+    {
+     "rotulo": "Financiamento",
+     "valor": "35 anos",
+     "nota": "pagando até o imóvel quitar"
+    }
+   ],
+   "texto": [
+    "Você tá fazendo isso pra **aproveitar em vida**, não como seguro de morte."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "META DE R$ 50 MIL",
+   "titulo": "Começa com **R$ 1 mil**",
+   "sub": "por cota de R$ 300 mil"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "O começo",
+   "titulo": "5 cotas de **R$ 300 mil**",
+   "texto": [
+    "Cerca de R$ 1 mil de parcela cada (R$ 1.011).",
+    "**R$ 1,5 milhão** em crédito pra 5 imóveis."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "O tempo",
+   "titulo": "Em **18 anos**",
+   "texto": [
+    "Cada imóvel pode valer cerca de R$ 650 a 700 mil.",
+    "No Airbnb, uns **R$ 7 mil** de locação cada."
+   ]
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "5 cotas: o que entra x o que sai",
+   "titulo": "Parcela x renda",
+   "colunas": [
+    {
+     "rotulo": "Locação",
+     "valor": "R$ 35 mil",
+     "nota": "por mês, no exemplo",
+     "destaque": true
+    },
+    {
+     "rotulo": "Parcelas",
+     "valor": "R$ 5 mil",
+     "nota": "por mês hoje"
+    }
+   ],
+   "texto": [
+    "Valores do exemplo, não garantia."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "E a meta?",
+   "titulo": "O aporte vai **pro próximo**",
+   "texto": [
+    "Ainda não são os 50 mil.",
+    "Mas conforme um imóvel se paga, o aporte mensal vai pra outro."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "A renda **continua crescendo**",
+   "texto": [
+    "Um imóvel se paga e puxa o próximo."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

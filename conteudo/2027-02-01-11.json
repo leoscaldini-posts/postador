@@ -1,0 +1,50 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER ARREMATAR R$ 700 MIL",
+   "titulo": "Comprar em leilão é **coisa ruim**?",
+   "sub": "Entenda o ciclo do crédito"
+  },
+  {
+   "tipo": "lista",
+   "badge": "1",
+   "kicker": "Como funciona",
+   "titulo": "O ciclo do **leilão**",
+   "itens": [
+    "A pessoa não paga",
+    "O banco toma a garantia",
+    "O imóvel vai pro leilão",
+    "Alguém compra e o banco **recupera o valor**"
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Por que vai a leilão",
+   "titulo": "O banco precisa **vender**",
+   "texto": [
+    "Ele não pode ficar com o imóvel.",
+    "Vende pra recuperar o que emprestou."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "E se não existisse leilão",
+   "titulo": "Sem **financiamento**",
+   "texto": [
+    "O banco não liberaria crédito pra ninguém.",
+    "E as pessoas não teriam habitação."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Não é triste, é **o sistema girando**",
+   "texto": [
+    "Você faz a máquina do mercado financeiro funcionar."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER IMÓVEL DE R$ 1 MILHÃO",
+   "titulo": "Imóvel caro rende mais? **Nem sempre**"
+  },
+  {
+   "tipo": "topico",
+   "kicker": "O mito",
+   "titulo": "Mais caro, mais aluguel",
+   "texto": [
+    "Um imóvel de R$ 1 milhão pediria **R$ 5 mil** de aluguel.",
+    "Parece ótimo. Até você procurar o inquilino."
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "A verdade",
+   "titulo": "O que acontece na prática",
+   "itens": [
+    "Menos gente pode pagar R$ 5 mil",
+    "**82%** das famílias estão endividadas",
+    "Você baixa o aluguel pra conseguir alugar"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Padrão do mercado",
+   "numero": "0,5%",
+   "texto": [
+    "O imóvel caro tende a ficar **abaixo disso** de rentabilidade."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Escolha pelo inquilino",
+   "texto": [
+    "O público que paga **R$ 1 a 3 mil** é muito maior."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

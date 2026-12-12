@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE QUER R$ 2 MIL DE ALUGUEL",
+   "titulo": "Baixo x alto padrão",
+   "colunas": [
+    {
+     "rotulo": "Baixo padrão",
+     "valor": "Maior",
+     "nota": "margem, com pouca vacância",
+     "destaque": true
+    },
+    {
+     "rotulo": "Alto padrão",
+     "valor": "Menor",
+     "nota": "margem, comparado ao baixo"
+    }
+   ],
+   "texto": [
+    "No baixo padrão **tem procura e tem fila**, sem precisar reduzir o preço."
+   ]
+  }
+ ]
+}

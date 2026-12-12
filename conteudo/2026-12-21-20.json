@@ -1,0 +1,38 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE TEM R$ 500 MIL PRA COMPRAR",
+   "titulo": "Ganhe na compra também",
+   "sub": "Não só no aluguel"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Três caminhos",
+   "titulo": "Como comprar",
+   "itens": [
+    "Comprar no normal",
+    "Comprar no leilão",
+    "Construir"
+   ]
+  },
+  {
+   "tipo": "topico",
+   "kicker": "Imóvel pronto",
+   "titulo": "Rápido, mas preço cheio",
+   "texto": [
+    "É rápido e líquido.",
+    "Mas você **perde poder de compra**.",
+    "Paga exatamente o que vale."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Lucro também se faz na compra",
+   "texto": [
+    "Escolha o caminho antes do imóvel."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE QUER R$ 2 MIL DE ALUGUEL",
+   "titulo": "Baixo padrão não fica vago",
+   "colunas": [
+    {
+     "rotulo": "Baixo padrão",
+     "valor": "Fila",
+     "nota": "muita gente procurando aluguel mais barato, sem vacância",
+     "destaque": true
+    },
+    {
+     "rotulo": "Alto padrão",
+     "valor": "Poucos",
+     "nota": "menos gente com renda pra pagar um aluguel alto"
+    }
+   ],
+   "texto": [
+    "O inquilino saiu hoje, **amanhã já tem outro**."
+   ]
+  }
+ ]
+}

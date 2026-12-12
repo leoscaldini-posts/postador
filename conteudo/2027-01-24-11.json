@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE QUER IMÓVEL DE R$ 600 MIL",
+   "titulo": "Você escolhe por quê?",
+   "colunas": [
+    {
+     "rotulo": "Escolha certa",
+     "valor": "Demanda",
+     "nota": "aluguel e baixa vacância",
+     "destaque": true
+    },
+    {
+     "rotulo": "Erro comum",
+     "valor": "Gosto",
+     "nota": "pode dar um baita prejuízo"
+    }
+   ],
+   "texto": [
+    "O imóvel certo é aquele que **se paga sozinho**."
+   ]
+  }
+ ]
+}

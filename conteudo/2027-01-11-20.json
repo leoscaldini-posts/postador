@@ -1,0 +1,61 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE TEM R$ 1 MILHÃO PRA COMPRAR",
+   "titulo": "**33%** de desconto de partida",
+   "sub": "O lucro começa na compra"
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "Com o mesmo R$ 1 milhão",
+   "titulo": "O que você leva",
+   "colunas": [
+    {
+     "rotulo": "Imobiliária",
+     "valor": "R$ 1,1 mi",
+     "nota": "com desconto de R$ 100 mil"
+    },
+    {
+     "rotulo": "Leilão",
+     "valor": "R$ 1,5 mi",
+     "nota": "arrematado por R$ 1 milhão",
+     "destaque": true
+    }
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Desconto no leilão",
+   "numero": "33%",
+   "texto": [
+    "É normal, **padrão no mercado de leilões**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "kicker": "O preço disso",
+   "titulo": "Dominar a parte jurídica",
+   "texto": [
+    "Pra arrematar bem, você precisa entender um pouco da parte **jurídica e burocrática**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "kicker": "A outra opção",
+   "titulo": "Construir",
+   "texto": [
+    "R$ 1 milhão no terreno e na obra pode terminar valendo **cerca de R$ 1,5 milhão**.",
+    "Praticamente o mesmo ganho do leilão."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "A alavanca está **na compra**",
+   "texto": [
+    "Comprar certo e alugar certo: aí o negócio dá muito bom."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

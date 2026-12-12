@@ -1,0 +1,54 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE TEM CARTA DE R$ 500 MIL",
+   "titulo": "**10x mais chance** de contemplar",
+   "sub": "Sem colocar dinheiro do bolso"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Lance fixo",
+   "titulo": "Pago com a própria carta",
+   "texto": [
+    "O lance sai de **um pedaço da própria carta**.",
+    "Você não precisa pôr dinheiro do bolso."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Duas chances",
+   "titulo": "Sorteio + lance fixo",
+   "texto": [
+    "Você concorre no **sorteio normal** com todo mundo.",
+    "E no **lance fixo**, que desempata entre **menos pessoas**."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Com uma cota só",
+   "numero": "10x",
+   "texto": [
+    "mais chance de contemplar do que só no sorteio."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "E com 10 cotas",
+   "numero": "10x",
+   "texto": [
+    "mais chance ainda do que com uma cota só."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Mais estratégia, **mais contemplação**",
+   "texto": [
+    "Lance fixo e várias cotas aceleram tudo."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

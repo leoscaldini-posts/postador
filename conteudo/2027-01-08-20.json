@@ -1,0 +1,72 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER R$ 100 MIL POR MÊS",
+   "titulo": "Pra ganhar **R$ 100 mil** por mês",
+   "sub": "A conta começa pela sua meta"
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "No Airbnb",
+   "titulo": "Um imóvel por temporada",
+   "colunas": [
+    {
+     "rotulo": "Imóvel",
+     "valor": "R$ 1,1 mi",
+     "nota": "alugado por temporada"
+    },
+    {
+     "rotulo": "Renda",
+     "valor": "R$ 11 mil",
+     "nota": "por mês",
+     "destaque": true
+    }
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Pra chegar em R$ 100 mil",
+   "numero": "10",
+   "texto": [
+    "imóveis desses."
+   ]
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "Em 18 anos",
+   "titulo": "O imóvel valoriza",
+   "colunas": [
+    {
+     "rotulo": "Hoje",
+     "valor": "R$ 500 mil",
+     "nota": "valor do imóvel"
+    },
+    {
+     "rotulo": "Em 18 anos",
+     "valor": "R$ 1,2 mi",
+     "nota": "quase isso",
+     "destaque": true
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Sua meta",
+   "titulo": "Eu preciso saber",
+   "itens": [
+    "Quanto você quer **ganhar**",
+    "Quanto quer **deixar de patrimônio**",
+    "Pra quem: filhos, esposa, família"
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Sem meta, **não tem plano**",
+   "texto": [
+    "Define o número e o resto a gente planeja."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

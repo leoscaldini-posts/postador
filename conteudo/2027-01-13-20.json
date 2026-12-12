@@ -1,0 +1,54 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE NÃO TEM R$ 100 MIL",
+   "titulo": "3 medos de quem **nunca fez** consórcio"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Mito 1",
+   "titulo": "\"Preciso juntar a entrada\"",
+   "texto": [
+    "**Verdade:** no consórcio você não precisa daqueles R$ 100 mil de entrada."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Mito 2",
+   "titulo": "\"Vou pagar a vida toda\"",
+   "texto": [
+    "**Verdade:** são 220 meses, contra 420 no financiamento.",
+    "**200 meses a menos.**"
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "Mito 3",
+   "titulo": "\"A parcela vai me esfolar\"",
+   "texto": [
+    "**Verdade:** ela sobe depois da contemplação, mas junto com o valor do imóvel.",
+    "E o aluguel que entra **também sobe**."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Parcela inicial no consórcio",
+   "numero": "R$ 1.686",
+   "texto": [
+    "Contra R$ 5.343 na SAC e R$ 4.436 na Price."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Quem paga é o aluguel",
+   "texto": [
+    "A estrutura é pra você **não colocar um centavo** depois que o imóvel estiver alugado."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

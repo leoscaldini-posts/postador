@@ -1,0 +1,51 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE VAI FINANCIAR R$ 500 MIL",
+   "titulo": "A conta do **financiamento**",
+   "sub": "Passo a passo"
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Passo 1 · Entrada",
+   "numero": "R$ 100 mil",
+   "texto": [
+    "Pelo menos **20%** do valor do imóvel."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Passo 2 · Prazo",
+   "numero": "35 anos",
+   "texto": [
+    "Hoje é 30, 35 anos. **A maioria é 35**."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Passo 3 · Taxa",
+   "numero": "14%",
+   "texto": [
+    "Ao ano. Prazo longo **não deixa barato**."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Resultado na SAC",
+   "numero": "3x",
+   "texto": [
+    "O imóvel de R$ 500 mil sai por **R$ 1,51 milhão**.",
+    "Na Price, R$ 2,13 milhões."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "E nem falei de consórcio",
+   "texto": [
+    "Só entre SAC e Price são **R$ 600 mil** de diferença."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

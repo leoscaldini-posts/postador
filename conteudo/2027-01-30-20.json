@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE TEM R$ 500 MIL PRA COMPRAR",
+   "titulo": "Rápido, mas **preço cheio**",
+   "colunas": [
+    {
+     "rotulo": "Você ganha",
+     "valor": "Rapidez",
+     "nota": "imóvel na hora, rápido e líquido"
+    },
+    {
+     "rotulo": "Você perde",
+     "valor": "Desconto",
+     "nota": "paga exatamente o que ele vale",
+     "destaque": true
+    }
+   ],
+   "texto": [
+    "Leilão e construção são caminhos pra **ganhar na compra**."
+   ]
+  }
+ ]
+}

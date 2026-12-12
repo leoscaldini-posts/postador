@@ -1,0 +1,49 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER R$ 5 MIL COM KITNET",
+   "titulo": "Kitnet dá trabalho?",
+   "sub": "Não, se você fizer do jeito certo"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Mentalidade",
+   "titulo": "Fonte de renda, não negócio",
+   "texto": [
+    "Não é pra você ficar lá.",
+    "Você **contrata alguém** que administra pra você."
+   ]
+  },
+  {
+   "tipo": "lista",
+   "badge": "2",
+   "kicker": "Várias no mesmo terreno",
+   "titulo": "O custo se otimiza",
+   "itens": [
+    "Manutenção integrada",
+    "Internet integrada",
+    "Lavanderia integrada",
+    "Custo **rateado** entre todos"
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "Onde fazer",
+   "titulo": "Não precisa ser turística",
+   "texto": [
+    "Basta ter uma **alta população**."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Kitnet não é trabalho",
+   "texto": [
+    "É renda, com alguém cuidando de tudo."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE NÃO TEM R$ 100 MIL",
+   "titulo": "Por que **não financiar**",
+   "sub": "4 motivos pra pensar duas vezes"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Entrada",
+   "titulo": "20% de entrada é barreira",
+   "texto": [
+    "Num imóvel de R$ 500 mil, são **R$ 100 mil**.",
+    "A maioria não tem isso na conta."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Parcela e custo",
+   "titulo": "Parcela alta, custo **absurdo**",
+   "texto": [
+    "A parcela fica muito alta.",
+    "E o custo total é absurdamente maior."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "Poder de compra",
+   "titulo": "Taxa sobe, crédito cai",
+   "texto": [
+    "A parcela não pode passar de **30% da renda**.",
+    "Se a taxa sobe, você acessa menos crédito e um patrimônio menor."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Tem caminho melhor",
+   "texto": [
+    "Entender esses pontos é o primeiro passo pra **não jogar dinheiro fora**."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

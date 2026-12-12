@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE QUER ARREMATAR R$ 800 MIL",
+   "titulo": "Metade do preço é coisa do passado",
+   "colunas": [
+    {
+     "rotulo": "Hoje em dia",
+     "valor": "30 a 40%",
+     "nota": "de desconto, geralmente",
+     "destaque": true
+    },
+    {
+     "rotulo": "Antigamente",
+     "valor": "50%",
+     "nota": "o que o pessoal falava"
+    }
+   ],
+   "texto": [
+    "O leilão **viralizou** e muita gente começou a procurar."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE INVESTE R$ 1 MILHÃO EM KITNET",
+   "titulo": "Como chegar a **3%**",
+   "sub": "A maior rentabilidade na locação"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Passo 1",
+   "titulo": "Cidade com demanda pra Airbnb",
+   "texto": [
+    "Exemplo: **Ubatuba**, cidade de praia."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Passo 2",
+   "titulo": "Kitnet otimizada ao máximo",
+   "texto": [
+    "Construída pra **render mais**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "Passo 3",
+   "titulo": "Aluga por temporada",
+   "texto": [
+    "Em vez de um contrato de **10, 12 meses**."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Rentabilidade sobre o custo",
+   "numero": "3%",
+   "texto": [
+    "No aluguel comum, fica em torno de **1,5% a 2%**."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "A rentabilidade dobra",
+   "texto": [
+    "Sai de **1,5% pra 3%**."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

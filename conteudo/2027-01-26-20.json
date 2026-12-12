@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE TEM R$ 600 MIL PRA ALUGAR",
+   "titulo": "Caixinha de **surpresa**",
+   "sub": "O que pode aparecer"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Surpresa",
+   "titulo": "Problema no teto",
+   "texto": [
+    "Um dos riscos de quem aluga **casa**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Surpresa",
+   "titulo": "Infiltração",
+   "texto": [
+    "Na parede do banheiro.",
+    "Ou **embaixo da casa**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "Surpresa",
+   "titulo": "Piso de taco estufado",
+   "texto": [
+    "Pegou água, **o negócio estufou**."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Apartamento é mais previsível",
+   "texto": [
+    "Construção padronizada, **menos surpresa**."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

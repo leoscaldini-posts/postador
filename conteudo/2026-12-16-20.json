@@ -1,0 +1,53 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER IMÓVEL DE R$ 1 MILHÃO",
+   "titulo": "O problema do imóvel de 1 milhão",
+   "sub": "Por que ele rende menos no aluguel"
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "Quem vai pagar?",
+   "titulo": "Muda o seu público",
+   "colunas": [
+    {
+     "rotulo": "Imóvel de R$ 1 mi",
+     "valor": "R$ 5 mil",
+     "nota": "de aluguel: público com poder aquisitivo alto"
+    },
+    {
+     "rotulo": "Público da base",
+     "valor": "R$ 1-3 mil",
+     "nota": "aluguel que a maioria pode pagar",
+     "destaque": true
+    }
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Famílias endividadas",
+   "numero": "82%",
+   "texto": [
+    "Quem pode pagar mais está em **menor quantidade**, e provavelmente endividado."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "kicker": "Consequência",
+   "titulo": "Você reduz o preço",
+   "texto": [
+    "Pra alugar com mais facilidade, o aluguel cai.",
+    "E a rentabilidade fica **abaixo de 0,5%**, o padrão do mercado."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Imóvel caro nem sempre rende mais",
+   "texto": [
+    "Escolha pela demanda, não pelo tamanho do preço."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

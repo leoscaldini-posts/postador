@@ -1,0 +1,56 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE TEM CARTA DE R$ 1 MILHÃO",
+   "titulo": "Lance alto é **rasgar dinheiro**",
+   "sub": "A conta que ninguém te mostra"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "O exemplo",
+   "titulo": "Carta de **R$ 1 milhão**",
+   "texto": [
+    "Taxa de **R$ 200 mil**.",
+    "Contemplou no sorteio: leva R$ 1 milhão e o custo real é 20%."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Com lance de R$ 500 mil",
+   "titulo": "Crédito líquido cai pela metade",
+   "texto": [
+    "Dos R$ 1 milhão, R$ 500 mil já eram seus.",
+    "A taxa continua sendo **R$ 200 mil**."
+   ]
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "Taxa efetiva",
+   "titulo": "O custo dobra",
+   "colunas": [
+    {
+     "rotulo": "Sorteio",
+     "valor": "20%",
+     "nota": "R$ 200 mil sobre R$ 1 milhão",
+     "destaque": true
+    },
+    {
+     "rotulo": "Lance alto",
+     "valor": "40%",
+     "nota": "R$ 200 mil sobre R$ 500 mil"
+    }
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Foge do lance alto",
+   "texto": [
+    "Você tá aqui pra ganhar dinheiro, não pra rasgar. **Planejamento** é que faz você ganhar."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

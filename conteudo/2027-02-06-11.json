@@ -1,0 +1,54 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER R$ 15 MIL POR MÊS",
+   "titulo": "Onde ela **rende mais**?",
+   "sub": "Volume de pessoas x cidade turística"
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "Sobra por mês",
+   "titulo": "Caçapava x Ubatuba",
+   "colunas": [
+    {
+     "rotulo": "Caçapava",
+     "valor": "R$ 5.800",
+     "nota": "aluguel normal"
+    },
+    {
+     "rotulo": "Ubatuba",
+     "valor": "R$ 15 mil",
+     "nota": "por temporada",
+     "destaque": true
+    }
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "A conta em Caçapava",
+   "titulo": "Cerca de **1,5%** ao mês",
+   "texto": [
+    "Aluguel de cerca de 1,5% do valor gasto em cada unidade.",
+    "Não é turística, mas tem **volume de pessoas**."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Só com a sobra de Caçapava",
+   "numero": "R$ 1,5 mi",
+   "texto": [
+    "É o que dá pra comprar **pelo menos** a mais em consórcio."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Um imóvel que **paga vários outros**",
+   "texto": [
+    "Até no cenário sem turismo, a sobra faz a máquina crescer."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

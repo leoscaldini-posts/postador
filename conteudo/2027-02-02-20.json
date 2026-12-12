@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER ARREMATAR R$ 1 MILHÃO",
+   "titulo": "A manobra que **comia o lucro**",
+   "sub": "Passo a passo"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Como era",
+   "titulo": "O caminho antigo",
+   "itens": [
+    "Arremata e tem **24 horas** pro boleto",
+    "Não dá tempo de alienar no cartório",
+    "Compra na pessoa física: **ITBI**",
+    "Vende pra jurídica: **ITBI de novo**"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Imposto de transmissão",
+   "numero": "2x ITBI",
+   "texto": [
+    "no mesmo imóvel. Uma manobra **um pouco cara**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "kicker": "Por isso o mito",
+   "titulo": "\"Consórcio não compra em leilão\"",
+   "texto": [
+    "É o que a maioria das instituições **acredita**.",
+    "Até pouco tempo atrás, essa era a realidade."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Lucro não é pra virar imposto",
+   "texto": [
+    "Segue pra ver o que mudou."
+   ],
+   "cta": "Segue pra ver a parte 2"
+  }
+ ]
+}

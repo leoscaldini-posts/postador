@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE VAI CONSTRUIR R$ 1 MILHÃO",
+   "titulo": "O único problema da construção",
+   "colunas": [
+    {
+     "rotulo": "Normal ou leilão",
+     "valor": "1 mês",
+     "nota": "dá pra alugar mês que vem",
+     "destaque": true
+    },
+    {
+     "rotulo": "Construção",
+     "valor": "6 a 12 m",
+     "nota": "meses só pagando, sem inquilino"
+    }
+   ],
+   "texto": [
+    "Mas se fizer do jeito certo, **dá muito bom**."
+   ]
+  }
+ ]
+}

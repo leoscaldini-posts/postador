@@ -1,0 +1,15 @@
+{
+ "kicker": "Você que paga aluguel há anos...",
+ "titulo": [
+  "Pare de pagar",
+  "o imóvel",
+  "*dos outros*"
+ ],
+ "sub": "Com o crédito certo, a parcela vira *patrimônio seu*. Sem entrada e sem adesão.",
+ "modelo": "tabela",
+ "creditos": [
+  700000,
+  850000,
+  1000000
+ ]
+}

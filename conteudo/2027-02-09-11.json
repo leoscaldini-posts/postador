@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE PAGA R$ 2 MIL DE PARCELA",
+   "titulo": "Aluguel normal x temporada",
+   "colunas": [
+    {
+     "rotulo": "Temporada/kitnet",
+     "valor": "87,5%",
+     "nota": "pago pelo inquilino",
+     "destaque": true
+    },
+    {
+     "rotulo": "Aluguel normal",
+     "valor": "Negativo",
+     "nota": "a parcela pesa no mês"
+    }
+   ],
+   "texto": [
+    "Mesmo contemplando em 10 anos, o inquilino ainda paga **75%**."
+   ]
+  }
+ ]
+}

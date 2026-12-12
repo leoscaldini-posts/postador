@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE TEM R$ 500 MIL DE CRÉDITO",
+   "titulo": "O imóvel **mais que dobra**",
+   "colunas": [
+    {
+     "rotulo": "Hoje",
+     "valor": "R$ 500 mil",
+     "nota": "crédito que compra um imóvel de R$ 550 mil na negociação"
+    },
+    {
+     "rotulo": "Daqui a 18 anos",
+     "valor": "R$ 1,18 mi",
+     "nota": "220 meses depois, 2,13x mais valor",
+     "destaque": true
+    }
+   ],
+   "texto": [
+    "Não é do dia pra noite, mas **ele vai valer**."
+   ]
+  }
+ ]
+}

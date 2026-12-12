@@ -1,0 +1,58 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE VAI FINANCIAR R$ 500 MIL",
+   "titulo": "Duas diferenças **gritantes**",
+   "sub": "Na parcela e no custo final"
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "Diferença 1: parcela inicial",
+   "titulo": "A parcela é brutal",
+   "colunas": [
+    {
+     "rotulo": "Consórcio",
+     "valor": "R$ 1.686",
+     "nota": "parcela inicial",
+     "destaque": true
+    },
+    {
+     "rotulo": "SAC",
+     "valor": "R$ 5.343",
+     "nota": "parcela inicial"
+    }
+   ],
+   "texto": [
+    "Na Price, **R$ 4.436**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Diferença 2: custo final",
+   "titulo": "Mais gritante **ainda**",
+   "texto": [
+    "No consórcio, custo final de **R$ 922 mil**.",
+    "Contra a SAC, R$ 600 mil a menos.",
+    "Contra a Price, **R$ 1,2 milhão** a menos."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Imóveis a mais pra alugar",
+   "numero": "+2",
+   "texto": [
+    "É o que cabe em **R$ 1,2 milhão** que iria pra juros."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Dinheiro de juros vira **patrimônio**",
+   "texto": [
+    "Tem como fazer muita coisa em vez de jogar dinheiro no lixo."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

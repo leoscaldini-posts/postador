@@ -1,0 +1,53 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE TEM CARTA DE R$ 1 MILHÃO",
+   "titulo": "O erro de quem dá **lance alto**",
+   "sub": "Pra ser contemplado mais rápido"
+  },
+  {
+   "tipo": "topico",
+   "kicker": "O que ninguém percebe",
+   "titulo": "A taxa **não muda**",
+   "texto": [
+    "Carta de R$ 1 milhão, taxa de **R$ 200 mil**.",
+    "Com ou sem lance, a taxa é a mesma."
+   ]
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "Crédito líquido",
+   "titulo": "O que realmente sobra pra você",
+   "colunas": [
+    {
+     "rotulo": "Sorteio",
+     "valor": "R$ 1 mi",
+     "nota": "de crédito líquido",
+     "destaque": true
+    },
+    {
+     "rotulo": "Lance de 500 mil",
+     "valor": "R$ 500 mil",
+     "nota": "o resto já era seu"
+    }
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Taxa efetiva com lance alto",
+   "numero": "40%",
+   "texto": [
+    "Era **20%** no sorteio. Dobrou."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Vem no planejamento",
+   "texto": [
+    "Você tá aqui pra **ganhar dinheiro**, não pra rasgar."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

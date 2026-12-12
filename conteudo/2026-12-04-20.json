@@ -1,0 +1,66 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER IMÓVEL DE R$ 500 MIL",
+   "titulo": "A diferença de parcela é **absurda**",
+   "sub": "Mesmo imóvel, três caminhos"
+  },
+  {
+   "tipo": "lista",
+   "badge": "1",
+   "kicker": "Parcela inicial",
+   "titulo": "Quanto você paga por mês",
+   "itens": [
+    "SAC: R$ 5.343",
+    "Price: R$ 4.436",
+    "**Consórcio: R$ 1.686**"
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Sem barreira de entrada",
+   "titulo": "Sem os **R$ 100 mil** de entrada",
+   "texto": [
+    "No consórcio você não precisa juntar a entrada antes de começar."
+   ]
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "Prazo",
+   "titulo": "200 meses a menos",
+   "colunas": [
+    {
+     "rotulo": "Consórcio",
+     "valor": "220 meses",
+     "nota": "até quitar",
+     "destaque": true
+    },
+    {
+     "rotulo": "Financiamento",
+     "valor": "420 meses",
+     "nota": "até quitar"
+    }
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "E o reajuste?",
+   "titulo": "A parcela sobe junto com o aluguel",
+   "texto": [
+    "A parcela é reduzida até a contemplação e depois aumenta.",
+    "Mas sobe conforme o imóvel valoriza e o **aluguel também sobe**."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "O inquilino paga a parcela",
+   "texto": [
+    "A estrutura é pra você **nunca precisar colocar um centavo** depois que o imóvel estiver alugado."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

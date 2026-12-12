@@ -1,0 +1,48 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER ARREMATAR R$ 600 MIL",
+   "titulo": "Esse dinheiro não é do banco",
+   "sub": "É de um investidor"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Passo 1",
+   "titulo": "O investidor aplica",
+   "texto": [
+    "Alguém investe no banco.",
+    "O banco pega esse dinheiro e **empresta pra você**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Passo 2",
+   "titulo": "Você deixa de pagar",
+   "texto": [
+    "O investidor **não pode ficar no prejuízo**.",
+    "O banco tem que pagar o lucro dele."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "Passo 3",
+   "titulo": "O imóvel vai pro leilão",
+   "texto": [
+    "Outra pessoa compra.",
+    "Volta o lucro do investidor e o do banco."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Sem leilão, sem crédito",
+   "texto": [
+    "Essa máquina **não ia existir**."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

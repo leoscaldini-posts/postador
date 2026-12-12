@@ -1,0 +1,22 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE VAI FINANCIAR R$ 500 MIL",
+   "titulo": "Parcela caber **não é plano**",
+   "colunas": [
+    {
+     "rotulo": "O que ensinaram",
+     "valor": "Ir na fé",
+     "nota": "a parcela coube, vai embora"
+    },
+    {
+     "rotulo": "O que falta",
+     "valor": "Planejar",
+     "nota": "educação financeira e corte de gastos",
+     "destaque": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE GANHA R$ 5.600 POR MÊS",
+   "titulo": "De onde vem os **4,55%**?",
+   "sub": "Custo do consórcio por ano"
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Só a taxa",
+   "numero": "1,7%",
+   "texto": [
+    "Ao ano, sem nenhuma correção."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Com as correções do INCC",
+   "numero": "4,55%",
+   "texto": [
+    "Esse é o custo que eu uso na conta, **sem esconder nada**."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Contra 14% do financiamento",
+   "numero": "3x",
+   "texto": [
+    "Mesmo com correção, o consórcio é **3 vezes menor**."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Renda mínima",
+   "numero": "R$ 5.600",
+   "texto": [
+    "No financiamento, a exigência era de **R$ 17.800**."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "A diferença é muito grande",
+   "texto": [
+    "E ela já considera **as correções**."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

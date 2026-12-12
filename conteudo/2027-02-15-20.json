@@ -1,0 +1,47 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE TEM R$ 20 MIL POR MÊS",
+   "titulo": "Começa com **o que cabe**",
+   "sub": "Cada orçamento tem um plano"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Cabe uma cota",
+   "titulo": "Começa com uma",
+   "texto": [
+    "É **melhor do que nada**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Cabe três",
+   "titulo": "Tenta quatro",
+   "texto": [
+    "Faz um esforcinho.",
+    "Será que **quatro** não cabe no orçamento?"
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "Cabe R$ 20 mil por mês",
+   "titulo": "O plano fica grande",
+   "texto": [
+    "**20 apartamentos** de pequeno porte.",
+    "Ou várias kitnets com **R$ 2 milhões**."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "O importante é começar",
+   "texto": [
+    "O tamanho do plano **acompanha o seu orçamento**."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

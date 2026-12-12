@@ -1,0 +1,41 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "MUDA A PERGUNTA",
+   "titulo": "Não é **qual** imóvel cabe. É **quantos**"
+  },
+  {
+   "tipo": "topico",
+   "kicker": "A pergunta certa",
+   "titulo": "Quantos cabem na sua parcela?",
+   "texto": [
+    "No consórcio, a parcela reduzida permite pensar em **mais de um imóvel**."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "2 cotas de R$ 300 mil",
+   "numero": "R$ 2.022",
+   "texto": [
+    "de parcela por mês para **2 imóveis**."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "3 imóveis de R$ 500 mil",
+   "numero": "R$ 5.400",
+   "texto": [
+    "de parcela reduzida por mês."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Muito diferente do financiamento",
+   "texto": [
+    "A mesma renda pode montar **mais de um imóvel**."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

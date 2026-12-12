@@ -1,0 +1,15 @@
+{
+ "kicker": "Você que ia financiar seu imóvel...",
+ "titulo": [
+  "Quanto custa",
+  "seu *imóvel*",
+  "por mês?"
+ ],
+ "sub": "Parcela reduzida até contemplar. *Sem entrada, sem adesão.*",
+ "modelo": "tabela",
+ "creditos": [
+  500000,
+  650000,
+  800000
+ ]
+}

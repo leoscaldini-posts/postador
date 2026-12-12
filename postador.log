@@ -1,0 +1,893 @@
+2026-12-01 09:02:55 IG: leoscaldini
+2026-12-01 09:02:57 ADS: [ExcalaCon] [2025] [01]
+2026-12-01 11:45:27 facebook 2026-12-01-06 (reel)
+2026-12-01 11:45:32 ok FB 2026-12-01-06 -> https://www.facebook.com/reel/29388787987409045
+2026-12-01 11:45:32 publicando 2026-12-01-11 (carrossel)
+2026-12-01 11:46:15 ok 2026-12-01-11 -> https://www.instagram.com/p/DgaOer8jT9B/
+2026-12-01 11:46:15 facebook 2026-12-01-11 (carrossel)
+2026-12-01 11:46:21 ok FB 2026-12-01-11 -> https://www.facebook.com/164943927543787_2208696330027199
+2026-12-01 12:52:47 nada vencido na fila
+2026-12-01 13:05:20 nada vencido na fila
+2026-12-01 14:16:10 nada vencido na fila
+2026-12-01 16:00:44 publicando 2026-12-01-16 (reel)
+2026-12-01 16:01:17 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 30 s
+2026-12-01 16:02:20 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 30 s
+2026-12-01 16:03:22 ERRO 2026-12-01-16: upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+2026-12-01 16:58:41 publicando 2026-12-01-16 (reel)
+2026-12-01 16:59:17 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 30 s
+2026-12-01 17:00:24 ok 2026-12-01-16 -> https://www.instagram.com/reel/DgayY4zC35M/
+2026-12-01 17:00:36 ADS ok 2026-12-01-16: R$ 16.00 por 24h (conjunto 120252932781100283)
+2026-12-01 17:00:36 facebook 2026-12-01-16 (reel)
+2026-12-01 17:00:48 ok FB 2026-12-01-16 -> https://www.facebook.com/reel/1108455258673894
+2026-12-01 17:06:46 nada vencido na fila
+2026-12-01 18:50:21 publicando 2027-01-11-06 (reel)
+2026-12-01 18:50:58 SECO ok 2027-01-11-06: container pronto, nao publicado
+2026-12-01 18:50:58 publicando 2027-01-11-11 (carrossel)
+2026-12-01 18:50:58 falhou ([Errno 8] Exec format error: '/tmp/cloudflared'); tentando de novo em 30 s
+2026-12-01 18:51:28 falhou ([Errno 8] Exec format error: '/tmp/cloudflared'); tentando de novo em 60 s
+2026-12-01 18:52:28 falhou ([Errno 8] Exec format error: '/tmp/cloudflared'); tentando de novo em 90 s
+2026-12-01 18:53:58 falhou ([Errno 8] Exec format error: '/tmp/cloudflared'); tentando de novo em 120 s
+2026-12-01 18:55:58 falhou ([Errno 8] Exec format error: '/tmp/cloudflared'); tentando de novo em 120 s
+2026-12-01 18:57:58 falhou ([Errno 8] Exec format error: '/tmp/cloudflared'); tentando de novo em 120 s
+2026-12-01 18:59:58 ERRO 2027-01-11-11: [Errno 8] Exec format error: '/tmp/cloudflared'
+2026-12-01 19:02:25 publicando 2027-01-11-11 (carrossel)
+2026-12-01 19:03:01 SECO ok 2027-01-11-11: container pronto, nao publicado
+2026-12-01 19:03:01 publicando 2026-12-01-20 (carrossel)
+2026-12-01 19:03:33 SECO ok 2026-12-01-20: container pronto, nao publicado
+2026-12-01 19:13:24 nada vencido na fila
+2026-12-01 20:00:30 publicando 2026-12-01-20 (carrossel)
+2026-12-01 20:02:16 ok 2026-12-01-20 -> https://www.instagram.com/p/DgbHPRvCdry/
+2026-12-01 20:02:16 facebook 2026-12-01-20 (carrossel)
+2026-12-01 20:02:27 ok FB 2026-12-01-20 -> https://www.facebook.com/164943927543787_2209094553320710
+2026-12-01 21:06:12 nada vencido na fila
+2026-12-01 23:52:35 nada vencido na fila
+2026-12-02 06:00:28 publicando 2026-12-02-06 (reel)
+2026-12-02 06:01:09 ok 2026-12-02-06 -> https://www.instagram.com/reel/DgcLudwAwKD/
+2026-12-02 06:01:20 ADS ok 2026-12-02-06: R$ 16.00 por 24h (conjunto 120252940228070283)
+2026-12-02 06:01:20 facebook 2026-12-02-06 (reel)
+2026-12-02 06:01:27 ok FB 2026-12-02-06 -> https://www.facebook.com/reel/1927705774881351
+2026-12-02 08:09:37 nada vencido na fila
+2026-12-02 10:29:09 nada vencido na fila
+2026-12-02 11:00:32 publicando 2026-12-02-11 (imagem)
+2026-12-02 11:01:32 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-02 11:02:47 ok 2026-12-02-11 -> https://www.instagram.com/p/DgcuTVMFAxM/
+2026-12-02 11:02:47 facebook 2026-12-02-11 (imagem)
+2026-12-02 11:02:49 ok FB 2026-12-02-11 -> https://www.facebook.com/164943927543787_2209773806586118
+2026-12-02 12:46:09 nada vencido na fila
+2026-12-02 14:47:32 nada vencido na fila
+2026-12-02 16:00:35 publicando 2026-12-02-16 (reel)
+2026-12-02 16:01:11 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 30 s
+2026-12-02 16:02:13 ok 2026-12-02-16 -> https://www.instagram.com/reel/DgdQhzmuNqD/
+2026-12-02 16:02:26 ADS ok 2026-12-02-16: R$ 16.00 por 24h (conjunto 120252949342280283)
+2026-12-02 16:02:26 facebook 2026-12-02-16 (reel)
+2026-12-02 16:02:34 ok FB 2026-12-02-16 -> https://www.facebook.com/reel/2265363530994392
+2026-12-02 16:48:36 nada vencido na fila
+2026-12-02 18:52:19 nada vencido na fila
+2026-12-02 20:00:29 publicando 2026-12-02-20 (carrossel)
+2026-12-02 20:01:37 ok 2026-12-02-20 -> https://www.instagram.com/p/Dgdr9_anCdi/
+2026-12-02 20:01:37 facebook 2026-12-02-20 (carrossel)
+2026-12-02 20:01:46 ok FB 2026-12-02-20 -> https://www.facebook.com/164943927543787_2210216583208507
+2026-12-02 20:48:25 nada vencido na fila
+2026-12-02 21:52:09 publicando 2026-12-03-t0700 (reel_teste)
+2026-12-02 21:52:47 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 30 s
+2026-12-02 21:53:44 SECO ok 2026-12-03-t0700: container pronto, nao publicado
+2026-12-02 21:53:44 publicando 2027-01-11-11 (carrossel)
+2026-12-02 21:54:21 SECO ok 2027-01-11-11: container pronto, nao publicado
+2026-12-02 23:01:09 nada vencido na fila
+2026-12-03 01:44:53 nada vencido na fila
+2026-12-03 06:00:32 publicando 2026-12-03-06 (reel)
+2026-12-03 06:01:03 ok 2026-12-03-06 -> https://www.instagram.com/reel/DgewiG0K3PZ/
+2026-12-03 06:01:18 ADS ok 2026-12-03-06: R$ 16.00 por 24h (conjunto 120252956241440283)
+2026-12-03 06:01:18 facebook 2026-12-03-06 (reel)
+2026-12-03 06:01:28 ok FB 2026-12-03-06 -> https://www.facebook.com/reel/1413640357510873
+2026-12-03 08:16:40 publicando 2026-12-03-t0700 (reel_teste)
+2026-12-03 08:17:26 ok 2026-12-03-t0700 -> https://www.instagram.com/reel/DgfAHhWNypC/
+2026-12-03 09:36:11 publicando 2026-12-03-t0830 (reel_teste)
+2026-12-03 09:36:49 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 30 s
+2026-12-03 09:37:54 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 60 s
+2026-12-03 09:39:32 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 90 s
+2026-12-03 09:41:37 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 120 s
+2026-12-03 09:44:14 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 120 s
+2026-12-03 09:46:59 ok 2026-12-03-t0830 -> https://www.instagram.com/reel/DgfKXmsKqjN/
+2026-12-03 10:26:31 publicando 2026-12-03-t1000 (reel_teste)
+2026-12-03 10:27:10 ok 2026-12-03-t1000 -> https://www.instagram.com/reel/DgfO-xXKtDv/
+2026-12-03 10:36:10 nada vencido na fila
+2026-12-03 11:00:33 publicando 2026-12-03-11 (imagem)
+2026-12-03 11:01:48 ok 2026-12-03-11 -> https://www.instagram.com/p/DgfS_GWGw4s/
+2026-12-03 11:01:48 facebook 2026-12-03-11 (imagem)
+2026-12-03 11:01:52 ok FB 2026-12-03-11 -> https://www.facebook.com/164943927543787_2210893766474122
+2026-12-03 12:30:40 nada vencido na fila
+2026-12-03 13:24:36 nada vencido na fila
+2026-12-03 13:54:20 publicando 2026-12-03-t1230 (reel_teste)
+2026-12-03 13:55:23 SECO ok 2026-12-03-t1230: container pronto, nao publicado
+2026-12-03 14:00:36 nada vencido na fila
+2026-12-03 15:29:05 nada vencido na fila
+2026-12-03 15:30:31 nada vencido na fila
+2026-12-03 15:51:51 publicando 2026-12-03-t1230 (reel_teste)
+2026-12-03 15:53:08 ok 2026-12-03-t1230 -> https://www.instagram.com/reel/Dgf0R1XNffM/
+2026-12-03 16:00:36 publicando 2026-12-03-16 (reel)
+2026-12-03 16:01:15 ok 2026-12-03-16 -> https://www.instagram.com/reel/Dgf1NNGCBqM/
+2026-12-03 16:01:25 ADS ok 2026-12-03-16: R$ 16.00 por 24h (conjunto 120252965515720283)
+2026-12-03 16:01:25 facebook 2026-12-03-16 (reel)
+2026-12-03 16:01:41 ok FB 2026-12-03-16 -> https://www.facebook.com/reel/1144474095173549
+2026-12-03 17:30:29 nada vencido na fila
+2026-12-03 17:37:46 nada vencido na fila
+2026-12-03 19:00:32 nada vencido na fila
+2026-12-03 19:02:48 publicando 2026-12-04-06 (reel)
+2026-12-03 19:03:11 SECO ok 2026-12-04-06: container pronto, nao publicado
+2026-12-03 19:03:11 publicando 2026-12-03-t1400 (reel_teste)
+2026-12-03 19:04:43 SECO ok 2026-12-03-t1400: container pronto, nao publicado
+2026-12-03 19:35:50 publicando 2026-12-04-13 (imagem)
+2026-12-03 19:36:03 SECO ok 2026-12-04-13: container pronto, nao publicado
+2026-12-03 20:00:31 publicando 2026-12-03-20 (carrossel)
+2026-12-03 20:02:18 ok 2026-12-03-20 -> https://www.instagram.com/p/DggQ1Kkmujx/
+2026-12-03 20:02:18 facebook 2026-12-03-20 (carrossel)
+2026-12-03 20:02:30 ok FB 2026-12-03-20 -> https://www.facebook.com/164943927543787_2211320676431431
+2026-12-03 21:30:37 publicando 2026-12-03-t2130 (reel_teste)
+2026-12-03 21:31:40 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-03 21:32:57 ok 2026-12-03-t2130 -> https://www.instagram.com/reel/DggbKhiCSyB/
+2026-12-03 23:00:35 publicando 2026-12-03-t2300 (reel_teste)
+2026-12-03 23:01:59 ok 2026-12-03-t2300 -> https://www.instagram.com/reel/DgglWJbp8eL/
+2026-12-03 23:16:43 publicando 2026-12-05-t2300 (reel_teste)
+2026-12-03 23:17:37 SECO ok 2026-12-05-t2300: container pronto, nao publicado
+2026-12-03 23:17:37 publicando 2026-12-04-13 (imagem)
+2026-12-03 23:18:37 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-03 23:20:07 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-03 23:21:26 SECO ok 2026-12-04-13: container pronto, nao publicado
+2026-12-03 23:21:26 publicando 2026-12-04-11 (carrossel)
+2026-12-03 23:22:02 SECO ok 2026-12-04-11: container pronto, nao publicado
+2026-12-03 23:33:25 nada vencido na fila
+2026-12-04 06:00:33 publicando 2026-12-04-06 (reel)
+2026-12-04 06:01:08 ok 2026-12-04-06 -> https://www.instagram.com/reel/DghVVBzyBW2/
+2026-12-04 06:01:19 ADS ok 2026-12-04-06: R$ 16.00 por 24h (conjunto 120252974121390283)
+2026-12-04 06:01:19 facebook 2026-12-04-06 (reel)
+2026-12-04 06:01:27 ok FB 2026-12-04-06 -> https://www.facebook.com/reel/3566389353534842
+2026-12-04 07:00:37 publicando 2026-12-05-t2300 (reel_teste)
+2026-12-04 07:02:29 ok 2026-12-05-t2300 -> https://www.instagram.com/reel/DghcVGMoi9A/
+2026-12-04 08:13:45 nada vencido na fila
+2026-12-04 08:30:31 publicando 2026-12-06-t0830 (reel_teste)
+2026-12-04 08:32:16 ok 2026-12-06-t0830 -> https://www.instagram.com/reel/Dghmnk4zH0e/
+2026-12-04 10:00:45 publicando 2026-12-06-t1000 (reel_teste)
+2026-12-04 10:01:46 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-04 10:03:16 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-04 10:05:13 ok 2026-12-06-t1000 -> https://www.instagram.com/reel/DghxQT-N1zA/
+2026-12-04 10:35:53 nada vencido na fila
+2026-12-04 11:00:42 publicando 2026-12-04-11 (carrossel)
+2026-12-04 11:01:42 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-04 11:03:46 ok 2026-12-04-11 -> https://www.instagram.com/p/Dgh4AjzGJ5I/
+2026-12-04 11:03:46 facebook 2026-12-04-11 (carrossel)
+2026-12-04 11:03:58 ok FB 2026-12-04-11 -> https://www.facebook.com/164943927543787_2212027726360726
+2026-12-04 12:23:38 nada vencido na fila
+2026-12-04 12:30:28 publicando 2026-12-04-13 (imagem)
+2026-12-04 12:30:53 ok 2026-12-04-13 -> https://www.instagram.com/p/DgiB-UQEURj/
+2026-12-04 12:30:53 facebook 2026-12-04-13 (imagem)
+2026-12-04 12:30:57 ok FB 2026-12-04-13 -> https://www.facebook.com/164943927543787_2212122263017939
+2026-12-04 12:30:57 publicando 2026-12-06-t1530 (reel_teste)
+2026-12-04 12:31:58 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-04 12:33:51 ok 2026-12-06-t1530 -> https://www.instagram.com/reel/DgiCQK9Mxvt/
+2026-12-04 14:00:43 publicando 2026-12-06-t1900 (reel_teste)
+2026-12-04 14:02:50 ok 2026-12-06-t1900 -> https://www.instagram.com/reel/DgiMaLwiXnS/
+2026-12-04 14:17:59 nada vencido na fila
+2026-12-04 15:30:30 publicando 2026-12-06-t2300 (reel_teste)
+2026-12-04 15:31:29 ok 2026-12-06-t2300 -> https://www.instagram.com/reel/DgiWlkWIA41/
+2026-12-04 16:00:34 publicando 2026-12-04-16 (reel)
+2026-12-04 16:01:07 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 30 s
+2026-12-04 16:02:27 ok 2026-12-04-16 -> https://www.instagram.com/reel/DgiaHhcPWpN/
+2026-12-04 16:02:40 ADS ok 2026-12-04-16: R$ 16.00 por 24h (conjunto 120252985187350283)
+2026-12-04 16:02:40 facebook 2026-12-04-16 (reel)
+2026-12-04 16:02:52 ok FB 2026-12-04-16 -> https://www.facebook.com/reel/1186708803795026
+2026-12-04 16:23:42 nada vencido na fila
+2026-12-04 17:30:37 publicando 2026-12-09-t1530 (reel_teste)
+2026-12-04 17:31:30 ok 2026-12-09-t1530 -> https://www.instagram.com/reel/DgikU7wBKfY/
+2026-12-04 18:03:44 nada vencido na fila
+2026-12-04 19:00:37 publicando 2026-12-05-t1730 (reel_teste)
+2026-12-04 19:01:50 ok 2026-12-05-t1730 -> https://www.instagram.com/reel/DgiurBQzKWS/
+2026-12-04 20:00:31 publicando 2026-12-04-20 (carrossel)
+2026-12-04 20:01:30 ok 2026-12-04-20 -> https://www.instagram.com/p/Dgi1iUgDWBi/
+2026-12-04 20:01:30 facebook 2026-12-04-20 (carrossel)
+2026-12-04 20:01:39 ok FB 2026-12-04-20 -> https://www.facebook.com/164943927543787_2212480546315444
+2026-12-04 20:08:12 nada vencido na fila
+2026-12-04 21:30:30 publicando 2026-12-06-t1400 (reel_teste)
+2026-12-04 21:31:46 ok 2026-12-06-t1400 -> https://www.instagram.com/reel/Dgi_y5DB7hp/
+2026-12-04 22:42:29 nada vencido na fila
+2026-12-04 23:00:36 publicando 2026-12-07-t1400 (reel_teste)
+2026-12-04 23:01:37 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-04 23:03:22 ok 2026-12-07-t1400 -> https://www.instagram.com/reel/DgjKTdhonZA/
+2026-12-05 00:15:27 nada vencido na fila
+2026-12-05 06:00:31 publicando 2026-12-05-06 (reel)
+2026-12-05 06:00:57 ok 2026-12-05-06 -> https://www.instagram.com/reel/Dgj6HfPuOmV/
+2026-12-05 06:01:10 ADS ok 2026-12-05-06: R$ 16.00 por 24h (conjunto 120252991228480283)
+2026-12-05 06:01:10 facebook 2026-12-05-06 (reel)
+2026-12-05 06:01:19 ok FB 2026-12-05-06 -> https://www.facebook.com/reel/1694884635633837
+2026-12-05 07:00:32 publicando 2026-12-07-t1530 (reel_teste)
+2026-12-05 07:02:41 ok 2026-12-07-t1530 -> https://www.instagram.com/reel/DgkBKtENvmV/
+2026-12-05 08:07:57 nada vencido na fila
+2026-12-05 08:30:29 publicando 2026-12-07-t1730 (reel_teste)
+2026-12-05 08:31:31 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-05 08:32:56 ok 2026-12-07-t1730 -> https://www.instagram.com/reel/DgkLfA-Bl8e/
+2026-12-05 10:00:36 publicando 2026-12-10-t1900 (reel_teste)
+2026-12-05 10:01:46 ok 2026-12-10-t1900 -> https://www.instagram.com/reel/DgkVpPpM3GF/
+2026-12-05 10:20:33 nada vencido na fila
+2026-12-05 11:00:30 publicando 2026-12-05-11 (imagem)
+2026-12-05 11:01:19 ok 2026-12-05-11 -> https://www.instagram.com/p/DgkcgdmminX/
+2026-12-05 11:01:19 facebook 2026-12-05-11 (imagem)
+2026-12-05 11:01:23 ok FB 2026-12-05-11 -> https://www.facebook.com/164943927543787_2213197939577038
+2026-12-05 11:57:06 nada vencido na fila
+2026-12-05 12:30:29 publicando 2026-12-05-13 (imagem)
+2026-12-05 12:30:53 ok 2026-12-05-13 -> https://www.instagram.com/p/DgkmwpvmAGd/
+2026-12-05 12:30:53 facebook 2026-12-05-13 (imagem)
+2026-12-05 12:30:57 ok FB 2026-12-05-13 -> https://www.facebook.com/164943927543787_2213285332901632
+2026-12-05 12:30:57 publicando 2026-12-10-t2130 (reel_teste)
+2026-12-05 12:31:59 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-05 12:33:38 ok 2026-12-10-t2130 -> https://www.instagram.com/reel/Dgkm_7bNFAz/
+2026-12-05 14:00:38 publicando 2026-12-10-t2300 (reel_teste)
+2026-12-05 14:02:45 ok 2026-12-10-t2300 -> https://www.instagram.com/reel/DgkxMeIBhlJ/
+2026-12-05 14:03:04 nada vencido na fila
+2026-12-05 15:30:26 publicando 2026-12-04-t0700 (reel_teste)
+2026-12-05 15:31:41 ok 2026-12-04-t0700 -> https://www.instagram.com/reel/Dgk7YUKPTDm/
+2026-12-05 16:00:34 publicando 2026-12-05-16 (reel)
+2026-12-05 16:01:08 ok 2026-12-05-16 -> https://www.instagram.com/reel/Dgk-yatRkly/
+2026-12-05 16:01:19 ADS ok 2026-12-05-16: R$ 16.00 por 24h (conjunto 120252997042650283)
+2026-12-05 16:01:19 facebook 2026-12-05-16 (reel)
+2026-12-05 16:01:26 ok FB 2026-12-05-16 -> https://www.facebook.com/reel/1159916049914241
+2026-12-05 16:09:47 nada vencido na fila
+2026-12-05 17:30:28 publicando 2026-12-04-t1530 (reel_teste)
+2026-12-05 17:31:33 ok 2026-12-04-t1530 -> https://www.instagram.com/reel/DglJH4ZCKSI/
+2026-12-05 18:00:32 nada vencido na fila
+2026-12-05 19:00:31 publicando 2026-12-04-t1230 (reel_teste)
+2026-12-05 19:01:57 ok 2026-12-04-t1230 -> https://www.instagram.com/reel/DglTcDryrPc/
+2026-12-05 19:57:30 publicando 2026-12-05-20 (carrossel)
+2026-12-05 19:58:08 ok 2026-12-05-20 -> https://www.instagram.com/p/DglZ8c1DF-K/
+2026-12-05 19:58:08 facebook 2026-12-05-20 (carrossel)
+2026-12-05 19:58:17 ok FB 2026-12-05-20 -> https://www.facebook.com/164943927543787_2213653019531530
+2026-12-05 20:00:31 nada vencido na fila
+2026-12-05 21:30:28 publicando 2026-12-04-t0830 (reel_teste)
+2026-12-05 21:31:19 ok 2026-12-04-t0830 -> https://www.instagram.com/reel/Dglkkf5x9aW/
+2026-12-05 22:27:50 nada vencido na fila
+2026-12-05 23:00:30 publicando 2026-12-07-t1000 (reel_teste)
+2026-12-05 23:02:08 ok 2026-12-07-t1000 -> https://www.instagram.com/reel/Dglu9nFvc7n/
+2026-12-06 00:04:39 nada vencido na fila
+2026-12-06 06:00:28 publicando 2026-12-06-06 (reel)
+2026-12-06 06:00:59 ok 2026-12-06-06 -> https://www.instagram.com/reel/Dgme6AwsQ6M/
+2026-12-06 06:01:10 ADS ok 2026-12-06-06: R$ 16.00 por 24h (conjunto 120253001548970283)
+2026-12-06 06:01:10 facebook 2026-12-06-06 (reel)
+2026-12-06 06:01:18 ok FB 2026-12-06-06 -> https://www.facebook.com/reel/1164564143139123
+2026-12-06 07:00:32 publicando 2026-12-11-t0700 (reel_teste)
+2026-12-06 07:02:00 ok 2026-12-11-t0700 -> https://www.instagram.com/reel/Dgml1wOh-MB/
+2026-12-06 08:03:53 nada vencido na fila
+2026-12-06 08:30:30 publicando 2026-12-04-t2300 (reel_teste)
+2026-12-06 08:32:26 ok 2026-12-04-t2300 -> https://www.instagram.com/reel/DgmwMPfvraM/
+2026-12-06 10:00:36 publicando 2026-12-05-t1230 (reel_teste)
+2026-12-06 10:01:51 ok 2026-12-05-t1230 -> https://www.instagram.com/reel/Dgm6cHMPyR4/
+2026-12-06 10:14:47 nada vencido na fila
+2026-12-06 11:00:30 publicando 2026-12-06-11 (carrossel)
+2026-12-06 11:01:50 ok 2026-12-06-11 -> https://www.instagram.com/p/DgnBX_cGtov/
+2026-12-06 11:01:50 facebook 2026-12-06-11 (carrossel)
+2026-12-06 11:02:02 ok FB 2026-12-06-11 -> https://www.facebook.com/164943927543787_2214397569457075
+2026-12-06 11:59:51 nada vencido na fila
+2026-12-06 12:30:26 publicando 2026-12-06-13 (imagem)
+2026-12-06 12:31:26 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-06 12:32:14 ok 2026-12-06-13 -> https://www.instagram.com/p/DgnLt3cDDwg/
+2026-12-06 12:32:14 facebook 2026-12-06-13 (imagem)
+2026-12-06 12:32:17 ok FB 2026-12-06-13 -> https://www.facebook.com/164943927543787_2214495039447328
+2026-12-06 12:32:17 publicando 2026-12-04-t1000 (reel_teste)
+2026-12-06 12:33:27 ok 2026-12-04-t1000 -> https://www.instagram.com/reel/DgnLxkyyKW-/
+2026-12-06 14:00:34 publicando 2026-12-04-t1400 (reel_teste)
+2026-12-06 14:02:42 ok 2026-12-04-t1400 -> https://www.instagram.com/reel/DgnV-5_Mwbx/
+2026-12-06 14:02:56 nada vencido na fila
+2026-12-06 15:30:33 publicando 2026-12-07-t1230 (reel_teste)
+2026-12-06 15:32:22 ok 2026-12-07-t1230 -> https://www.instagram.com/reel/DgngSV4AIw_/
+2026-12-06 16:00:28 publicando 2026-12-06-16 (reel)
+2026-12-06 16:01:01 ok 2026-12-06-16 -> https://www.instagram.com/reel/DgnjkbpPPqc/
+2026-12-06 16:01:15 ADS ok 2026-12-06-16: R$ 16.00 por 24h (conjunto 120253006633590283)
+2026-12-06 16:01:15 facebook 2026-12-06-16 (reel)
+2026-12-06 16:01:23 ok FB 2026-12-06-16 -> https://www.facebook.com/reel/1155223990451906
+2026-12-06 16:08:47 nada vencido na fila
+2026-12-06 17:30:27 publicando 2026-12-11-t0830 (reel_teste)
+2026-12-06 17:31:15 ok 2026-12-11-t0830 -> https://www.instagram.com/reel/Dgnt4-ihbli/
+2026-12-06 18:01:59 nada vencido na fila
+2026-12-06 19:00:31 publicando 2026-12-05-t1400 (reel_teste)
+2026-12-06 19:01:42 ok 2026-12-05-t1400 -> https://www.instagram.com/reel/Dgn4PdgRsKN/
+2026-12-06 19:58:38 publicando 2026-12-06-20 (imagem)
+2026-12-06 19:58:53 ok 2026-12-06-20 -> https://www.instagram.com/p/Dgn-1aDjdrg/
+2026-12-06 19:58:53 facebook 2026-12-06-20 (imagem)
+2026-12-06 19:58:56 ok FB 2026-12-06-20 -> https://www.facebook.com/164943927543787_2214886146074884
+2026-12-06 20:00:29 nada vencido na fila
+2026-12-06 21:30:29 publicando 2026-12-04-t1730 (reel_teste)
+2026-12-06 21:31:25 ok 2026-12-04-t1730 -> https://www.instagram.com/reel/DgoJXvpqlmD/
+2026-12-06 22:32:33 teses: vencedora leilao, morta revenda_cota
+2026-12-06 22:32:33 nada vencido na fila
+2026-12-06 23:00:38 publicando 2026-12-05-t1530 (reel_teste)
+2026-12-06 23:01:35 ok 2026-12-05-t1530 -> https://www.instagram.com/reel/DgoTrsgi92v/
+2026-12-07 00:14:21 nada vencido na fila
+2026-12-07 06:00:37 publicando 2026-12-07-06 (reel)
+2026-12-07 06:01:09 ok 2026-12-07-06 -> https://www.instagram.com/reel/DgpDuFaBEsH/
+2026-12-07 06:01:21 ADS ok 2026-12-07-06: R$ 16.00 por 24h (conjunto 120253013862980283)
+2026-12-07 06:01:21 facebook 2026-12-07-06 (reel)
+2026-12-07 06:01:31 ok FB 2026-12-07-06 -> https://www.facebook.com/reel/1042331425555500
+2026-12-07 07:00:40 nada vencido na fila
+2026-12-07 08:21:26 nada vencido na fila
+2026-12-07 08:30:29 publicando 2026-12-04-t1900 (reel_teste)
+2026-12-07 08:31:24 ok 2026-12-04-t1900 -> https://www.instagram.com/reel/DgpU57JpE-U/
+2026-12-07 10:00:39 publicando 2026-12-04-t2130 (reel_teste)
+2026-12-07 10:02:43 ok 2026-12-04-t2130 -> https://www.instagram.com/reel/DgpfW4aA62f/
+2026-12-07 10:37:56 nada vencido na fila
+2026-12-07 11:00:33 publicando 2026-12-07-11 (imagem)
+2026-12-07 11:01:33 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-07 11:02:22 ok 2026-12-07-11 -> https://www.instagram.com/p/DgpmOzajqG4/
+2026-12-07 11:02:22 facebook 2026-12-07-11 (imagem)
+2026-12-07 11:02:27 ok FB 2026-12-07-11 -> https://www.facebook.com/164943927543787_2215647322665433
+2026-12-07 12:23:08 nada vencido na fila
+2026-12-07 12:30:33 publicando 2026-12-07-13 (imagem)
+2026-12-07 12:31:10 ok 2026-12-07-13 -> https://www.instagram.com/p/DgpwZFuJe0D/
+2026-12-07 12:31:10 facebook 2026-12-07-13 (imagem)
+2026-12-07 12:31:12 ok FB 2026-12-07-13 -> https://www.facebook.com/164943927543787_2215734735990025
+2026-12-07 12:31:12 publicando 2026-12-05-t1900 (reel_teste)
+2026-12-07 12:32:43 falhou (container 18508884220097565: Error: Media upload has failed with error code 2207077); tentando de novo em 30 s
+2026-12-07 12:34:24 falhou (container 18508884517097565: Error: Media upload has failed with error code 2207077); tentando de novo em 60 s
+2026-12-07 12:37:04 ok 2026-12-05-t1900 -> https://www.instagram.com/reel/DgpxBiBSdgA/
+2026-12-07 14:00:46 publicando 2026-12-05-t2130 (reel_teste)
+2026-12-07 14:02:12 ok 2026-12-05-t2130 -> https://www.instagram.com/reel/Dgp6un5Br9Z/
+2026-12-07 14:17:41 nada vencido na fila
+2026-12-07 15:30:29 publicando 2026-12-05-t0700 (reel_teste)
+2026-12-07 15:31:29 ok 2026-12-05-t0700 -> https://www.instagram.com/reel/DgqE-qoh9X1/
+2026-12-07 16:00:42 publicando 2026-12-07-16 (reel)
+2026-12-07 16:01:17 ok 2026-12-07-16 -> https://www.instagram.com/reel/DgqIZJAxlDi/
+2026-12-07 16:01:28 ADS ok 2026-12-07-16: R$ 16.00 por 24h (conjunto 120253022778650283)
+2026-12-07 16:01:28 facebook 2026-12-07-16 (reel)
+2026-12-07 16:01:35 ok FB 2026-12-07-16 -> https://www.facebook.com/reel/1847558856363897
+2026-12-07 16:39:28 nada vencido na fila
+2026-12-07 17:30:32 publicando 2026-12-06-t0700 (reel_teste)
+2026-12-07 17:31:57 ok 2026-12-06-t0700 -> https://www.instagram.com/reel/DgqSwz8BfUD/
+2026-12-07 18:12:36 nada vencido na fila
+2026-12-07 19:00:35 publicando 2026-12-05-t0830 (reel_teste)
+2026-12-07 19:01:55 ok 2026-12-05-t0830 -> https://www.instagram.com/reel/DgqdB5WzOvK/
+2026-12-07 20:00:31 publicando 2026-12-07-20 (imagem)
+2026-12-07 20:01:31 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-07 20:02:18 ok 2026-12-07-20 -> https://www.instagram.com/p/DgqkBMyj_hW/
+2026-12-07 20:02:18 facebook 2026-12-07-20 (imagem)
+2026-12-07 20:02:21 ok FB 2026-12-07-20 -> https://www.facebook.com/164943927543787_2216128835950615
+2026-12-07 20:19:20 nada vencido na fila
+2026-12-07 21:30:28 publicando 2026-12-06-t1230 (reel_teste)
+2026-12-07 21:31:58 ok 2026-12-06-t1230 -> https://www.instagram.com/reel/DgquMtfOEF4/
+2026-12-07 22:32:26 nada vencido na fila
+2026-12-07 23:00:38 publicando 2026-12-05-t1000 (reel_teste)
+2026-12-07 23:01:37 ok 2026-12-05-t1000 -> https://www.instagram.com/reel/Dgq4fXMCSTI/
+2026-12-08 00:14:04 nada vencido na fila
+2026-12-08 06:00:40 publicando 2026-12-08-06 (reel)
+2026-12-08 06:01:12 ok 2026-12-08-06 -> https://www.instagram.com/reel/DgrohM9sACF/
+2026-12-08 06:01:25 ADS ok 2026-12-08-06: R$ 16.00 por 24h (conjunto 120253030628240283)
+2026-12-08 06:01:25 facebook 2026-12-08-06 (reel)
+2026-12-08 06:01:33 ok FB 2026-12-08-06 -> https://www.facebook.com/reel/2250666402496729
+2026-12-08 07:00:34 publicando 2026-12-06-t1730 (reel_teste)
+2026-12-08 07:02:27 ok 2026-12-06-t1730 -> https://www.instagram.com/reel/DgrvgZwIhnE/
+2026-12-08 08:13:24 nada vencido na fila
+2026-12-08 08:30:26 publicando 2026-12-07-t1900 (reel_teste)
+2026-12-08 08:32:04 ok 2026-12-07-t1900 -> https://www.instagram.com/reel/Dgr5v9cMD7R/
+2026-12-08 10:00:42 publicando 2026-12-07-t2130 (reel_teste)
+2026-12-08 10:02:17 ok 2026-12-07-t2130 -> https://www.instagram.com/reel/DgsEEshs3UM/
+2026-12-08 10:33:58 nada vencido na fila
+2026-12-08 11:00:34 publicando 2026-12-08-11 (imagem)
+2026-12-08 11:01:07 ok 2026-12-08-11 -> https://www.instagram.com/p/DgsK4ZkkSvf/
+2026-12-08 11:01:07 facebook 2026-12-08-11 (imagem)
+2026-12-08 11:01:12 ok FB 2026-12-08-11 -> https://www.facebook.com/164943927543787_2216863129210519
+2026-12-08 12:20:44 nada vencido na fila
+2026-12-08 12:30:29 publicando 2026-12-08-13 (imagem)
+2026-12-08 12:30:58 ok 2026-12-08-13 -> https://www.instagram.com/p/DgsVKYcHLoT/
+2026-12-08 12:30:58 facebook 2026-12-08-13 (imagem)
+2026-12-08 12:31:02 ok FB 2026-12-08-13 -> https://www.facebook.com/164943927543787_2216958722534293
+2026-12-08 12:31:02 publicando 2026-12-06-t2130 (reel_teste)
+2026-12-08 12:32:12 ok 2026-12-06-t2130 -> https://www.instagram.com/reel/DgsVOtQhtpm/
+2026-12-08 14:00:37 publicando 2026-12-07-t0700 (reel_teste)
+2026-12-08 14:01:38 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-08 14:03:08 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-08 14:05:08 ok 2026-12-07-t0700 -> https://www.instagram.com/reel/Dgsf3EQhbwC/
+2026-12-08 14:22:55 nada vencido na fila
+2026-12-08 15:30:28 publicando 2026-12-08-t2130 (reel_teste)
+2026-12-08 15:32:20 ok 2026-12-08-t2130 -> https://www.instagram.com/reel/Dgsp3Ldt0WL/
+2026-12-08 16:00:30 publicando 2026-12-08-16 (reel)
+2026-12-08 16:01:00 ok 2026-12-08-16 -> https://www.instagram.com/reel/DgstKedM-1x/
+2026-12-08 16:01:11 ADS ok 2026-12-08-16: R$ 16.00 por 24h (conjunto 120253038338670283)
+2026-12-08 16:01:11 facebook 2026-12-08-16 (reel)
+2026-12-08 16:01:18 ok FB 2026-12-08-16 -> https://www.facebook.com/reel/1191966333339409
+2026-12-08 16:17:18 nada vencido na fila
+2026-12-08 17:30:34 publicando 2026-12-07-t0830 (reel_teste)
+2026-12-08 17:31:52 ok 2026-12-07-t0830 -> https://www.instagram.com/reel/Dgs3jX8qaL1/
+2026-12-08 18:04:14 nada vencido na fila
+2026-12-08 19:00:50 publicando 2026-12-09-t1230 (reel_teste)
+2026-12-08 19:02:51 ok 2026-12-09-t1230 -> https://www.instagram.com/reel/DgtB7hmBGke/
+2026-12-08 20:00:35 publicando 2026-12-08-20 (carrossel)
+2026-12-08 20:01:35 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-08 20:03:53 ok 2026-12-08-20 -> https://www.instagram.com/p/DgtI-5jgX3w/
+2026-12-08 20:03:53 facebook 2026-12-08-20 (carrossel)
+2026-12-08 20:04:05 ok FB 2026-12-08-20 -> https://www.facebook.com/164943927543787_2217334995829999
+2026-12-08 20:15:04 nada vencido na fila
+2026-12-08 21:30:30 publicando 2026-12-07-t2300 (reel_teste)
+2026-12-08 21:31:43 ok 2026-12-07-t2300 -> https://www.instagram.com/reel/DgtS9-Eh0T1/
+2026-12-08 22:36:01 teses: vencedora leilao, morta aluguel_temporada
+2026-12-08 22:36:01 nada vencido na fila
+2026-12-08 23:00:32 publicando 2026-12-09-t1730 (reel_teste)
+2026-12-08 23:01:54 ok 2026-12-09-t1730 -> https://www.instagram.com/reel/DgtdU5iyNjo/
+2026-12-10 11:00:51 publicando 2026-12-10-11 (carrossel)
+2026-12-10 11:02:24 ok 2026-12-10-11 -> https://www.instagram.com/p/DgxUnkQCZLm/
+2026-12-10 11:02:24 facebook 2026-12-10-11 (carrossel)
+2026-12-10 11:02:33 ok FB 2026-12-10-11 -> https://www.facebook.com/164943927543787_2219233335640165
+2026-12-10 12:30:29 publicando 2026-12-10-13 (imagem)
+2026-12-10 12:31:29 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-10 12:32:35 ok 2026-12-10-13 -> https://www.instagram.com/p/Dgxe8OiD1Y3/
+2026-12-10 12:32:35 facebook 2026-12-10-13 (imagem)
+2026-12-10 12:32:38 ok FB 2026-12-10-13 -> https://www.facebook.com/164943927543787_2219318595631639
+2026-12-10 12:32:38 publicando 2026-12-08-t0830 (reel_teste)
+2026-12-10 12:34:12 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ADm8YEtWrXoDcSykkj3IHp_"}}); tentando de novo em 30 s
+2026-12-10 12:35:42 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-10 12:37:42 falhou (túnel não subiu); tentando de novo em 90 s
+2026-12-10 12:40:12 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-10 12:43:13 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AkRJi1PUiyY0F8D1VS8bXCS"}}); tentando de novo em 120 s
+2026-12-10 12:46:57 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AHulNNw2dONX1boK3v2pIun"}}); tentando de novo em 120 s
+2026-12-10 12:49:45 ERRO 2026-12-08-t0830: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ATPB-ffrqTLqOLLipqt-O1h"}}
+2026-12-10 12:59:21 publicando 2026-12-08-t0830 (reel_teste)
+2026-12-10 13:00:43 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A-R2GaARcM8X0FIj5ZFGL86"}}); tentando de novo em 30 s
+2026-12-10 13:02:26 falhou (container 18509480014097565: Error: Media upload has failed with error code 2207077); tentando de novo em 60 s
+2026-12-10 13:04:26 falhou (túnel não subiu); tentando de novo em 90 s
+2026-12-10 13:07:46 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ASj2ASwaU4PG5Zyf0n-7Jp-"}}); tentando de novo em 120 s
+2026-12-10 13:10:46 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-10 13:14:16 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AFnEPnGVCVh4xG-w79HXVZk"}}); tentando de novo em 120 s
+2026-12-10 13:17:39 ERRO 2026-12-08-t0830: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AONbMshkY-kN-3fmkzgBja7"}}
+2026-12-10 14:00:36 publicando 2026-12-08-t0830 (reel_teste)
+2026-12-10 14:02:23 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AoDpK1qcvaGT_X7GCs5OQho"}}); tentando de novo em 30 s
+2026-12-10 14:03:57 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AUSTR2tWsa_VDBM-Q0-XDgi"}}); tentando de novo em 60 s
+2026-12-10 14:06:55 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AKxT9Yg3mjo8TsFMAFsFFv0"}}); tentando de novo em 90 s
+2026-12-10 14:09:29 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AdqP1C2q_Nn8nhZWOFU_5RH"}}); tentando de novo em 120 s
+2026-12-10 14:12:29 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-10 14:15:18 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AFJwOHllrhrrcuUaN52QyDX"}}); tentando de novo em 120 s
+2026-12-10 14:17:56 ERRO 2026-12-08-t0830: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AYSfBnvoLwMl8HWmx0wx7TU"}}
+2026-12-10 14:17:56 publicando 2026-12-08-t1000 (reel_teste)
+2026-12-10 14:18:59 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-10 14:21:01 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AY6EQyVIMl3EVxFuGmFh77M"}}); tentando de novo em 60 s
+2026-12-10 14:23:25 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A2XRotViktyXQvZyLbSQWAO"}}); tentando de novo em 90 s
+2026-12-10 14:26:49 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A-YfFuIeEwHSW-KkPQAS2C5"}}); tentando de novo em 120 s
+2026-12-10 14:29:52 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A890sJ7yGzQ53RieUolms56"}}); tentando de novo em 120 s
+2026-12-10 14:53:06 publicando 2026-12-08-t0830 (reel_teste)
+2026-12-10 14:54:08 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-10 14:55:29 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AkZ8p667rnySJUXUnPNAsu4"}}); tentando de novo em 60 s
+2026-12-10 14:57:29 falhou (túnel não subiu); tentando de novo em 90 s
+2026-12-10 14:59:39 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AMTKrSzEMfvppOUrrfnC3nw"}}); tentando de novo em 120 s
+2026-12-10 15:02:39 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-10 15:05:39 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-10 15:08:39 ERRO 2026-12-08-t0830: túnel não subiu
+2026-12-10 15:08:39 publicando 2026-12-08-t1000 (reel_teste)
+2026-12-10 15:09:22 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AH5C4gJsBLGaRzzu8NVFdGY"}}); tentando de novo em 30 s
+2026-12-10 15:10:33 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A1uuCBzarkHodmQbOSSPlY9"}}); tentando de novo em 60 s
+2026-12-10 15:12:32 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ANtDh9iocuF9P1qICiHGTvp"}}); tentando de novo em 90 s
+2026-12-10 15:14:49 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AWM0D40IP_KmyZu-yIWl-6k"}}); tentando de novo em 120 s
+2026-12-10 15:17:43 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ASMfjv8vPJXLAJygiXyFU5q"}}); tentando de novo em 120 s
+2026-12-10 15:20:43 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-10 15:30:31 publicando 2026-12-08-t0830 (reel_teste)
+2026-12-10 15:31:37 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A4v7zAB3TQ3B2yEjeJJCdaV"}}); tentando de novo em 30 s
+2026-12-10 15:33:46 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"APOnATAUlkTBs7l6jr6VoY6"}}); tentando de novo em 60 s
+2026-12-10 15:35:59 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AhM1kCMyLHbUDysmx0PPdF6"}}); tentando de novo em 90 s
+2026-12-10 15:38:41 falhou (container 18509505121097565: Error: Media upload has failed with error code 2207077); tentando de novo em 120 s
+2026-12-10 15:41:41 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-10 15:44:30 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AebarEF2PeOK9BPHGERk2wg"}}); tentando de novo em 120 s
+2026-12-10 15:47:37 ERRO 2026-12-08-t0830: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AS78r2BQBFehcqiFvq8qmBH"}}
+2026-12-10 15:47:37 publicando 2026-12-08-t1000 (reel_teste)
+2026-12-10 15:48:19 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"An-Uw5GhX9IhsKoWCYwp2Yp"}}); tentando de novo em 30 s
+2026-12-10 15:49:49 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-10 15:52:55 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AvUpY0k6dJMuUAJDLhGl3Dm"}}); tentando de novo em 90 s
+2026-12-10 15:56:06 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ACRBAjlNX5NLMxAjJCHnPui"}}); tentando de novo em 120 s
+2026-12-10 15:59:29 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AhOBjfaD-jaM8XMlFCt8jy2"}}); tentando de novo em 120 s
+2026-12-10 16:00:50 publicando 2026-12-10-16 (reel)
+2026-12-10 16:01:24 ok 2026-12-10-16 -> https://www.instagram.com/reel/Dgx2y1qMKXy/
+2026-12-10 16:01:38 ADS ok 2026-12-10-16: R$ 16.00 por 24h (conjunto 120253073755100283)
+2026-12-10 16:01:38 facebook 2026-12-10-16 (reel)
+2026-12-10 16:01:45 ok FB 2026-12-10-16 -> https://www.facebook.com/reel/1847869976260871
+2026-12-10 16:01:45 publicando 2026-12-08-t0830 (reel_teste)
+2026-12-10 16:02:29 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A6bLfd3exD1P-rTDdjwEQ2E"}}); tentando de novo em 30 s
+2026-12-10 16:04:27 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AFUzdDoTAebw_yVhDA0_IyW"}}); tentando de novo em 60 s
+2026-12-10 16:06:07 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AjmCrSZ6zx82nsRuhZNgqfL"}}); tentando de novo em 90 s
+2026-12-10 16:08:15 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AGjeIdt41KZm2oYAJgDjgO9"}}); tentando de novo em 120 s
+2026-12-10 16:11:12 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A0OG4s8s0REFEai_VZ0Syhw"}}); tentando de novo em 120 s
+2026-12-10 16:13:49 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AkH8O-rcq6_Dyqcek0VkRIU"}}); tentando de novo em 120 s
+2026-12-10 16:16:27 ERRO 2026-12-08-t0830: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Ag1ukL3pF61bo6kplDnz6Tj"}}
+2026-12-10 16:16:27 publicando 2026-12-08-t1000 (reel_teste)
+2026-12-10 16:17:20 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AYa01qlRb_wQwVfdK2D6U2o"}}); tentando de novo em 30 s
+2026-12-10 16:18:41 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Aebr1i0tV2bgBMI4RBvolUu"}}); tentando de novo em 60 s
+2026-12-10 16:20:22 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AomapwPKlHwDVtBv5SNJFL3"}}); tentando de novo em 90 s
+2026-12-10 16:23:06 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AneoN551YTBKg5NNuy3_zTy"}}); tentando de novo em 120 s
+2026-12-10 16:26:36 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A8uKnJWv-FJLga93aJLm6lu"}}); tentando de novo em 120 s
+2026-12-10 16:29:48 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AAYi4Zz03P6NpFAWTrAZ_vl"}}); tentando de novo em 120 s
+2026-12-10 16:46:48 publicando 2026-12-08-t1000 (reel_teste)
+2026-12-10 16:47:49 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Abnkho-CXySxOTTBcHY-GPL"}}); tentando de novo em 30 s
+2026-12-10 16:50:22 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AIGnnnFNdONN1np4LyOyPS9"}}); tentando de novo em 60 s
+2026-12-10 16:53:13 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ALpTAUnCwSY6pDwvPBiSL3A"}}); tentando de novo em 90 s
+2026-12-10 16:55:23 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AhnAlmBjgaCFmDYg_khJcqf"}}); tentando de novo em 120 s
+2026-12-10 16:58:19 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Ag9Cun1Qi2FrovDWoQWuWSb"}}); tentando de novo em 120 s
+2026-12-10 17:02:00 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A6he5imFelgKOEi55xy2_pm"}}); tentando de novo em 120 s
+2026-12-10 17:04:51 ERRO 2026-12-08-t1000: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AqOqvkwa3Y9MyD0mobFpzws"}}
+2026-12-10 17:04:51 publicando 2026-12-08-t1230 (reel_teste)
+2026-12-10 17:05:44 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A-TjUcwzi9iYooEysLXvQId"}}); tentando de novo em 30 s
+2026-12-10 17:07:14 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-10 17:09:12 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AnOIqBt3w5CxPo7PVXrVgp1"}}); tentando de novo em 90 s
+2026-12-10 17:12:01 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Ae6vr3zzXmlPhsjLiziFqsr"}}); tentando de novo em 120 s
+2026-12-10 17:14:44 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ARwTMuEVj9zGFQ2svOMX2ne"}}); tentando de novo em 120 s
+2026-12-10 17:30:57 publicando 2026-12-08-t1000 (reel_teste)
+2026-12-10 17:32:00 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A-5Wv0SlhGIt9oaBTRHffHZ"}}); tentando de novo em 30 s
+2026-12-10 17:33:30 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AbMd-ZKbhVu1e0DJptCUZIh"}}); tentando de novo em 60 s
+2026-12-10 17:36:14 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A2gIil65T4vWZ_mv9W4MI0Q"}}); tentando de novo em 90 s
+2026-12-10 17:38:40 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AKGLuSP937NkjZzy-v_SZew"}}); tentando de novo em 120 s
+2026-12-10 17:41:24 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AcTCuo-eO2A-NFUDq4RRauN"}}); tentando de novo em 120 s
+2026-12-10 17:44:17 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AcANLg9_1PjdNtW2A-mp1u7"}}); tentando de novo em 120 s
+2026-12-10 17:47:04 ERRO 2026-12-08-t1000: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AX_6zokQi5L6cgqnZvFAqYz"}}
+2026-12-10 17:47:04 publicando 2026-12-08-t1230 (reel_teste)
+2026-12-10 17:48:06 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-10 17:49:28 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AKcdnCI7oiEg51WtRl1SSUh"}}); tentando de novo em 60 s
+2026-12-10 17:51:56 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AW6bwh5nzeCkxbw-2T-Ua_s"}}); tentando de novo em 90 s
+2026-12-10 17:54:12 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A8UdLtTXdFks11RShWKNLVu"}}); tentando de novo em 120 s
+2026-12-10 17:57:08 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A4vXnHQE5AoV8ox9FN96lQ1"}}); tentando de novo em 120 s
+2026-12-10 18:00:00 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A_ZmH-rSBpLDyuw0m385gp1"}}); tentando de novo em 120 s
+2026-12-10 18:35:35 publicando 2026-12-08-t1000 (reel_teste)
+2026-12-10 18:36:17 falhou (container 18509533972097565: Error: Media upload has failed with error code 2207076); tentando de novo em 30 s
+2026-12-10 18:37:40 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AQc5zXgEDtLuEH6gSWzgKiN"}}); tentando de novo em 60 s
+2026-12-10 18:39:31 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A4yhxLcrEtBxKXKEGJNb6JZ"}}); tentando de novo em 90 s
+2026-12-10 18:41:56 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AdDlGJk8UXITiyAiJow3XGk"}}); tentando de novo em 120 s
+2026-12-10 18:45:50 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AU1v3DkV2Ps0-7KbT48w9Za"}}); tentando de novo em 120 s
+2026-12-10 18:48:26 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"APJ-X4nDFs2USw7Y5potEWA"}}); tentando de novo em 120 s
+2026-12-10 18:51:40 ERRO 2026-12-08-t1000: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AZ2ARkUm2Esf-Wnh-dwDUEm"}}
+2026-12-10 18:51:40 publicando 2026-12-08-t1230 (reel_teste)
+2026-12-10 18:52:17 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AaXtnuW2HlRWBZvC02E_CPy"}}); tentando de novo em 30 s
+2026-12-10 18:53:38 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AMxAM14wL5LfIuxBSA-ULqg"}}); tentando de novo em 60 s
+2026-12-10 18:55:34 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"APN6nvPS7gOwpp9Zc-B4ueQ"}}); tentando de novo em 90 s
+2026-12-10 18:57:45 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AM_eSmmqM5_pGBY_6xvgelc"}}); tentando de novo em 120 s
+2026-12-10 19:00:49 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AnJ0fTQbljvnpwhTOIFWm8t"}}); tentando de novo em 120 s
+2026-12-10 19:04:00 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"APhwlxEl0_dTJcc3rXDzVjp"}}); tentando de novo em 120 s
+2026-12-10 19:05:59 publicando 2026-12-08-t1000 (reel_teste)
+2026-12-10 19:06:51 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"APykUMqZkLfZ6FBqE_GID0N"}}); tentando de novo em 30 s
+2026-12-10 19:08:14 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A14yVhfQutUl32ONEPBCcVD"}}); tentando de novo em 60 s
+2026-12-10 19:09:51 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AxEGCre5PUTbdsx-zZx2FI7"}}); tentando de novo em 90 s
+2026-12-10 19:12:49 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AamhnmKFIWV_5pAMHIEFmGN"}}); tentando de novo em 120 s
+2026-12-10 19:15:52 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ACepr6S1UeAVQAngISztmze"}}); tentando de novo em 120 s
+2026-12-10 19:18:27 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AoPr2es5EUen-cRyYJhXV-I"}}); tentando de novo em 120 s
+2026-12-10 19:21:37 ERRO 2026-12-08-t1000: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AofBAkMVBoxhRXSfYbHZKLV"}}
+2026-12-10 19:21:37 publicando 2026-12-08-t1230 (reel_teste)
+2026-12-10 19:22:15 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AD_MIS8f0DAR6wp1vvs2l7C"}}); tentando de novo em 30 s
+2026-12-10 19:24:01 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AUV8RiT1liApGVpNhfk0Ag7"}}); tentando de novo em 60 s
+2026-12-10 19:25:38 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ACip1wZaJJiEDWsFcTMQ5Uv"}}); tentando de novo em 90 s
+2026-12-10 19:28:01 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A-5Zju29XPTbKXxWaVFtS76"}}); tentando de novo em 120 s
+2026-12-10 19:31:28 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AL2Zgbp6ZSTW7l4mh5OuSXV"}}); tentando de novo em 120 s
+2026-12-10 19:34:12 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AImtNLOS-M3NywMTmm9NMPt"}}); tentando de novo em 120 s
+2026-12-10 20:00:28 publicando 2026-12-10-20 (carrossel)
+2026-12-10 20:02:00 ok 2026-12-10-20 -> https://www.instagram.com/p/DgySXqYjHVb/
+2026-12-10 20:02:00 facebook 2026-12-10-20 (carrossel)
+2026-12-10 20:02:07 ok FB 2026-12-10-20 -> https://www.facebook.com/164943927543787_2219739685589530
+2026-12-10 20:02:07 publicando 2026-12-08-t1000 (reel_teste)
+2026-12-10 20:03:09 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A24Wvg_pSpgyYTxy6f4DXtX"}}); tentando de novo em 30 s
+2026-12-10 20:04:36 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ANh0uqpw0mT0-FcVNNqEwrZ"}}); tentando de novo em 60 s
+2026-12-10 20:06:45 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A7USyvezI3lVcAvmB9Ae2F4"}}); tentando de novo em 90 s
+2026-12-10 20:09:19 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Alzktkxy8dn90ycL3OyAQKD"}}); tentando de novo em 120 s
+2026-12-10 20:12:15 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Af-pJngBsxSLGkvEnGYBo09"}}); tentando de novo em 120 s
+2026-12-10 20:15:15 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-10 20:18:09 ERRO 2026-12-08-t1000: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A1QM1QyKs7JxwE4rhTt9P0_"}}
+2026-12-10 20:18:09 publicando 2026-12-08-t1230 (reel_teste)
+2026-12-10 20:18:46 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AS1RmJqT0mdQ0OYcLSrQO8V"}}); tentando de novo em 30 s
+2026-12-10 20:19:52 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Ar968y5kqmpqX3SAJBIX-0j"}}); tentando de novo em 60 s
+2026-12-10 20:21:28 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AD8W6K-SjMhtGZ-IzwTAYT5"}}); tentando de novo em 90 s
+2026-12-10 20:23:49 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AKcO4xE9HKC8flrgUDvvZDP"}}); tentando de novo em 120 s
+2026-12-10 20:26:40 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"APoR48vmvKU2KlE5aNX9nMZ"}}); tentando de novo em 120 s
+2026-12-10 20:30:07 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A0Yi3k9dG5-5G9O1UxShv06"}}); tentando de novo em 120 s
+2026-12-10 20:38:57 publicando 2026-12-08-t1000 (reel_teste)
+2026-12-10 20:40:13 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A0CLL7tZkVYemOng4J05S5p"}}); tentando de novo em 30 s
+2026-12-10 20:42:01 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AeEWixLlkY-FakYLuwO_b1H"}}); tentando de novo em 60 s
+2026-12-10 20:43:55 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AaH1K3gtPV0EESpZWW28tXu"}}); tentando de novo em 90 s
+2026-12-10 20:46:02 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A9NmAK0TqR3HJq2LEkfrD2C"}}); tentando de novo em 120 s
+2026-12-10 20:48:40 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"APHc3n1LE4J8qiNDIF9-QGr"}}); tentando de novo em 120 s
+2026-12-10 20:51:40 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-10 20:54:40 ERRO 2026-12-08-t1000: túnel não subiu
+2026-12-10 20:54:40 publicando 2026-12-08-t1230 (reel_teste)
+2026-12-10 20:55:41 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-10 20:57:24 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ARpuv4l72CQwJeWcgIoCafA"}}); tentando de novo em 60 s
+2026-12-10 20:59:16 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ANIyWnkAxhqh6vqBwvvaZiH"}}); tentando de novo em 90 s
+2026-12-10 21:01:56 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A8i8B_9VRuSjs8UBGIJUNRl"}}); tentando de novo em 120 s
+2026-12-10 21:05:12 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AdHvMr3FXk4EVS18pIMV0bp"}}); tentando de novo em 120 s
+2026-12-10 21:07:47 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ArCDcgekqccPJ6lfJMFWtPA"}}); tentando de novo em 120 s
+2026-12-10 21:30:29 publicando 2026-12-08-t1230 (reel_teste)
+2026-12-10 21:31:56 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AAk9NWEAH5gTOppSnbEXMvr"}}); tentando de novo em 30 s
+2026-12-10 21:33:26 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-10 21:35:26 falhou (túnel não subiu); tentando de novo em 90 s
+2026-12-10 21:38:03 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AlFmL0soDKMJn1mDPK-cxp1"}}); tentando de novo em 120 s
+2026-12-10 21:41:03 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-10 21:44:03 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-10 21:47:02 ERRO 2026-12-08-t1230: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ABLNxbo1aMdgUM8bBV3E5K3"}}
+2026-12-10 21:47:02 publicando 2026-12-08-t1400 (reel_teste)
+2026-12-10 21:47:48 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Av1uiyLmYVhEg7rQnbviP27"}}); tentando de novo em 30 s
+2026-12-10 21:49:18 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-10 21:51:18 falhou (túnel não subiu); tentando de novo em 90 s
+2026-12-10 21:53:48 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-10 21:56:24 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AITX737zJTcrU0rcuMEiJxz"}}); tentando de novo em 120 s
+2026-12-10 21:59:24 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-10 22:59:10 teses: vencedora leilao, morta aluguel_normal
+2026-12-10 22:59:10 publicando 2026-12-08-t1230 (reel_teste)
+2026-12-10 22:59:50 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AIONq0oTN_4Cik9PrlatUYC"}}); tentando de novo em 30 s
+2026-12-10 23:00:47 falhou (container 18509577844097565: Error: Media upload has failed with error code 2207077); tentando de novo em 60 s
+2026-12-10 23:02:47 falhou (túnel não subiu); tentando de novo em 90 s
+2026-12-10 23:05:17 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-10 23:08:17 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-10 23:11:41 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AXDIK4wOh8jE98o60ruNpe9"}}); tentando de novo em 120 s
+2026-12-10 23:14:41 ERRO 2026-12-08-t1230: túnel não subiu
+2026-12-10 23:14:41 publicando 2026-12-08-t1400 (reel_teste)
+2026-12-10 23:15:28 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Ams_h9LKm1U8ahIxU6a4Hmw"}}); tentando de novo em 30 s
+2026-12-10 23:16:58 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-10 23:18:43 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Ar_0bQovwvn-8VvV9L5cPjB"}}); tentando de novo em 90 s
+2026-12-10 23:21:03 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AWQQA7tZgyHJ20k3ToBTf21"}}); tentando de novo em 120 s
+2026-12-10 23:24:03 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-10 23:26:56 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AUrovp-OB1pO2ASYW4MgElt"}}); tentando de novo em 120 s
+2026-12-10 23:29:28 publicando 2026-12-08-t1230 (reel_teste)
+2026-12-10 23:30:30 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-10 23:31:54 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AeFAPOYdtvBlt4qdcxb-ZUa"}}); tentando de novo em 60 s
+2026-12-10 23:33:57 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AJHseKSt_wRUzN4B6Z3K5g3"}}); tentando de novo em 90 s
+2026-12-10 23:36:27 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-10 23:39:27 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-10 23:42:27 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-10 23:45:27 ERRO 2026-12-08-t1230: túnel não subiu
+2026-12-10 23:45:27 publicando 2026-12-08-t1400 (reel_teste)
+2026-12-10 23:46:08 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AuXNV2Kxv4ln0-HufLxjOyI"}}); tentando de novo em 30 s
+2026-12-10 23:47:17 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AZO76uRK60KM55DzMjUwmdo"}}); tentando de novo em 60 s
+2026-12-10 23:49:27 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AdikfVWYZfcLP5NvKGHV4-t"}}); tentando de novo em 90 s
+2026-12-10 23:51:33 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Ado-tA3s42IDlSz0TR4_skf"}}); tentando de novo em 120 s
+2026-12-10 23:54:33 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-10 23:57:33 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 00:56:13 publicando 2026-12-08-t1230 (reel_teste)
+2026-12-11 00:57:15 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-11 00:58:45 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-11 01:01:03 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AX6eZjDerKzLHxrf73f04bg"}}); tentando de novo em 90 s
+2026-12-11 01:03:33 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 01:06:33 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 01:09:42 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AnewyYMjiyJfQMFlYwIErJ_"}}); tentando de novo em 120 s
+2026-12-11 01:12:58 ERRO 2026-12-08-t1230: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AffZRD32ReMhPYEHdukZDOH"}}
+2026-12-11 01:12:58 publicando 2026-12-08-t1400 (reel_teste)
+2026-12-11 01:13:55 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A4Bh7BGnw2YDnqkCjb2q4D1"}}); tentando de novo em 30 s
+2026-12-11 01:15:25 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-11 01:17:29 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AIcUcf3kGhW-KclLsMvNL9F"}}); tentando de novo em 90 s
+2026-12-11 01:19:53 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AyQiS_h4sDIQX5aguRg9QEx"}}); tentando de novo em 120 s
+2026-12-11 01:22:53 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 01:25:53 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 06:00:31 publicando 2026-12-11-06 (reel)
+2026-12-11 06:01:03 ok 2026-12-11-06 -> https://www.instagram.com/reel/DgzW4veNgIP/
+2026-12-11 06:01:15 ADS ok 2026-12-11-06: R$ 16.00 por 24h (conjunto 120253082100620283)
+2026-12-11 06:01:15 facebook 2026-12-11-06 (reel)
+2026-12-11 06:01:23 ok FB 2026-12-11-06 -> https://www.facebook.com/reel/1102500242835798
+2026-12-11 06:01:23 publicando 2026-12-08-t1230 (reel_teste)
+2026-12-11 06:02:25 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-11 06:04:32 falhou ({"error":{"message":"An unexpected error has occurred. Please retry your request later.","code":2,"type":"OAuthException","is_transient":true,"fbtrace_id":"AXEn8QMZohBtY2V5tgK7KKf"}}); tentando de novo em 60 s
+2026-12-11 06:06:15 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AKTX5GScQbCz79tzQXCllrn"}}); tentando de novo em 90 s
+2026-12-11 06:08:45 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 06:11:45 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 06:14:45 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 06:17:45 ERRO 2026-12-08-t1230: túnel não subiu
+2026-12-11 06:17:45 publicando 2026-12-08-t1400 (reel_teste)
+2026-12-11 06:18:46 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-11 06:20:16 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-11 06:22:16 falhou (túnel não subiu); tentando de novo em 90 s
+2026-12-11 06:25:19 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AOKiHiPoOAHUbY1qYW-NWXe"}}); tentando de novo em 120 s
+2026-12-11 06:28:19 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 07:00:47 publicando 2026-12-08-t1230 (reel_teste)
+2026-12-11 07:01:32 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AJId9BsylxEqzCb-AzYbuul"}}); tentando de novo em 30 s
+2026-12-11 07:03:02 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-11 07:04:38 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AXO6J2eGaYhpowwNjQqpTDy"}}); tentando de novo em 90 s
+2026-12-11 07:07:17 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A4vDqLvZ61dYAv_MezF-O1E"}}); tentando de novo em 120 s
+2026-12-11 07:10:17 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 07:13:01 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AWae2Q7NwiIaoD1oYFqYBCu"}}); tentando de novo em 120 s
+2026-12-11 07:15:59 ERRO 2026-12-08-t1230: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AD-O3XQifa_3QUexayDWoP1"}}
+2026-12-11 07:15:59 publicando 2026-12-08-t1400 (reel_teste)
+2026-12-11 07:17:38 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A1loMvO_tIOxUOdG0O5dn73"}}); tentando de novo em 30 s
+2026-12-11 07:19:08 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-11 07:21:05 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A_Pd3e0zVm2kOxVOmc3w1x7"}}); tentando de novo em 90 s
+2026-12-11 07:23:35 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 07:26:35 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 07:29:35 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 08:30:34 publicando 2026-12-08-t1400 (reel_teste)
+2026-12-11 08:31:35 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-11 08:33:05 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-11 08:35:05 falhou (túnel não subiu); tentando de novo em 90 s
+2026-12-11 08:37:35 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 08:40:35 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 08:43:35 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 08:46:26 ERRO 2026-12-08-t1400: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AttBT8WYy8O0KUfHzMi-ZXS"}}
+2026-12-11 08:46:26 publicando 2026-12-08-t1530 (reel_teste)
+2026-12-11 08:47:32 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AHrqpdxEAurPBvrPdJqPP5U"}}); tentando de novo em 30 s
+2026-12-11 08:48:36 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AomZdJrFQW9NaeglCemj4LY"}}); tentando de novo em 60 s
+2026-12-11 08:50:11 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AwPlOKxxalBGXo6JCtSZxeM"}}); tentando de novo em 90 s
+2026-12-11 08:52:41 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 08:55:41 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 08:58:32 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AO4qn12nson_M3Pb67Dc31G"}}); tentando de novo em 120 s
+2026-12-11 09:00:55 publicando 2026-12-08-t1400 (reel_teste)
+2026-12-11 09:01:57 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-11 09:03:27 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-11 09:05:35 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AhxEYf0wPuTKMhgGPchqOg0"}}); tentando de novo em 90 s
+2026-12-11 09:08:05 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 09:11:05 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 09:14:05 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 09:17:05 ERRO 2026-12-08-t1400: túnel não subiu
+2026-12-11 09:17:05 publicando 2026-12-08-t1530 (reel_teste)
+2026-12-11 09:18:20 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A6jO7Yi850GeVMS_AJnAoto"}}); tentando de novo em 30 s
+2026-12-11 09:19:50 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-11 09:21:50 falhou (túnel não subiu); tentando de novo em 90 s
+2026-12-11 09:24:20 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 09:27:20 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 09:30:03 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Agmv166y_DJHUenEZemNo1t"}}); tentando de novo em 120 s
+2026-12-11 10:00:36 publicando 2026-12-08-t1400 (reel_teste)
+2026-12-11 10:01:59 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"As97ig1kqIeudshone9uNTq"}}); tentando de novo em 30 s
+2026-12-11 10:03:29 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-11 10:05:34 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AAhOthEn5RSb7gjEb_8EVO5"}}); tentando de novo em 90 s
+2026-12-11 10:08:04 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 10:11:29 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Au8jJ9asW_QmrQ935QJCpGl"}}); tentando de novo em 120 s
+2026-12-11 10:14:29 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 10:17:29 ERRO 2026-12-08-t1400: túnel não subiu
+2026-12-11 10:17:29 publicando 2026-12-08-t1530 (reel_teste)
+2026-12-11 10:18:31 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-11 10:20:01 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-11 10:21:55 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AVab_8fNpopUKAHun9WIFV4"}}); tentando de novo em 90 s
+2026-12-11 10:24:25 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 10:27:05 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AXrIvwVkwakM_grDq4metya"}}); tentando de novo em 120 s
+2026-12-11 10:30:05 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 10:57:49 publicando 2026-12-11-11 (imagem)
+2026-12-11 10:58:06 ok 2026-12-11-11 -> https://www.instagram.com/p/Dgz47AfjJNH/
+2026-12-11 10:58:06 facebook 2026-12-11-11 (imagem)
+2026-12-11 10:58:10 ok FB 2026-12-11-11 -> https://www.facebook.com/164943927543787_2220444015519097
+2026-12-11 10:58:10 publicando 2026-12-08-t1400 (reel_teste)
+2026-12-11 10:59:07 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AKRBxNEqA3JadcecfkEEhEW"}}); tentando de novo em 30 s
+2026-12-11 11:00:37 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-11 11:02:37 falhou (túnel não subiu); tentando de novo em 90 s
+2026-12-11 11:05:01 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ATR2mbxo6xwsoAcG1Wtldl6"}}); tentando de novo em 120 s
+2026-12-11 11:08:01 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 11:10:58 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A7NtINbfrj4YWNyQG2lC8Vy"}}); tentando de novo em 120 s
+2026-12-11 11:13:58 ERRO 2026-12-08-t1400: túnel não subiu
+2026-12-11 11:13:58 publicando 2026-12-08-t1530 (reel_teste)
+2026-12-11 11:14:48 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A8nyKV-ESP_auiVqkC7pUiy"}}); tentando de novo em 30 s
+2026-12-11 11:16:18 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-11 11:18:46 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ALoxjtksLc-rm-mb7RfJePd"}}); tentando de novo em 90 s
+2026-12-11 11:21:14 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A_MuSIop-K-ZZoeWIgtHFRi"}}); tentando de novo em 120 s
+2026-12-11 11:24:14 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 11:28:06 publicando 2026-12-08-t1400 (reel_teste)
+2026-12-11 11:28:59 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ALElRKeZlITMG2zvxNPZgqx"}}); tentando de novo em 30 s
+2026-12-11 11:30:29 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-11 11:32:29 falhou (túnel não subiu); tentando de novo em 90 s
+2026-12-11 11:35:08 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AiI6JsksAXueYZ2q3spBo8e"}}); tentando de novo em 120 s
+2026-12-11 11:38:08 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 11:41:04 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ASpQ1Q_k-88sXrJTXSLBnL5"}}); tentando de novo em 120 s
+2026-12-11 11:44:24 ERRO 2026-12-08-t1400: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AZD8nC4-U5fiNkEacReIZkw"}}
+2026-12-11 11:44:24 publicando 2026-12-08-t1530 (reel_teste)
+2026-12-11 11:45:26 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-11 11:46:33 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AnjQF7zhSZnl524InegPpVB"}}); tentando de novo em 60 s
+2026-12-11 11:48:33 falhou (túnel não subiu); tentando de novo em 90 s
+2026-12-11 11:50:43 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AgNpd8fwTqVh5TB6Ooqe-FW"}}); tentando de novo em 120 s
+2026-12-11 11:53:43 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 11:56:43 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 12:30:32 publicando 2026-12-11-13 (imagem)
+2026-12-11 12:31:45 ok 2026-12-11-13 -> https://www.instagram.com/p/Dg0DpDFDGke/
+2026-12-11 12:31:45 facebook 2026-12-11-13 (imagem)
+2026-12-11 12:31:48 ok FB 2026-12-11-13 -> https://www.facebook.com/164943927543787_2220553538841478
+2026-12-11 12:31:48 publicando 2026-12-08-t1400 (reel_teste)
+2026-12-11 12:32:31 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A5q6F2TMckLCfhICbHB-9iu"}}); tentando de novo em 30 s
+2026-12-11 12:34:01 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-11 12:36:56 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AaX0jTH7MMYawkjP3KDXF9T"}}); tentando de novo em 90 s
+2026-12-11 12:40:16 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A83G0khbfQVoti12MQZ1LVn"}}); tentando de novo em 120 s
+2026-12-11 12:43:16 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 12:46:16 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 12:49:16 ERRO 2026-12-08-t1400: túnel não subiu
+2026-12-11 12:49:16 publicando 2026-12-08-t1530 (reel_teste)
+2026-12-11 12:50:19 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-11 12:51:49 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-11 12:53:57 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A4C0AFm87qbKT8m3lGzVmg_"}}); tentando de novo em 90 s
+2026-12-11 12:56:27 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 12:59:27 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 13:01:24 publicando 2026-12-08-t1530 (reel_teste)
+2026-12-11 13:02:11 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AauR9YK1Z90GG3uPj9AczCW"}}); tentando de novo em 30 s
+2026-12-11 13:04:23 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ASco6bGBzHkrkLbgGLBHOVy"}}); tentando de novo em 60 s
+2026-12-11 13:06:23 falhou (túnel não subiu); tentando de novo em 90 s
+2026-12-11 13:08:29 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ALGDoZinL5rUUI2Ug4HchgO"}}); tentando de novo em 120 s
+2026-12-11 13:11:40 falhou (container 18509743882097565: Error: Media upload has failed with error code 2207077); tentando de novo em 120 s
+2026-12-11 13:16:13 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A5GRTERrk03y9EvOQ6PFqwi"}}); tentando de novo em 120 s
+2026-12-11 13:19:06 ERRO 2026-12-08-t1530: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A78F1MvF52scjC_MxX7c69E"}}
+2026-12-11 13:19:06 publicando 2026-12-08-t1730 (reel_teste)
+2026-12-11 13:20:37 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AzIgVmP6_6cLswYVKhVsBEP"}}); tentando de novo em 30 s
+2026-12-11 13:22:50 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AWH9kKpC-OdvDh_CDAVuj4J"}}); tentando de novo em 60 s
+2026-12-11 13:24:54 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"An9azSjP83-7rnTYEvKZr3x"}}); tentando de novo em 90 s
+2026-12-11 13:27:24 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 13:30:02 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Ah2go02uIK8wN7miCNhwUCg"}}); tentando de novo em 120 s
+2026-12-11 14:00:34 publicando 2026-12-08-t1530 (reel_teste)
+2026-12-11 14:02:43 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A5lmwjCKZGCPQrY_yNhxUyw"}}); tentando de novo em 30 s
+2026-12-11 14:04:13 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-11 14:07:17 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AFGbBdPQyWYYz8b9iR6YBox"}}); tentando de novo em 90 s
+2026-12-11 14:09:47 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 14:12:47 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 14:15:47 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 14:18:24 ERRO 2026-12-08-t1530: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AZaNOGyjwCRB7oPeOFn6-Ez"}}
+2026-12-11 14:18:24 publicando 2026-12-08-t1730 (reel_teste)
+2026-12-11 14:20:05 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AM7_D376azBJyHAiI5lcMqi"}}); tentando de novo em 30 s
+2026-12-11 14:21:35 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-11 14:25:03 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Ali2cMFPVexR7awWure4PNb"}}); tentando de novo em 90 s
+2026-12-11 14:27:33 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 14:30:33 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 14:48:19 publicando 2026-12-08-t1530 (reel_teste)
+2026-12-11 14:49:29 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AqJm1XBjvEuLsEYs6h9aqH3"}}); tentando de novo em 30 s
+2026-12-11 14:51:22 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AJBUfGNhFsQeTvgLAK4HTki"}}); tentando de novo em 60 s
+2026-12-11 14:53:22 falhou (túnel não subiu); tentando de novo em 90 s
+2026-12-11 14:55:36 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ANdcbwt_ikWPe4UYXpq0dLP"}}); tentando de novo em 120 s
+2026-12-11 14:58:14 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A0q6GJjWP7MSiCaqPU02YLf"}}); tentando de novo em 120 s
+2026-12-11 15:00:55 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AY-RLpr9kYm9synnQK5xLOB"}}); tentando de novo em 120 s
+2026-12-11 15:04:08 ERRO 2026-12-08-t1530: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Ac_BLVJn216Bvqb-qWUmElE"}}
+2026-12-11 15:04:08 publicando 2026-12-08-t1730 (reel_teste)
+2026-12-11 15:05:10 falhou (túnel não subiu); tentando de novo em 30 s
+2026-12-11 15:06:17 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AUwBOZA42xmGiN26P--G8PV"}}); tentando de novo em 60 s
+2026-12-11 15:08:17 falhou (túnel não subiu); tentando de novo em 90 s
+2026-12-11 15:11:29 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Ar5Fa9CloGl_q8quFL0Q-I4"}}); tentando de novo em 120 s
+2026-12-11 15:15:02 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ARzfBHeciOdlwQGa31GHo4B"}}); tentando de novo em 120 s
+2026-12-11 15:17:56 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AAfgP7u5dosf6AmfaFmKabF"}}); tentando de novo em 120 s
+2026-12-11 15:30:29 publicando 2026-12-08-t1530 (reel_teste)
+2026-12-11 15:31:25 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AezqMAMzDJvT-SZWEbua1OX"}}); tentando de novo em 30 s
+2026-12-11 15:32:55 falhou (túnel não subiu); tentando de novo em 60 s
+2026-12-11 15:34:37 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Ape6vyuCrA9v9RdrRucZSec"}}); tentando de novo em 90 s
+2026-12-11 15:36:59 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A8SmHrcaALhcUQd5V7VS1tZ"}}); tentando de novo em 120 s
+2026-12-11 15:39:56 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AGao4qYas3X9MybkTRalv87"}}); tentando de novo em 120 s
+2026-12-11 15:42:56 falhou (túnel não subiu); tentando de novo em 120 s
+2026-12-11 15:45:29 ERRO 2026-12-08-t1530: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A20ekHUE2mWSvwEXXwR0zJp"}}
+2026-12-11 15:45:29 publicando 2026-12-08-t1730 (reel_teste)
+2026-12-11 15:46:06 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Azu_Uk4wM46hAM9Pv6E9emJ"}}); tentando de novo em 30 s
+2026-12-11 15:47:49 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ASdSWDfWZtCSAJibjZ9vl4T"}}); tentando de novo em 60 s
+2026-12-11 15:49:52 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A59NEKJjBDaWDmnbzmqG0Ak"}}); tentando de novo em 90 s
+2026-12-11 15:52:00 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AXMcbMPgwDBfweW-B1Fmjy6"}}); tentando de novo em 120 s
+2026-12-11 15:54:37 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Ailngto9JVkpbWTSV-gd3DS"}}); tentando de novo em 120 s
+2026-12-11 15:57:49 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AgWPQFhOrf1jWbfBAZF9apk"}}); tentando de novo em 120 s
+2026-12-11 16:00:50 publicando 2026-12-11-16 (reel)
+2026-12-11 16:01:25 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 30 s
+2026-12-11 16:02:27 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 60 s
+2026-12-11 16:04:01 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 90 s
+2026-12-11 16:06:05 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 120 s
+2026-12-11 16:08:39 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 120 s
+2026-12-11 16:11:13 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 120 s
+2026-12-11 16:13:45 ERRO 2026-12-11-16: upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+2026-12-11 16:13:45 publicando 2026-12-08-t1530 (reel_teste)
+2026-12-11 16:14:22 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AA5JtSujTP-K_KlKsrp9y_3"}}); tentando de novo em 30 s
+2026-12-11 16:16:24 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AfwPcnfc32lCmUf9aGUVn5J"}}); tentando de novo em 60 s
+2026-12-11 16:18:01 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A9KIlS-0ZRrcA4_K_etaFMM"}}); tentando de novo em 90 s
+2026-12-11 16:20:08 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AWvRwtJFfeC7uni8mBRU_QE"}}); tentando de novo em 120 s
+2026-12-11 16:23:54 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AXeNVXn_Tel7QYjxEgs1fwZ"}}); tentando de novo em 120 s
+2026-12-11 16:26:37 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AoTaR9PiDxq0XeQx6A3J_Rz"}}); tentando de novo em 120 s
+2026-12-11 16:29:21 ERRO 2026-12-08-t1530: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"ANp5M98ylWLpe5xaCMBbQ8n"}}
+2026-12-11 16:29:21 publicando 2026-12-08-t1730 (reel_teste)
+2026-12-11 16:29:59 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AnMeZZfN3A7ex-9Mo6c6YFf"}}); tentando de novo em 30 s
+2026-12-11 16:43:34 publicando 2026-12-11-16 (reel)
+2026-12-11 16:44:08 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 30 s
+2026-12-11 16:45:11 ok 2026-12-11-16 -> https://www.instagram.com/reel/Dg0gmbeBXzd/
+2026-12-11 16:45:25 ADS ok 2026-12-11-16: R$ 16.00 por 24h (conjunto 120253092470070283)
+2026-12-11 16:45:25 facebook 2026-12-11-16 (reel)
+2026-12-11 16:45:35 ok FB 2026-12-11-16 -> https://www.facebook.com/reel/1472196864416314
+2026-12-11 16:45:35 publicando 2026-12-08-t1530 (reel_teste)
+2026-12-11 16:47:03 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Arj0sa6qkTZW7BtDyuN_q-L"}}); tentando de novo em 30 s
+2026-12-11 16:48:31 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AgitZobDmLeRD9U6EKNxDMG"}}); tentando de novo em 60 s
+2026-12-11 16:50:09 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AQ6w1h20ShtBsBRdjddmDiL"}}); tentando de novo em 90 s
+2026-12-11 16:52:32 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"At8jSbd_rFZnr_20HW4JhGe"}}); tentando de novo em 120 s
+2026-12-11 16:55:13 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AkLIVdPW3K9FfHDX3cE-oDk"}}); tentando de novo em 120 s
+2026-12-11 16:58:22 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Ai9AMxqclBKmY7lzBS97Jc8"}}); tentando de novo em 120 s
+2026-12-11 17:01:20 ERRO 2026-12-08-t1530: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AFwH0SAen4gr7NHFXLqSzyH"}}
+2026-12-11 17:01:20 publicando 2026-12-08-t1730 (reel_teste)
+2026-12-11 17:02:25 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AvT2Cq9aIuRAekgopT09WGb"}}); tentando de novo em 30 s
+2026-12-11 17:03:32 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AOn5ADJC9KGiSN4iv1f5fPF"}}); tentando de novo em 60 s
+2026-12-11 17:05:21 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Agon3JBHbA8iWf-CJ2Kfdu1"}}); tentando de novo em 90 s
+2026-12-11 17:09:05 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Aye6oCFmowGnWSCgfa5zQlQ"}}); tentando de novo em 120 s
+2026-12-11 17:11:59 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Ar94Dezz1oJOn-i-iN8EUeo"}}); tentando de novo em 120 s
+2026-12-11 17:30:30 publicando 2026-12-08-t1730 (reel_teste)
+2026-12-11 17:32:32 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AV0X0MpZja48gERhtY9LfIF"}}); tentando de novo em 30 s
+2026-12-11 17:33:41 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AENEY6fwt02VOWAU0ELHuwr"}}); tentando de novo em 60 s
+2026-12-11 17:35:18 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AcacsLHTPXA_1N6rf3Qy98W"}}); tentando de novo em 90 s
+2026-12-11 17:37:25 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AaYwGB1MCl75BO27QX2RVDs"}}); tentando de novo em 120 s
+2026-12-11 17:40:01 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AjEH8D4RvbPfjQ1XNrpjGMi"}}); tentando de novo em 120 s
+2026-12-11 17:43:51 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AfvuaXgglDzZ_Bvu44CWI_E"}}); tentando de novo em 120 s
+2026-12-11 17:46:28 ERRO 2026-12-08-t1730: {"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AIFlKEmV9KKsjkIkrlBpJiQ"}}
+2026-12-11 17:46:28 publicando 2026-12-08-t1900 (reel_teste)
+2026-12-11 17:47:26 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AYx4wchafiTzpAE6OpobGn-"}}); tentando de novo em 30 s
+2026-12-11 17:48:53 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"A3C6obB6F_-AgBghrq4SyJV"}}); tentando de novo em 60 s
+2026-12-11 17:51:31 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AnfbK2SmN_EQjZW3r0PK3vZ"}}); tentando de novo em 90 s
+2026-12-11 17:53:38 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"Av8XfuQn5SjtHPX2Nx51vg1"}}); tentando de novo em 120 s
+2026-12-11 17:56:14 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AYKe3i0lH1EwEcaiKbQXdQ7"}}); tentando de novo em 120 s
+2026-12-11 17:59:11 falhou ({"error":{"message":"User is performing too many actions","code":9,"type":"OAuthException","error_subcode":2207078,"is_transient":false,"error_user_msg":"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.","error_user_title":"Limite excedido para postar reels de teste","fbtrace_id":"AhHlEMOTMqLigfHIQYOPwGS"}}); tentando de novo em 120 s

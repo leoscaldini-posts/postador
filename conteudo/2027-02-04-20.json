@@ -1,0 +1,53 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER R$ 3 MIL DE ALUGUEL",
+   "titulo": "O que a **bala na avenida** ensina sobre imóvel"
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "Onde já tem fluxo, vende",
+   "titulo": "Mesma lógica",
+   "colunas": [
+    {
+     "rotulo": "Na avenida",
+     "valor": "Bala",
+     "nota": "água, chocolate: vende porque já tem gente passando"
+    },
+    {
+     "rotulo": "No imóvel",
+     "valor": "Aluguel",
+     "nota": "já tem gente procurando onde morar",
+     "destaque": true
+    }
+   ]
+  },
+  {
+   "tipo": "topico",
+   "kicker": "Por que tem fluxo",
+   "titulo": "Comprar ficou difícil",
+   "texto": [
+    "Imóvel caro, sem entrada, financiamento negado, nome negativado.",
+    "Quem não compra, **aluga**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "kicker": "Seu papel",
+   "titulo": "Posicionar o ativo",
+   "texto": [
+    "Você não cria a demanda.",
+    "Você coloca o seu imóvel **bem no meio dela**."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Fluxo primeiro, imóvel depois",
+   "texto": [
+    "Compra onde **já tem gente procurando**."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

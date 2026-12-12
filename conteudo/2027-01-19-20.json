@@ -1,0 +1,52 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "SEM BANCO NO MEIO",
+   "titulo": "Por que no consórcio **ninguém paga juros**"
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Todo mês, o grupo junta",
+   "numero": "R$ 10 mil",
+   "texto": [
+    "10 pessoas pagando **R$ 1.000** cada."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "kicker": "Como sai o carro",
+   "titulo": "Sorteio todo mês",
+   "texto": [
+    "Com R$ 10 mil na conta, **um é sorteado** e leva o carro.",
+    "Em 10 meses, todo mundo tem o seu."
+   ]
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "De onde vem o dinheiro",
+   "titulo": "Ninguém emprestou nada",
+   "colunas": [
+    {
+     "rotulo": "Empréstimo",
+     "valor": "Banco",
+     "nota": "alguém empresta e cobra juros"
+    },
+    {
+     "rotulo": "Consórcio",
+     "valor": "Grupo",
+     "nota": "o saldo vem das próprias parcelas",
+     "destaque": true
+    }
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Consórcio puro e simples",
+   "texto": [
+    "Todo o saldo liberado veio **do próprio grupo**."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

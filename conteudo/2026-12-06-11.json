@@ -1,0 +1,24 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE RECEBE R$ 1.500 DE ALUGUEL",
+   "titulo": "Depende da **combinação**",
+   "colunas": [
+    {
+     "rotulo": "Parcela",
+     "valor": "R$ 2.000",
+     "nota": "por mês"
+    },
+    {
+     "rotulo": "Aluguel",
+     "valor": "R$ 1.500",
+     "nota": "entra de locação"
+    }
+   ],
+   "texto": [
+    "Nesse caso você continua aportando. O objetivo é ele **se pagar sozinho** e sobrar pra comprar mais imóveis."
+   ]
+  }
+ ]
+}

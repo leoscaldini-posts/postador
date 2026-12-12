@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE TEM IMÓVEL DE R$ 1 MILHÃO",
+   "titulo": "Capital de giro **sem juros absurdos**",
+   "colunas": [
+    {
+     "rotulo": "Empréstimo no banco",
+     "valor": "Juros alto",
+     "nota": "pagando um absurdo pros bancos"
+    },
+    {
+     "rotulo": "Consórcio",
+     "valor": "Barato",
+     "nota": "usa seus imóveis, como home equity",
+     "destaque": true
+    }
+   ],
+   "texto": [
+    "O consórcio é um **mercado financeiro paralelo**, completo."
+   ]
+  }
+ ]
+}

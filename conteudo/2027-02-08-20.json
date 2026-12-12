@@ -1,0 +1,53 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER INVESTIR R$ 1 MILHÃO",
+   "titulo": "Pra alugar agora: **faça x evite**"
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "O que eu recomendo",
+   "titulo": "Kitnet, não alto padrão",
+   "colunas": [
+    {
+     "rotulo": "Faça",
+     "valor": "Kitnet",
+     "nota": "convencional, aluga normal ou por temporada",
+     "destaque": true
+    },
+    {
+     "rotulo": "Evite",
+     "valor": "Alto padrão",
+     "nota": "pra locação, não vai por aí"
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Duas portas de entrada",
+   "titulo": "Como entrar",
+   "itens": [
+    "Comprar terreno e **construir kitnets**",
+    "Arrematar apê de **baixo padrão**"
+   ]
+  },
+  {
+   "tipo": "topico",
+   "kicker": "Por que agora",
+   "titulo": "Surfa a onda",
+   "texto": [
+    "A situação econômica deve seguir assim **por muitos anos**.",
+    "E o imóvel **não perde valor**."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "A bola da vez é **kitnet**",
+   "texto": [
+    "Entra no fluxo enquanto ele tá aí."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

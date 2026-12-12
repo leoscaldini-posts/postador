@@ -1,0 +1,48 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER ARREMATAR R$ 800 MIL",
+   "titulo": "“Consórcio **não serve** pra leilão”",
+   "sub": "Serve, com a garantia certa"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "O problema",
+   "titulo": "Prazo de **24 horas**",
+   "texto": [
+    "Ganhou o leilão, recebe o boleto.",
+    "E tem 24 horas pra pagar."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "A saída",
+   "titulo": "O imóvel que você **já tem**",
+   "texto": [
+    "Imóvel quitado no seu nome.",
+    "Alienado em cartório como garantia no consórcio da Ademicon."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "O resultado",
+   "titulo": "Pago em **24 horas**",
+   "texto": [
+    "A Ademicon paga sem nem olhar pro imóvel arrematado.",
+    "Porque a garantia é o outro."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "O quitado **destrava** o leilão",
+   "texto": [
+    "Seu imóvel pago vira a garantia pro próximo."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

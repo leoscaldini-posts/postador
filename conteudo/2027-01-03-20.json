@@ -1,0 +1,38 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER R$ 1,6 MILHÃO EM IMÓVEL",
+   "titulo": "Fora da **roda dos ratos**",
+   "sub": "O que um patrimônio milionário te dá"
+  },
+  {
+   "tipo": "topico",
+   "kicker": "Daqui a 18 anos",
+   "titulo": "A renda pode mudar",
+   "texto": [
+    "Talvez a renda do imóvel não seja a que você quer.",
+    "Talvez a renda fixa esteja diferente.",
+    "Tudo bem, **você escolhe**."
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Suas opções",
+   "titulo": "Você pode",
+   "itens": [
+    "Vender e aplicar na **renda fixa**",
+    "Aplicar num **fundo imobiliário**",
+    "Vender e **morar em outro país**"
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Dinheiro na mão **pra decidir**",
+   "texto": [
+    "Você não fica preso a um trabalho que tem que ir todo dia."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

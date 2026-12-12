@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE QUER FINANCIAR R$ 600 MIL",
+   "titulo": "Antes dava. **Hoje não**.",
+   "colunas": [
+    {
+     "rotulo": "Anos atrás",
+     "valor": "Dava",
+     "nota": "taxa menor e imóvel mais barato"
+    },
+    {
+     "rotulo": "Hoje",
+     "valor": "Não dá",
+     "nota": "imóvel caro, aluguel rendendo menos, crédito escasso",
+     "destaque": true
+    }
+   ],
+   "texto": [
+    "O aluguel não cobre a parcela. **O imóvel não se paga sozinho**."
+   ]
+  }
+ ]
+}

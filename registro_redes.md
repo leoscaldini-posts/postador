@@ -1,0 +1,46 @@
+# Registro por rede
+
+Atualizado 10/12 13:17. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **40** (2 por dia → ~20 dias)
+
+| Conteúdo | Tipo | Instagram | TikTok | LinkedIn |
+|---|---|---|---|---|
+| 2026-12-10-13 Oferta detalhe [650000] | imagem | [2026-12-10](https://www.instagram.com/p/Dgxe8OiD1Y3/) | —   | —   |
+| 2026-12-10-11 Carrossel: Lance não é custo | carrossel | [2026-12-10](https://www.instagram.com/p/DgxUnkQCZLm/) | —   | —   |
+| 2026-12-09-06 Taxa não é juros | reel | [2026-12-09](https://www.instagram.com/reel/DguNVVyK-PY/) | —   | —   |
+| 2026-12-08-20 Carrossel: 14% x 4,55% ao ano | carrossel | [2026-12-08](https://www.instagram.com/p/DgtI-5jgX3w/) | —   | —   |
+| 2026-12-08-16 14% x 4,55% ao ano | reel | [2026-12-08](https://www.instagram.com/reel/DgstKedM-1x/) | —   | —   |
+| 2026-12-08-13 Oferta detalhe [600000] | imagem | [2026-12-08](https://www.instagram.com/p/DgsVKYcHLoT/) | —   | —   |
+| 2026-12-08-11 Estático: Financiar não é alavanca | imagem | [2026-12-08](https://www.instagram.com/p/DgsK4ZkkSvf/) | —   | —   |
+| 2026-12-08-06 Financiar não é alavanca | reel | [2026-12-08](https://www.instagram.com/reel/DgrohM9sACF/) | —   | —   |
+| 2026-12-07-20 Estático: 35 anos pagando | imagem | [2026-12-07](https://www.instagram.com/p/DgqkBMyj_hW/) | —   | —   |
+| 2026-12-07-16 35 anos pagando | reel | [2026-12-07](https://www.instagram.com/reel/DgqIZJAxlDi/) | —   | —   |
+| 2026-12-07-13 Oferta numero [1000000] | imagem | [2026-12-07](https://www.instagram.com/p/DgpwZFuJe0D/) | —   | —   |
+| 2026-12-07-11 Estático: O real vai continuar perdendo | imagem | [2026-12-07](https://www.instagram.com/p/DgpmOzajqG4/) | —   | —   |
+| 2026-12-07-06 O real vai continuar perdendo | reel | [2026-12-07](https://www.instagram.com/reel/DgpDuFaBEsH/) | —   | —   |
+| 2026-12-06-20 Estático: O financiado não se paga | imagem | [2026-12-06](https://www.instagram.com/p/Dgn-1aDjdrg/) | —   | —   |
+| 2026-12-06-16 O financiado não se paga | reel | [2026-12-06](https://www.instagram.com/reel/DgnjkbpPPqc/) | —   | —   |
+| 2026-12-06-13 Oferta detalhe [550000] | imagem | [2026-12-06](https://www.instagram.com/p/DgnLt3cDDwg/) | —   | —   |
+| 2026-12-06-11 Carrossel: R$ 1,2 milhão no lixo | carrossel | [2026-12-06](https://www.instagram.com/p/DgnBX_cGtov/) | —   | —   |
+| 2026-12-06-06 R$ 1,2 milhão no lixo | reel | [2026-12-06](https://www.instagram.com/reel/Dgme6AwsQ6M/) | —   | —   |
+| 2026-12-05-20 Carrossel: Por que não financiar | carrossel | [2026-12-05](https://www.instagram.com/p/DglZ8c1DF-K/) | —   | —   |
+| 2026-12-05-16 Por que não financiar | reel | [2026-12-05](https://www.instagram.com/reel/Dgk-yatRkly/) | —   | —   |
+| 2026-12-05-13 Oferta tabela [500000, 750000, 1000000] | imagem | [2026-12-05](https://www.instagram.com/p/DgkmwpvmAGd/) | —   | —   |
+| 2026-12-05-11 Estático: O imóvel que se paga | imagem | [2026-12-05](https://www.instagram.com/p/DgkcgdmminX/) | —   | —   |
+| 2026-12-05-06 O imóvel que se paga | reel | [2026-12-05](https://www.instagram.com/reel/Dgj6HfPuOmV/) | —   | —   |
+| 2026-12-04-20 Carrossel: 922 mil x 2 milhões | carrossel | [2026-12-04](https://www.instagram.com/p/Dgi1iUgDWBi/) | —   | —   |
+| 2026-12-04-16 922 mil x 2 milhões | reel | [2026-12-04](https://www.instagram.com/reel/DgiaHhcPWpN/) | —   | —   |
+| 2026-12-04-13 Oferta detalhe [500000] | imagem | [2026-12-04](https://www.instagram.com/p/DgiB-UQEURj/) | —   | —   |
+| 2026-12-04-11 Carrossel: 3 imóveis em vez de 1 | carrossel | [2026-12-04](https://www.instagram.com/p/Dgh4AjzGJ5I/) | —   | —   |
+| 2026-12-04-06 3 imóveis em vez de 1 | reel | [2026-12-04](https://www.instagram.com/reel/DghVVBzyBW2/) | —   | —   |
+| 2026-12-03-20 Carrossel: Consórcio sem entrada | carrossel | [2026-12-03](https://www.instagram.com/p/DggQ1Kkmujx/) | —   | —   |
+| 2026-12-03-16 Consórcio sem entrada | reel | [2026-12-03](https://www.instagram.com/reel/Dgf1NNGCBqM/) | —   | —   |
+| 2026-12-03-11 Estático: Financiar pra alugar nunca val | imagem | [2026-12-03](https://www.instagram.com/p/DgfS_GWGw4s/) | —   | —   |
+| 2026-12-03-06 Financiar pra alugar nunca vale | reel | [2026-12-03](https://www.instagram.com/reel/DgewiG0K3PZ/) | —   | —   |
+| 2026-12-02-20 Carrossel: SAC x Price | carrossel | [2026-12-02](https://www.instagram.com/p/Dgdr9_anCdi/) | —   | —   |
+| 2026-12-02-16 Financiamento custa 3 vezes | reel | [2026-12-02](https://www.instagram.com/reel/DgdQhzmuNqD/) | —   | —   |
+| 2026-12-02-11 Estático: à vista x renda fixa | imagem | [2026-12-02](https://www.instagram.com/p/DgcuTVMFAxM/) | —   | —   |
+| 2026-12-02-06 À vista é rasgar dinheiro | reel | [2026-12-02](https://www.instagram.com/reel/DgcLudwAwKD/) | —   | —   |
+| 2026-12-01-20 Carrossel: ganho na compra | carrossel | [2026-12-01](https://www.instagram.com/p/DgbHPRvCdry/) | —   | —   |
+| 2026-12-01-16 Onde mais se ganha é na compra | reel | [2026-12-01](https://www.instagram.com/reel/DgayY4zC35M/) | —   | —   |
+| 2026-12-01-11 Carrossel: as 4 peças | carrossel | [2026-12-01](https://www.instagram.com/p/DgaOer8jT9B/) | —   | —   |
+| 2026-12-01-06 A máquina tem 4 peças | reel | [2026-12-01](https://www.instagram.com/reel/DgZ3KdUtQDb/) | —   | —   |

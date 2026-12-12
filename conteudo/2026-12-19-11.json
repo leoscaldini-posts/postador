@@ -1,0 +1,49 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE TEM R$ 500 MIL PRA INVESTIR",
+   "titulo": "Kitnet cabe em qualquer lugar",
+   "sub": "Airbnb não"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Airbnb",
+   "titulo": "Sem demanda, dá errado",
+   "texto": [
+    "Airbnb numa cidade sem turismo, como Caçapava, **provavelmente dá errado**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Kitnet",
+   "titulo": "Rende acima do mercado",
+   "texto": [
+    "Num bairro com massa de pessoas, a kitnet tem rentabilidade **muito maior** que o padrão.",
+    "Em praticamente qualquer cidade do Brasil."
+   ]
+  },
+  {
+   "tipo": "lista",
+   "badge": "3",
+   "kicker": "O que precisa",
+   "titulo": "Pra fazer kitnet",
+   "itens": [
+    "Alto volume de pessoas",
+    "Alta movimentação",
+    "Não precisa de praia",
+    "Não precisa de turismo"
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Kitnet cabe em qualquer lugar",
+   "texto": [
+    "Basta ter **fluxo de pessoas**."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE TEM IMÓVEL DE R$ 600 MIL",
+   "titulo": "O inquilino é **seu sócio**",
+   "sub": "Ele aporta, o patrimônio é seu"
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Locação comum de 30 meses",
+   "numero": "46 a 61%",
+   "texto": [
+    "Do imóvel pronto, comprado na imobiliária, **pago pelo inquilino**."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Locação por temporada",
+   "numero": "78 a 94%",
+   "texto": [
+    "Pago pelo inquilino."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "kicker": "O aporte não é seu",
+   "titulo": "Vários sócios",
+   "texto": [
+    "Todo mundo começa a **injetar dinheiro** na aplicação que é sua."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "O dinheiro é de outro",
+   "texto": [
+    "O patrimônio **é seu**."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

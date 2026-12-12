@@ -1,0 +1,59 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE TEM R$ 800 MIL PRA INVESTIR",
+   "titulo": "4 perguntas que **decidem** o resultado",
+   "sub": "A Máquina de Patrimônio em perguntas"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "As 4 peças",
+   "titulo": "Pergunta por pergunta",
+   "itens": [
+    "**Crédito:** com que dinheiro?",
+    "**Imóvel:** apê, casa, kitnet ou comercial?",
+    "**Compra:** imobiliária ou leilão?",
+    "**Locação:** normal ou temporada?"
+   ]
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "Cada escolha conta",
+   "titulo": "Mesma máquina, dois finais",
+   "colunas": [
+    {
+     "rotulo": "Escolha certa",
+     "valor": "Potência",
+     "nota": "a máquina trabalha a seu favor",
+     "destaque": true
+    },
+    {
+     "rotulo": "Escolha errada",
+     "valor": "Dívidas",
+     "nota": "a máquina te afunda"
+    }
+   ],
+   "texto": [
+    "São **diversas combinações** possíveis."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "kicker": "Por isso",
+   "titulo": "Uma peça mexe na outra",
+   "texto": [
+    "As quatro trabalham **juntas**.",
+    "Por isso vale prestar muita atenção em cada escolha."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Monte a **combinação certa**",
+   "texto": [
+    "É ela que transforma a máquina numa potência."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE VAI FINANCIAR R$ 600 MIL",
+   "titulo": "Depende do **objetivo**",
+   "colunas": [
+    {
+     "rotulo": "Pra vender",
+     "valor": "Talvez",
+     "nota": "depende da oportunidade"
+    },
+    {
+     "rotulo": "Pra alugar",
+     "valor": "Nunca",
+     "nota": "não é o caminho pra renda",
+     "destaque": true
+    }
+   ],
+   "texto": [
+    "Antes de financiar, responde: **o que você vai fazer com o imóvel?**"
+   ]
+  }
+ ]
+}

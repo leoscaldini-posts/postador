@@ -1,0 +1,47 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE TEM CARTA DE R$ 500 MIL",
+   "titulo": "“Dar lance é **pagar mais**”",
+   "sub": "Não é. Olha o porquê"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Mito",
+   "titulo": "Lance é **custo extra**",
+   "texto": [
+    "A ideia de que o lance é dinheiro a mais no consórcio."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Verdade",
+   "titulo": "Lance é **parcela antecipada**",
+   "texto": [
+    "Grupo de 10 pessoas, 10 meses.",
+    "Antecipar 5 parcelas é dar **50% de lance**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "A consequência",
+   "titulo": "Você termina **antes**",
+   "texto": [
+    "Antecipou 5 parcelas?",
+    "Termina de pagar **5 meses antes**."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Não é custo, é **antecipação**",
+   "texto": [
+    "Você só paga antes o que já ia pagar."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

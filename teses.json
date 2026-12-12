@@ -1,0 +1,140 @@
+{
+ "mortas": [
+  "revenda_cota",
+  "aluguel_temporada",
+  "aluguel_normal"
+ ],
+ "vencedora": "leilao",
+ "ultima_decisao": "2026-12-10T22:59:08-03:00",
+ "historico": [
+  {
+   "em": "2026-12-06T22:32:30-03:00",
+   "vencedora": "leilao",
+   "morta": "revenda_cota",
+   "placar": {
+    "leilao": {
+     "n": 7,
+     "pontos": 5.4,
+     "alcance": 255,
+     "salvos": 2,
+     "compart": 0,
+     "comentarios_chave": 0,
+     "seguidores": 0
+    },
+    "revenda_cota": {
+     "n": 2,
+     "pontos": 0.0,
+     "alcance": 236,
+     "salvos": 0,
+     "compart": 0,
+     "comentarios_chave": 0,
+     "seguidores": 0
+    }
+   }
+  },
+  {
+   "em": "2026-12-08T22:36:00-03:00",
+   "vencedora": "leilao",
+   "morta": "aluguel_temporada",
+   "placar": {
+    "leilao": {
+     "n": 7,
+     "pontos": 5.4,
+     "alcance": 255,
+     "salvos": 2,
+     "compart": 0,
+     "comentarios_chave": 0,
+     "seguidores": 0
+    },
+    "revenda_cota": {
+     "n": 10,
+     "pontos": 0.0,
+     "alcance": 679,
+     "salvos": 0,
+     "compart": 0,
+     "comentarios_chave": 0,
+     "seguidores": 0
+    },
+    "aluguel_normal": {
+     "n": 5,
+     "pontos": 0.0,
+     "alcance": 349,
+     "salvos": 0,
+     "compart": 0,
+     "comentarios_chave": 0,
+     "seguidores": 0
+    },
+    "aluguel_temporada": {
+     "n": 3,
+     "pontos": 0.0,
+     "alcance": 257,
+     "salvos": 0,
+     "compart": 0,
+     "comentarios_chave": 0,
+     "seguidores": 0
+    },
+    "sair_aluguel": {
+     "n": 4,
+     "pontos": 2.48,
+     "alcance": 309,
+     "salvos": 1,
+     "compart": 0,
+     "comentarios_chave": 0,
+     "seguidores": 0
+    }
+   }
+  },
+  {
+   "em": "2026-12-10T22:59:08-03:00",
+   "vencedora": "leilao",
+   "morta": "aluguel_normal",
+   "placar": {
+    "leilao": {
+     "n": 7,
+     "pontos": 5.4,
+     "alcance": 255,
+     "salvos": 2,
+     "compart": 0,
+     "comentarios_chave": 0,
+     "seguidores": 0
+    },
+    "revenda_cota": {
+     "n": 10,
+     "pontos": 0.0,
+     "alcance": 679,
+     "salvos": 0,
+     "compart": 0,
+     "comentarios_chave": 0,
+     "seguidores": 0
+    },
+    "aluguel_normal": {
+     "n": 14,
+     "pontos": 0.0,
+     "alcance": 699,
+     "salvos": 0,
+     "compart": 0,
+     "comentarios_chave": 0,
+     "seguidores": 0
+    },
+    "aluguel_temporada": {
+     "n": 3,
+     "pontos": 0.0,
+     "alcance": 257,
+     "salvos": 0,
+     "compart": 0,
+     "comentarios_chave": 0,
+     "seguidores": 0
+    },
+    "sair_aluguel": {
+     "n": 14,
+     "pontos": 2.08,
+     "alcance": 705,
+     "salvos": 2,
+     "compart": 0,
+     "comentarios_chave": 0,
+     "seguidores": 0
+    }
+   }
+  }
+ ]
+}

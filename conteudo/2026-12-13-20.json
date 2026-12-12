@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE TEM CARTA DE R$ 600 MIL",
+   "titulo": "Como funciona o **lance fixo**",
+   "sub": "Nem lance alto, nem só sorteio"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "O que é",
+   "titulo": "Percentual **pré-determinado**",
+   "texto": [
+    "O lance já tem um percentual fixo.",
+    "Por exemplo: lance fixo de **20%**."
+   ]
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "Se der empate",
+   "titulo": "Onde sua chance é maior?",
+   "colunas": [
+    {
+     "rotulo": "Desempate",
+     "valor": "2",
+     "nota": "pessoas no sorteio de desempate",
+     "destaque": true
+    },
+    {
+     "rotulo": "Sorteio geral",
+     "valor": "100",
+     "nota": "pessoas, todo mundo do grupo"
+    }
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Continua sendo sorteio",
+   "texto": [
+    "Mas entre menos pessoas, **aumentando sua chance** de contemplar mais rápido."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

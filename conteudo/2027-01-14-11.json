@@ -1,0 +1,57 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE PODE PAGAR R$ 10 MIL",
+   "titulo": "Sua renda dá pra **3 imóveis**",
+   "sub": "Não só pra um"
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "Imóvel de R$ 500 mil",
+   "titulo": "Renda que você precisa comprovar",
+   "colunas": [
+    {
+     "rotulo": "Consórcio",
+     "valor": "R$ 5.600",
+     "nota": "de renda mínima",
+     "destaque": true
+    },
+    {
+     "rotulo": "Financiamento",
+     "valor": "R$ 18 mil",
+     "nota": "quase isso, na SAC"
+    }
+   ],
+   "texto": [
+    "Na Price, quase **R$ 15 mil**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Por que a diferença",
+   "titulo": "Quase **um terço** da renda",
+   "texto": [
+    "A parcela não pode passar de 30% da renda.",
+    "Como a parcela do consórcio é menor, a renda exigida cai pra quase um terço."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Quem financia abre mão de",
+   "numero": "2/3",
+   "texto": [
+    "do que poderia conquistar com essa máquina."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Pode pagar R$ 10 mil de parcela?",
+   "texto": [
+    "Não financia um. **Compra três iguais** e deixa o inquilino pagar."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

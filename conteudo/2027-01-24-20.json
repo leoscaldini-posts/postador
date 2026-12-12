@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE TEM R$ 800 MIL PRA INVESTIR",
+   "titulo": "Aluguel parecido, **demanda diferente**",
+   "colunas": [
+    {
+     "rotulo": "Comercial",
+     "valor": "Cuidado",
+     "nota": "inquilino cuida do ponto, mas exige demanda de verdade"
+    },
+    {
+     "rotulo": "Residencial",
+     "valor": "Demanda",
+     "nota": "bem mais alta",
+     "destaque": true
+    }
+   ],
+   "texto": [
+    "O comercial costuma render entre **0,4% e 0,6%**, parecido com o residencial comum."
+   ]
+  }
+ ]
+}

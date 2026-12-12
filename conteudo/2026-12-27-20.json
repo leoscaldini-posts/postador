@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE QUER R$ 5.800 POR MÊS",
+   "titulo": "Você paga só 12,5%",
+   "colunas": [
+    {
+     "rotulo": "Inquilino paga",
+     "valor": "87,5%",
+     "nota": "do seu patrimônio",
+     "destaque": true
+    },
+    {
+     "rotulo": "Você paga",
+     "valor": "12,5%",
+     "nota": "do valor do imóvel"
+    }
+   ],
+   "texto": [
+    "E ainda sobram **R$ 5.800** todo mês."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE APORTA R$ 600 POR MÊS",
+   "titulo": "Quem paga é o inquilino",
+   "colunas": [
+    {
+     "rotulo": "Inquilino paga",
+     "valor": "75%",
+     "nota": "do imóvel",
+     "destaque": true
+    },
+    {
+     "rotulo": "Você paga",
+     "valor": "24,7%",
+     "nota": "e aporta R$ 595 por mês"
+    }
+   ],
+   "texto": [
+    "Investimento excelente. Mas **dá pra potencializar**."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE PAGA R$ 3 MIL DE PARCELA",
+   "titulo": "Contemplou? **Não para** de pagar",
+   "sub": "O erro que trava o crescimento do patrimônio"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "O cenário",
+   "titulo": "O imóvel se pagou",
+   "texto": [
+    "Você contemplou, comprou o imóvel e alugou.",
+    "O inquilino passa a pagar **100% da parcela**.",
+    "O dinheiro para de sair do seu bolso."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "A pergunta",
+   "titulo": "Então posso parar?",
+   "texto": [
+    "**Não.** Você continua aportando o mesmo valor.",
+    "Só que agora numa **outra cota**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "O próximo passo",
+   "titulo": "Segundo imóvel",
+   "texto": [
+    "O dinheiro que você já conseguia aportar todo mês vai pra **um novo imóvel**.",
+    "Um se paga sozinho, o outro vem com o seu aporte."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "O aporte **não para**, ele muda de endereço",
+   "texto": [
+    "É assim que um imóvel vira dois."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

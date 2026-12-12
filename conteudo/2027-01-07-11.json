@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE QUER R$ 20 MILHÕES EM IMÓVEIS",
+   "titulo": "Quanto mais cotas, **mais rápido**",
+   "colunas": [
+    {
+     "rotulo": "Uma cota",
+     "valor": "R$ 1,2 mi",
+     "nota": "em 18 anos"
+    },
+    {
+     "rotulo": "10 cotas",
+     "valor": "R$ 20 mi",
+     "nota": "de R$ 18 a 20 milhões",
+     "destaque": true
+    }
+   ],
+   "texto": [
+    "Quem começa com mais cotas **vê o retorno antes**."
+   ]
+  }
+ ]
+}

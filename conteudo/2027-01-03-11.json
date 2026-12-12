@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE TEM R$ 500 MIL PRA ARREMATAR",
+   "titulo": "Parou nele e **ficou milionário**",
+   "colunas": [
+    {
+     "rotulo": "Hoje",
+     "valor": "R$ 750 mil",
+     "nota": "comprado no leilão com R$ 500 mil, ou construído"
+    },
+    {
+     "rotulo": "Daqui a 18 anos",
+     "valor": "R$ 1,6 mi",
+     "nota": "quitado e te gerando renda",
+     "destaque": true
+    }
+   ],
+   "texto": [
+    "Mesmo parando no primeiro, você pode ser **considerado milionário**."
+   ]
+  }
+ ]
+}

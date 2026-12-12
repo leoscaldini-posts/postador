@@ -1,0 +1,56 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER R$ 5 MIL COM KITNET",
+   "titulo": "Kitnet **dá trabalho**?",
+   "sub": "4 mitos que travam muita gente"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Mito",
+   "titulo": "\"Vou ter que ficar lá\"",
+   "texto": [
+    "**Verdade:** você contrata alguém pra administrar.",
+    "Ficar lá não faz lógica nenhuma."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Mito",
+   "titulo": "\"É mais um negócio pra cuidar\"",
+   "texto": [
+    "**Verdade:** é pra ser uma **fonte de renda**, não um negócio pra você."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "Mito",
+   "titulo": "\"Várias unidades, mais custo\"",
+   "texto": [
+    "**Verdade:** várias no mesmo terreno **otimizam o custo**.",
+    "Manutenção, internet e lavanderia integradas, com custo rateado."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "4",
+   "kicker": "Mito",
+   "titulo": "\"Só dá certo em cidade turística\"",
+   "texto": [
+    "**Verdade:** basta ter uma **alta população**."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Kitnet é **fonte de renda**",
+   "texto": [
+    "Com alguém cuidando de tudo pra você."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

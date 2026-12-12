@@ -1,0 +1,49 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE TEM R$ 500 MIL PRA INVESTIR",
+   "titulo": "Airbnb onde **não tem demanda**",
+   "sub": "E a alternativa que cabe em qualquer cidade"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "A pergunta",
+   "titulo": "Tem demanda pra Airbnb aí?",
+   "texto": [
+    "Em Caçapava, por exemplo, não tem.",
+    "Ali, **provavelmente dá errado**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "A alternativa",
+   "titulo": "Kitnet num bairro **com gente**",
+   "texto": [
+    "Rentabilidade **muito maior** que o padrão de mercado.",
+    "Em praticamente qualquer cidade do Brasil."
+   ]
+  },
+  {
+   "tipo": "lista",
+   "badge": "3",
+   "kicker": "Kitnet não precisa de",
+   "titulo": "Nada de turismo",
+   "itens": [
+    "Praia",
+    "Turismo na região",
+    "Só **alto fluxo de pessoas**"
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Olha a **demanda** antes",
+   "texto": [
+    "Kitnet cabe em qualquer lugar com movimento de gente."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

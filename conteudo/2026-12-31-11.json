@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE PAGA R$ 2 MIL DE PARCELA",
+   "titulo": "E se contemplar em 10 anos?",
+   "colunas": [
+    {
+     "rotulo": "Em 5 anos",
+     "valor": "12,5%",
+     "nota": "o inquilino paga 87,5%",
+     "destaque": true
+    },
+    {
+     "rotulo": "Em 10 anos",
+     "valor": "25%",
+     "nota": "o inquilino ainda paga 75%"
+    }
+   ],
+   "texto": [
+    "Continua sendo bom: você tá **multiplicando seu patrimônio**."
+   ]
+  }
+ ]
+}

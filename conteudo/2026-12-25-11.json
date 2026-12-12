@@ -1,0 +1,48 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER ARREMATAR R$ 800 MIL",
+   "titulo": "Seu imóvel quitado vira garantia",
+   "sub": "E o consórcio paga em 24h"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Passo 1",
+   "titulo": "Aliena o imóvel quitado",
+   "texto": [
+    "Você já tem um imóvel **quitado no seu nome**.",
+    "Deixa ele como garantia no consórcio da Ademicon."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Passo 2",
+   "titulo": "Dá o lance no leilão",
+   "texto": [
+    "Levanta a mão no imóvel que você quer.",
+    "Ganhou, recebe o boleto de **24 horas**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "Passo 3",
+   "titulo": "A Ademicon paga",
+   "texto": [
+    "Paga em 24 horas **sem olhar** pro imóvel arrematado.",
+    "Porque a garantia é o outro."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Consórcio compra em leilão, sim",
+   "texto": [
+    "Com o imóvel certo como garantia."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+name: Postar no Instagram
+
+on:
+  schedule:
+    # horários de Brasília (UTC-3): 6h, 11h, 16h, 20h. Várias tentativas na primeira hora
+    # (o GitHub atrasa os agendamentos) e uma repescagem na hora seguinte.
+    # Os horários exatos (posts 6/11/16/20h e os 10 testes) vêm do cron-job.org.
+    # Isto aqui é só repescagem a cada ~2h (posts que falharam, comentários EU QUERO), sem gastar minutos à toa.
+    - cron: '20 0,2,10,12,14,16,18,20,22 * * *'
+  workflow_dispatch:
+    inputs:
+      seco:
+        description: 'IDs para testar sem publicar (ex: 2026-12-02-06 2026-12-02-11). Vazio = rodada normal'
+        required: false
+        default: ''
+      seco_fb:
+        description: 'IDs para testar no Facebook sem publicar (rascunho)'
+        required: false
+        default: ''
+      rede_teste:
+        description: 'Teste TikTok/LinkedIn: "tt ID" ou "li ID" (publica de verdade)'
+        required: false
+        default: ''
+      tiktok_codigo:
+        description: 'Código da tela de autorização do TikTok (uso único)'
+        required: false
+        default: ''
+
+concurrency:
+  group: postador
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  postar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          # sem a pasta de vídeos (GBs); o postar.py baixa só o vídeo do post da vez
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/videos/
+
+      - name: Instalar cloudflared
+        run: |
+          # baixa e confere (já veio corrompido uma vez); tenta até 6x, alternando versão fixa e a mais nova
+          for i in 1 2 3 4 5 6; do
+            if [ $((i % 2)) = 1 ]; then V=download/2026.11.2; else V=latest/download; fi
+            curl -fsSL --retry 3 -o /tmp/cloudflared "https://github.com/cloudflare/cloudflared/releases/$V/cloudflared-linux-amd64" || true
+            chmod +x /tmp/cloudflared || true
+            if /tmp/cloudflared --version; then break; fi
+            echo "cloudflared inválido (tentativa $i, $(stat -c %s /tmp/cloudflared 2>/dev/null) bytes)"; sleep 10
+          done
+          /tmp/cloudflared --version
+
+      - name: Completar config com dados privados
+        env:
+          ADS_CONTA: ${{ secrets.ADS_CONTA }}
+          ADS_CAMPANHA: ${{ secrets.ADS_CAMPANHA }}
+          RELATORIO_EMAIL: ${{ secrets.RELATORIO_EMAIL }}
+        run: |
+          python3 - <<'FIM'
+          import json, os
+          c = json.load(open('config.json'))
+          a = c.setdefault('ads', {})
+          if os.environ.get('ADS_CONTA'): a['conta'] = os.environ['ADS_CONTA']
+          if os.environ.get('ADS_CAMPANHA'): a['campanha_id'] = os.environ['ADS_CAMPANHA']
+          if os.environ.get('RELATORIO_EMAIL'): c['relatorio_email'] = os.environ['RELATORIO_EMAIL']
+          json.dump(c, open('config.json', 'w'), ensure_ascii=False, indent=2)
+          FIM
+
+      - name: Postar
+        env:
+          IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN }}
+          ADS_TOKEN: ${{ secrets.ADS_TOKEN }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          LINKEDIN_TOKEN: ${{ secrets.LINKEDIN_TOKEN }}
+          TIKTOK_CODIGO: ${{ inputs.tiktok_codigo }}
+          GH_TOKEN: ${{ github.token }}
+          CLOUDFLARED: /tmp/cloudflared
+          TZ: America/Sao_Paulo
+          PYTHONUNBUFFERED: "1"
+        run: |
+          if [ -n "${{ inputs.tiktok_codigo }}" ]; then
+            python3 postar.py --autoriza-tiktok
+          elif [ -n "${{ inputs.rede_teste }}" ]; then
+            python3 postar.py --rede-teste ${{ inputs.rede_teste }}
+          elif [ "${{ inputs.seco }}" = "checa" ]; then
+            python3 postar.py --checa
+          elif [ -n "${{ inputs.seco_fb }}" ]; then
+            python3 postar.py --seco-fb ${{ inputs.seco_fb }}
+          elif [ -n "${{ inputs.seco }}" ]; then
+            python3 postar.py --seco ${{ inputs.seco }}
+          else
+            python3 postar.py
+          fi
+
+      - name: Salvar fila
+        if: always()
+        run: |
+          git checkout -- config.json 2>/dev/null || true  # os dados privados não voltam para o repositório
+          git config user.name "postador"
+          git config user.email "postador@users.noreply.github.com"
+          for f in fila.json postador.log respondidos.json teses.json relatorio_teses.md registro_redes.md tokens; do if [ -e "$f" ]; then git add "$f"; fi; done
+          if ! git diff --cached --quiet; then
+            git commit -m "fila: $(date -u +%FT%TZ)"
+            git pull --rebase origin main && git push origin HEAD:main
+          fi

@@ -1,0 +1,50 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER IMÓVEL DE R$ 500 MIL",
+   "titulo": "Pra onde vai **o que você paga**?",
+   "sub": "Financiamento x consórcio"
+  },
+  {
+   "tipo": "lista",
+   "badge": "1",
+   "kicker": "Financiamento",
+   "titulo": "O caminho dos **juros**",
+   "itens": [
+    "Um investidor aporta no banco",
+    "O banco empresta pra você",
+    "Você paga juros",
+    "O lucro volta pro investidor"
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Consórcio",
+   "titulo": "Ninguém te **emprestou**",
+   "texto": [
+    "No consórcio não teve empréstimo.",
+    "A taxa paga a **administração do grupo**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "Quem administra",
+   "titulo": "Fiscalizadas pelo **Banco Central**",
+   "texto": [
+    "Só empresas autorizadas podem ser administradoras.",
+    "E elas prestam contas pro Banco Central."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Taxa de administração **não é juros**",
+   "texto": [
+    "Uma coisa é emprestar dinheiro, outra é administrar o grupo."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

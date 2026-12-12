@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE PAGA R$ 3 MIL DE PARCELA",
+   "titulo": "Pressa x **paciência**",
+   "colunas": [
+    {
+     "rotulo": "Entrou hoje",
+     "valor": "Alto",
+     "nota": "quer contemplar amanhã"
+    },
+    {
+     "rotulo": "3 anos no grupo",
+     "valor": "Menor",
+     "nota": "lance fidelidade",
+     "destaque": true
+    }
+   ],
+   "texto": [
+    "No fidelidade, **só participa quem tem 3 anos** de grupo."
+   ]
+  }
+ ]
+}

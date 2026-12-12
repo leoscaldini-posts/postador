@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER R$ 15 MIL POR MÊS",
+   "titulo": "Caçapava ou Ubatuba?",
+   "sub": "A mesma kitnet em dois lugares"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Caçapava",
+   "titulo": "Normal, sem turismo",
+   "texto": [
+    "Região com volume de pessoas.",
+    "Aluga por cerca de **1,5%** do custo de cada unidade."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Sobra em Caçapava",
+   "numero": "R$ 5.800",
+   "texto": [
+    "Por mês. Dá pra comprar pelo menos **mais R$ 1,5 milhão** em consórcio."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Sobra em Ubatuba",
+   "numero": "R$ 15 mil",
+   "texto": [
+    "Por mês, alugando **por temporada**."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Um imóvel que paga vários outros",
+   "texto": [
+    "Ele se paga e ainda paga os próximos."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

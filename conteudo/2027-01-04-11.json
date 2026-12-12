@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE APORTA R$ 3 MIL POR MÊS",
+   "titulo": "O negócio é **exponencial**",
+   "sub": "Um imóvel que paga por 2, que paga por 3"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Passo 1",
+   "titulo": "Contemplou e se pagou",
+   "texto": [
+    "O imóvel começa a se pagar.",
+    "Isso **libera o seu orçamento** pra comprar mais."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Passo 2",
+   "titulo": "Seu aporte vai pra outra cota",
+   "texto": [
+    "O dinheiro que você aportava antes vai pra **mais uma cota**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "Passo 3",
+   "titulo": "A sobra vira mais cotas",
+   "texto": [
+    "Se o imóvel se paga e sobra dinheiro, essa sobra vai pra **mais 3, mais 4**."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Um imóvel puxa o outro",
+   "texto": [
+    "E você vai fazendo isso acontecer ao longo do tempo."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

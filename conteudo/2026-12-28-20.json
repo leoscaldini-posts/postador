@@ -1,0 +1,57 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE GASTA R$ 1.450 POR MÊS",
+   "titulo": "O mês fecha no vermelho",
+   "sub": "Locação comum de 30 meses"
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "Quem paga o imóvel",
+   "titulo": "O inquilino paga mais da metade",
+   "colunas": [
+    {
+     "rotulo": "Inquilino",
+     "valor": "53%",
+     "nota": "do imóvel",
+     "destaque": true
+    },
+    {
+     "rotulo": "Você",
+     "valor": "46%",
+     "nota": "do imóvel"
+    }
+   ],
+   "texto": [
+    "É ruim? Não, é **bom pra caramba**."
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Todo mês",
+   "titulo": "O que sai do aluguel",
+   "itens": [
+    "Parcela do consórcio",
+    "Imposto",
+    "Reserva de vacância"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Saindo do seu bolso",
+   "numero": "R$ 1.450",
+   "texto": [
+    "Por mês. Você tá **ajudando a pagar** o imóvel."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Bom, mas não se paga sozinho",
+   "texto": [
+    "Dá pra potencializar com outra estratégia."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

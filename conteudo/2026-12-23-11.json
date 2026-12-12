@@ -1,0 +1,47 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER ARREMATAR R$ 700 MIL",
+   "titulo": "Comprar no leilão não é triste",
+   "sub": "Você faz a máquina girar"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Quando a pessoa não paga",
+   "titulo": "O banco toma a garantia",
+   "texto": [
+    "O imóvel vai pro **leilão**.",
+    "O banco não pode ficar com ele."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Por quê",
+   "titulo": "Ele precisa recuperar",
+   "texto": [
+    "Vende pra outra pessoa pra **recuperar o valor** que emprestou."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "Sem leilão",
+   "titulo": "Sem financiamento",
+   "texto": [
+    "O banco não ia liberar crédito pra ninguém.",
+    "E as pessoas **não teriam habitação**."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Leilão faz o mercado girar",
+   "texto": [
+    "Comprar no leilão é parte do sistema, não maldade."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

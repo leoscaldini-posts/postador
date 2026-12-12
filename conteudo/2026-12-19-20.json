@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE INVESTE R$ 1 MILHÃO EM KITNET",
+   "titulo": "Kitnet pode render 3%",
+   "colunas": [
+    {
+     "rotulo": "Por temporada",
+     "valor": "3%",
+     "nota": "numa cidade com demanda pra Airbnb, tipo Ubatuba",
+     "destaque": true
+    },
+    {
+     "rotulo": "Aluguel normal",
+     "valor": "1,5 a 2%",
+     "nota": "num contrato comum de locação"
+    }
+   ],
+   "texto": [
+    "A **maior rentabilidade** dentro da locação de imóveis."
+   ]
+  }
+ ]
+}

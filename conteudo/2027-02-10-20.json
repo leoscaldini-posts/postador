@@ -1,0 +1,55 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "ESCADA PATRIMONIAL",
+   "titulo": "1 imóvel puxa **mais 5 cotas**"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "A escada",
+   "titulo": "Degrau por degrau",
+   "itens": [
+    "Kitnets rendendo **R$ 5 mil** por mês",
+    "Cota de R$ 300 mil: parcela de **~R$ 1 mil**",
+    "A renda paga **5 novas parcelas**",
+    "São **R$ 1,5 milhão** em crédito"
+   ]
+  },
+  {
+   "tipo": "topico",
+   "kicker": "Quem paga",
+   "titulo": "O próprio imóvel",
+   "texto": [
+    "É o imóvel que se paga **e sobra dinheiro**.",
+    "É essa sobra que compra os próximos."
+   ]
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "Renda x parcelas",
+   "titulo": "A conta fecha",
+   "colunas": [
+    {
+     "rotulo": "Renda das kitnets",
+     "valor": "R$ 5 mil",
+     "nota": "por mês",
+     "destaque": true
+    },
+    {
+     "rotulo": "5 cotas novas",
+     "valor": "R$ 5 mil",
+     "nota": "de parcela, arredondando"
+    }
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Terreno em qualquer lugar",
+   "texto": [
+    "R$ 1,5 milhão pra **comprar terreno e construir**."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

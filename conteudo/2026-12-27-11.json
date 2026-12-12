@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE RECEBE R$ 2.500 DE ALUGUEL",
+   "titulo": "Temporada rende o dobro",
+   "colunas": [
+    {
+     "rotulo": "Por temporada",
+     "valor": "R$ 5 mil",
+     "nota": "por mês, e você terceiriza o trabalho",
+     "destaque": true
+    },
+    {
+     "rotulo": "Locação normal",
+     "valor": "R$ 2.500",
+     "nota": "por mês"
+    }
+   ],
+   "texto": [
+    "É o **dobro**, e ainda líquido."
+   ]
+  }
+ ]
+}

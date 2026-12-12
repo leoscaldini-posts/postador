@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE VAI FINANCIAR R$ 500 MIL",
+   "titulo": "Quando você **para de trabalhar**?",
+   "colunas": [
+    {
+     "rotulo": "Financiamento",
+     "valor": "67 anos",
+     "nota": "35 anos de financiamento até quitar"
+    },
+    {
+     "rotulo": "Do jeito certo",
+     "valor": "50 anos",
+     "nota": "já com vários imóveis quitados",
+     "destaque": true
+    }
+   ],
+   "texto": [
+    "Financiamento é um negócio que você **não aproveita em vida**."
+   ]
+  }
+ ]
+}

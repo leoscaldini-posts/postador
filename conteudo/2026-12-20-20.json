@@ -1,0 +1,54 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER IMÓVEL DE R$ 500 MIL",
+   "titulo": "O imóvel que se paga sozinho",
+   "sub": "As escolhas certas pra aluguel"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Padrão",
+   "titulo": "Baixo padrão",
+   "texto": [
+    "Se for pra aluguel, vai de **baixo padrão**, não de alto padrão."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Tipo",
+   "titulo": "Apartamento, não casa",
+   "texto": [
+    "Pra locação, prefiro sempre **apartamento**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "Uso",
+   "titulo": "Residencial, não comercial",
+   "texto": [
+    "O foco é o **residencial**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "4",
+   "kicker": "Formato",
+   "titulo": "Kitnet",
+   "texto": [
+    "Mais interessante porque **cabe em qualquer lugar**."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Escolha pela demanda",
+   "texto": [
+    "O imóvel certo é aquele que **se paga sozinho**."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE APORTA R$ 3 MIL POR MÊS",
+   "titulo": "1 imóvel paga por **2**",
+   "sub": "Depois por 3, depois por mais"
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Contemplou",
+   "numero": "1",
+   "texto": [
+    "O imóvel começa a se pagar e **libera seu orçamento**."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "O aporte que você fazia",
+   "numero": "+1",
+   "texto": [
+    "vai pra **mais uma cota**."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "A sobra do imóvel",
+   "numero": "+3, +4",
+   "texto": [
+    "Se ele se paga e sobra dinheiro, a sobra vira **mais cotas**."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Não é soma, é **exponencial**",
+   "texto": [
+    "E você vai fazendo isso acontecer ao longo do tempo."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

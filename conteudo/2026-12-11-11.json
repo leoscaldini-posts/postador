@@ -1,0 +1,48 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER IMÓVEL DE R$ 500 MIL",
+   "titulo": "Taxa **não é juros**",
+   "sub": "Consórcio x financiamento"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Consórcio",
+   "titulo": "Taxa de **administração**",
+   "texto": [
+    "Ninguém emprestou dinheiro.",
+    "A taxa é paga pra administrar o grupo."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Quem pode administrar",
+   "titulo": "Autorizadas pelo **Banco Central**",
+   "texto": [
+    "Só administradoras de consórcio autorizadas.",
+    "E elas prestam contas pro Banco Central."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "Financiamento",
+   "titulo": "Taxa de **juros**",
+   "texto": [
+    "O dinheiro vem de um investidor que aportou no banco.",
+    "O banco empresta, cobra juros e divide o lucro com ele."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Uma diferença gritante",
+   "texto": [
+    "Você faria de graça ou **cobraria pra administrar** o grupo?"
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

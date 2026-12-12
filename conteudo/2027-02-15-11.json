@@ -1,0 +1,58 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE TEM CARTA DE R$ 500 MIL",
+   "titulo": "Não dependa **só do sorteio**",
+   "sub": "Concorra de duas formas"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Forma 1",
+   "titulo": "Sorteio normal",
+   "texto": [
+    "Você concorre com **todo mundo** do grupo."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Forma 2",
+   "titulo": "Lance **fixo**",
+   "texto": [
+    "Desempata entre **menos pessoas**.",
+    "Pago com um pedaço da própria carta, sem tirar do bolso."
+   ]
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "Chance com uma cota",
+   "titulo": "Sorteio x lance fixo",
+   "colunas": [
+    {
+     "rotulo": "Com lance fixo",
+     "valor": "10x",
+     "nota": "mais chance",
+     "destaque": true
+    },
+    {
+     "rotulo": "Só sorteio",
+     "valor": "1x",
+     "nota": "concorre com todos"
+    }
+   ],
+   "texto": [
+    "E com **10 cotas**, 10x mais chance do que com uma só."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Estratégia **acelera** a contemplação",
+   "texto": [
+    "Não fica só esperando a sorte."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

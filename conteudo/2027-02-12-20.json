@@ -1,0 +1,45 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE QUER R$ 1,6 MILHÃO EM IMÓVEL",
+   "titulo": "Patrimônio é **poder de escolha**"
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "A diferença",
+   "titulo": "Quem decide é você",
+   "colunas": [
+    {
+     "rotulo": "Sem patrimônio",
+     "valor": "Preso",
+     "nota": "a um trabalho que tem que ir todo dia"
+    },
+    {
+     "rotulo": "Com patrimônio",
+     "valor": "Livre",
+     "nota": "dinheiro na mão pra decidir",
+     "destaque": true
+    }
+   ]
+  },
+  {
+   "tipo": "topico",
+   "kicker": "Daqui a 18 anos",
+   "titulo": "A renda mudou? Você escolhe",
+   "texto": [
+    "Vende e aplica na **renda fixa**.",
+    "Ou num **fundo imobiliário**.",
+    "Ou vende e vai **morar em outro país**."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Fora da **roda dos ratos**",
+   "texto": [
+    "Não é sobre o imóvel. É sobre **ter escolha**."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

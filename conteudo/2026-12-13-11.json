@@ -1,0 +1,44 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE TEM CARTA DE R$ 500 MIL",
+   "titulo": "Lance **não é custo**",
+   "sub": "É antecipação de parcelas"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "O exemplo",
+   "titulo": "Grupo de 10 pessoas, 10 meses",
+   "texto": [
+    "Eu decido antecipar **5 parcelas**.",
+    "5 de 10 parcelas é um lance de 50%."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Lance dado",
+   "numero": "50%",
+   "texto": [
+    "Não foi custo adicional. Eu só **antecipei**."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Resultado",
+   "numero": "5 meses",
+   "texto": [
+    "A menos pra terminar de pagar, porque já antecipei."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Lance é antecipação",
+   "texto": [
+    "O lance **não é um custo adicional**, é parcela paga antes."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

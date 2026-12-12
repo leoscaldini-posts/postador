@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE TEM IMÓVEL DE R$ 600 MIL",
+   "titulo": "O aporte não é seu",
+   "colunas": [
+    {
+     "rotulo": "Temporada",
+     "valor": "78 a 94%",
+     "nota": "do imóvel pago pelo inquilino",
+     "destaque": true
+    },
+    {
+     "rotulo": "Locação comum",
+     "valor": "46 a 61%",
+     "nota": "imóvel pronto, contrato de 30 meses"
+    }
+   ],
+   "texto": [
+    "É como ter **vários sócios** injetando dinheiro na sua bola de neve."
+   ]
+  }
+ ]
+}

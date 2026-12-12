@@ -1,0 +1,42 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE VAI FINANCIAR R$ 500 MIL",
+   "titulo": "Quanto ele custa **no final**?",
+   "sub": "Consórcio x SAC x Price"
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Consórcio",
+   "numero": "R$ 922 mil",
+   "texto": [
+    "Já com taxa de administração e correções. Sendo **transparente**: não é só a taxinha."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Financiamento SAC",
+   "numero": "R$ 1,5 mi",
+   "texto": [
+    "Custo total no final do contrato."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Financiamento Price",
+   "numero": "R$ 2,13 mi",
+   "texto": [
+    "Mais que o dobro do consórcio."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Isso não é de se jogar fora",
+   "texto": [
+    "É dinheiro pra **viajar o mundo** ou pagar a faculdade do filho, do neto, do bisneto."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

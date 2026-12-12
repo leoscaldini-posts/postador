@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "comparativo",
+   "kicker": "VOCÊ QUE TEM R$ 800 MIL PRA INVESTIR",
+   "titulo": "1 casa ou 2 apartamentos?",
+   "colunas": [
+    {
+     "rotulo": "2 apartamentos",
+     "valor": "50%",
+     "nota": "da renda para se um inquilino sair",
+     "destaque": true
+    },
+    {
+     "rotulo": "1 casa",
+     "valor": "100%",
+     "nota": "da renda para se o inquilino sair"
+    }
+   ],
+   "texto": [
+    "Baixa manutenção e **altíssima procura**, principalmente no imóvel pequeno."
+   ]
+  }
+ ]
+}

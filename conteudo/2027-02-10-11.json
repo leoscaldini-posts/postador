@@ -1,0 +1,55 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE PAGA R$ 3 MIL DE PARCELA",
+   "titulo": "Parar ou **continuar**?",
+   "sub": "Os dois caminhos depois que o imóvel se paga"
+  },
+  {
+   "tipo": "comparativo",
+   "kicker": "Depois que o imóvel se paga",
+   "titulo": "Dois caminhos",
+   "colunas": [
+    {
+     "rotulo": "Parar",
+     "valor": "1 imóvel",
+     "nota": "o aporte volta pro bolso"
+    },
+    {
+     "rotulo": "Continuar",
+     "valor": "2 imóveis",
+     "nota": "o aporte vai pra nova cota",
+     "destaque": true
+    }
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "O erro",
+   "titulo": "Achar que acabou",
+   "texto": [
+    "O inquilino passa a pagar **100% da parcela** e o dinheiro para de sair do seu bolso.",
+    "Parar ali **não é o correto**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "O certo",
+   "titulo": "Mesmo valor, **nova cota**",
+   "texto": [
+    "O dinheiro que você já conseguia aportar todo mês vai pro **segundo imóvel**."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Um se paga, o próximo **começa**",
+   "texto": [
+    "É assim que um imóvel vira dois."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}

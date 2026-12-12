@@ -1,0 +1,45 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "VOCÊ QUE TEM IMÓVEL DE R$ 1 MILHÃO",
+   "titulo": "Seu imóvel pode virar **capital**",
+   "sub": "Como se fosse um home equity"
+  },
+  {
+   "tipo": "topico",
+   "badge": "1",
+   "kicker": "Passo 1",
+   "titulo": "Usa imóveis que você já tem",
+   "texto": [
+    "Por exemplo, **fazendas**."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "2",
+   "kicker": "Passo 2",
+   "titulo": "Levanta dinheiro barato",
+   "texto": [
+    "Dentro do **consórcio**, pra aplicar na sua empresa."
+   ]
+  },
+  {
+   "tipo": "topico",
+   "badge": "3",
+   "kicker": "Em vez de",
+   "titulo": "Juros altos no banco",
+   "texto": [
+    "Sem pagar **um absurdo de juros** pros bancos."
+   ]
+  },
+  {
+   "tipo": "fim",
+   "titulo": "Mercado financeiro paralelo",
+   "texto": [
+    "O consórcio **é completo**. Não faz sentido pra todo mundo, mas existe."
+   ],
+   "cta": "Salva esse post"
+  }
+ ]
+}
