@@ -907,3 +907,8 @@
 2026-12-12 18:33:10 ok 2026-12-12-13 -> https://www.instagram.com/p/Dg3RzHNDMe6/
 2026-12-12 18:33:10 facebook 2026-12-12-13 (imagem)
 2026-12-12 18:33:15 ok FB 2026-12-12-13 -> https://www.facebook.com/164943927543787_2222075098689322
+2026-12-12 20:22:16 publicando 2026-12-12-16 (reel)
+2026-12-12 20:22:50 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 30 s
+2026-12-12 20:23:54 ok 2026-12-12-16 -> https://www.instagram.com/reel/Dg3ebD2Bqi3/
+2026-12-12 20:23:54 facebook 2026-12-12-16 (reel)
+2026-12-12 20:24:00 ok FB 2026-12-12-16 -> https://www.facebook.com/reel/1033662599105928
