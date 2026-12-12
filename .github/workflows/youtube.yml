@@ -41,6 +41,18 @@ jobs:
             !/videos/
             !/slides/
 
+      - name: Limpar ramos de envio já respondidos (mais de 1 dia)
+        continue-on-error: true
+        run: |
+          git fetch -q --depth 1 origin '+refs/heads/envio/*:refs/remotes/origin/envio/*' || exit 0
+          limite=$(( $(date +%s) - 86400 ))
+          for r in $(git for-each-ref --format='%(refname:strip=3)' refs/remotes/origin/envio/); do
+            msg=$(git log -1 --format=%s "origin/$r"); quando=$(git log -1 --format=%ct "origin/$r")
+            if [ "$msg" = "youtube: resultado" ] && [ "$quando" -lt "$limite" ]; then
+              git push -q origin ":refs/heads/$r" && echo "apagado $r"
+            fi
+          done
+
       - name: Baixar a aula cifrada
         if: ${{ inputs.codigo == '' && startsWith(inputs.envio, 'envio/') }}
         uses: actions/checkout@v4

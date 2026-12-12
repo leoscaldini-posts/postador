@@ -88,8 +88,9 @@ def resultado(nome):
                           '-in', os.path.join(trab, 'resultado.enc')], check=True, capture_output=True).stdout
     shutil.rmtree(trab)
     print(res.decode())
-    sh('git', 'push', '-q', origem, f':refs/heads/envio/{nome}', cwd=BASE)
     os.remove(priv)
+    # o ramo agora só tem o resultado cifrado; a própria rotina apaga esses ramos depois de 1 dia
+    subprocess.run(['git', 'push', '-q', origem, f':refs/heads/envio/{nome}'], cwd=BASE, capture_output=True)
 
 
 if __name__ == '__main__':
