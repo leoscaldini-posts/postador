@@ -1,0 +1,70 @@
+name: Enviar aula ao YouTube
+
+on:
+  workflow_dispatch:
+    inputs:
+      rascunho:
+        description: 'Nome do rascunho de release que tem o vídeo anexado'
+        required: false
+        default: ''
+      codigo:
+        description: 'Código da tela de autorização do Google (uso único)'
+        required: false
+        default: ''
+
+concurrency:
+  group: youtube
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Esconder o código do log
+        if: ${{ inputs.codigo != '' }}
+        env:
+          CODIGO: ${{ inputs.codigo }}
+        run: echo "::add-mask::$CODIGO"
+
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/videos/
+            !/slides/
+
+      - name: Enviar
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          GH_TOKEN: ${{ github.token }}
+          CODIGO: ${{ inputs.codigo }}
+          RASCUNHO: ${{ inputs.rascunho }}
+          PYTHONUNBUFFERED: "1"
+        run: |
+          if [ -n "$CODIGO" ]; then
+            python3 youtube/envio.py --autoriza "$CODIGO"
+          elif [ -n "$RASCUNHO" ]; then
+            python3 youtube/envio.py --envia "$RASCUNHO"
+          else
+            echo "Nada a fazer: informe o rascunho ou o código."
+          fi
+
+      - name: Salvar token
+        if: ${{ inputs.codigo != '' }}
+        run: |
+          git config user.name "postador"
+          git config user.email "postador@users.noreply.github.com"
+          git add tokens/youtube.enc
+          if ! git diff --cached --quiet; then
+            git commit -m "youtube: autorização"
+            git pull --rebase origin main && git push origin HEAD:main
+          fi
