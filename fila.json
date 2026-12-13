@@ -4024,11 +4024,11 @@
    "release:testes-h/v054-c54-h.mp4"
   ],
   "legenda": "Você que quer economizar R$ 130 mil na compra do seu imóvel...\n\nSe R$ 130 mil não fazem diferença pra você, faça o financiamento. Se fazem, o consórcio é o caminho.\n\nE tem as barreiras: o financiamento exige no mínimo 20% de entrada, renda formal comprovada, CLT, imposto de renda certinho. O banco sempre vai ser crítico com você.\n\nQual dessas barreiras já te travou?",
-  "status": "pendente",
+  "status": "erro",
   "tese": "sair_aluguel",
   "gancho": "Você que quer economizar R$ 130 mil no imóvel...",
   "ordem": 46,
-  "tentativas": 2,
+  "tentativas": 3,
   "ultimo_erro": "HTTP Error 404: Not Found"
  },
  {
