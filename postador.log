@@ -941,3 +941,7 @@
 2026-12-13 16:41:23 ok 2026-12-13-16 -> https://www.instagram.com/reel/Dg5pwAoApgg/
 2026-12-13 16:41:23 facebook 2026-12-13-16 (reel)
 2026-12-13 16:41:32 ok FB 2026-12-13-16 -> https://www.facebook.com/reel/1903932690952067
+2026-12-13 18:24:30 publicando 2026-12-08-t1900 (reel_teste)
+2026-12-13 18:24:31 falhou (HTTP Error 404: Not Found); tentando de novo em 30 s
+2026-12-13 18:25:01 falhou (HTTP Error 404: Not Found); tentando de novo em 60 s
+2026-12-13 18:26:01 ERRO 2026-12-08-t1900: HTTP Error 404: Not Found
