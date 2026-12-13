@@ -5,7 +5,7 @@
   "aluguel_normal"
  ],
  "vencedora": "leilao",
- "ultima_decisao": "2026-12-10T22:59:08-03:00",
+ "ultima_decisao": "2026-12-12T23:09:29-03:00",
  "historico": [
   {
    "em": "2026-12-06T22:32:30-03:00",
@@ -129,6 +129,58 @@
      "n": 14,
      "pontos": 2.08,
      "alcance": 705,
+     "salvos": 2,
+     "compart": 0,
+     "comentarios_chave": 0,
+     "seguidores": 0
+    }
+   }
+  },
+  {
+   "em": "2026-12-12T23:09:29-03:00",
+   "vencedora": "leilao",
+   "morta": null,
+   "placar": {
+    "leilao": {
+     "n": 7,
+     "pontos": 5.4,
+     "alcance": 255,
+     "salvos": 2,
+     "compart": 0,
+     "comentarios_chave": 0,
+     "seguidores": 0
+    },
+    "revenda_cota": {
+     "n": 10,
+     "pontos": 0.0,
+     "alcance": 679,
+     "salvos": 0,
+     "compart": 0,
+     "comentarios_chave": 0,
+     "seguidores": 0
+    },
+    "aluguel_normal": {
+     "n": 17,
+     "pontos": 0.0,
+     "alcance": 807,
+     "salvos": 0,
+     "compart": 0,
+     "comentarios_chave": 0,
+     "seguidores": 0
+    },
+    "aluguel_temporada": {
+     "n": 3,
+     "pontos": 0.0,
+     "alcance": 257,
+     "salvos": 0,
+     "compart": 0,
+     "comentarios_chave": 0,
+     "seguidores": 0
+    },
+    "sair_aluguel": {
+     "n": 15,
+     "pontos": 1.94,
+     "alcance": 714,
      "salvos": 2,
      "compart": 0,
      "comentarios_chave": 0,
