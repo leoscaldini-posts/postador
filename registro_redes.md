@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 13/12 14:29. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **55** (2 por dia → ~28 dias)
+Atualizado 13/12 16:41. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **56** (2 por dia → ~28 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn |
 |---|---|---|---|---|
+| 2026-12-13-16 Imóvel de 1 milhão pra alugar | reel | [2026-12-13](https://www.instagram.com/reel/Dg5pwAoApgg/) | —   | —   |
 | 2026-12-13-13 Oferta tabela [550000, 700000, 900000] | imagem | [2026-12-13](https://www.instagram.com/p/Dg5auCOjOtV/) | —   | —   |
 | 2026-12-13-11 Estático: Alto padrão x baixo padrão | imagem | [2026-12-13](https://www.instagram.com/p/Dg5NbcQDVgy/) | —   | —   |
 | 2026-12-13-06 Baixo padrão não fica vago | reel | [2026-12-13](https://www.instagram.com/reel/Dg4y6B1Bnt0/) | —   | —   |
