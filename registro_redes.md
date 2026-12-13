@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 13/12 12:33. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **54** (2 por dia → ~27 dias)
+Atualizado 13/12 14:29. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **55** (2 por dia → ~28 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn |
 |---|---|---|---|---|
+| 2026-12-13-13 Oferta tabela [550000, 700000, 900000] | imagem | [2026-12-13](https://www.instagram.com/p/Dg5auCOjOtV/) | —   | —   |
 | 2026-12-13-11 Estático: Alto padrão x baixo padrão | imagem | [2026-12-13](https://www.instagram.com/p/Dg5NbcQDVgy/) | —   | —   |
 | 2026-12-13-06 Baixo padrão não fica vago | reel | [2026-12-13](https://www.instagram.com/reel/Dg4y6B1Bnt0/) | —   | —   |
 | 2026-12-12-20 Carrossel: Residencial ou comercial | carrossel | [2026-12-12](https://www.instagram.com/p/Dg3xnN_jOyl/) | —   | —   |
