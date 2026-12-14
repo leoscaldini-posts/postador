@@ -25,6 +25,10 @@ on:
         description: 'Código da tela de autorização do TikTok (uso único)'
         required: false
         default: ''
+      linkedin_codigo:
+        description: 'Código da tela de autorização do LinkedIn (uso único, vale 30 min)'
+        required: false
+        default: ''
 
 concurrency:
   group: postador
@@ -84,13 +88,17 @@ jobs:
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           LINKEDIN_TOKEN: ${{ secrets.LINKEDIN_TOKEN }}
+          LINKEDIN_CLIENT_SECRET: ${{ secrets.LINKEDIN_CLIENT_SECRET }}
           TIKTOK_CODIGO: ${{ inputs.tiktok_codigo }}
+          LINKEDIN_CODIGO: ${{ inputs.linkedin_codigo }}
           GH_TOKEN: ${{ github.token }}
           CLOUDFLARED: /tmp/cloudflared
           TZ: America/Sao_Paulo
           PYTHONUNBUFFERED: "1"
         run: |
-          if [ -n "${{ inputs.tiktok_codigo }}" ]; then
+          if [ -n "$LINKEDIN_CODIGO" ]; then
+            python3 postar.py --autoriza-linkedin
+          elif [ -n "$TIKTOK_CODIGO" ]; then
             python3 postar.py --autoriza-tiktok
           elif [ -n "${{ inputs.rede_teste }}" ]; then
             python3 postar.py --rede-teste ${{ inputs.rede_teste }}

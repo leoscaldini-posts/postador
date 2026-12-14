@@ -27,6 +27,7 @@ RC = CFG.get('redes', {})
 TZ = datetime.timezone(datetime.timedelta(hours=-3))
 REGISTRO = os.path.join(BASE, 'registro_redes.md')
 TT_ENC = os.path.join(BASE, 'tokens', 'tiktok.enc')
+LI_ENC = os.path.join(BASE, 'tokens', 'linkedin.enc')
 NORMAIS = ('reel', 'carrossel', 'imagem')
 agora = lambda: datetime.datetime.now(TZ)
 
@@ -240,10 +241,40 @@ LI = 'https://api.linkedin.com'
 _li_cache = {}
 
 
+def li_autoriza(codigo):
+    """Troca o código da tela de autorização do LinkedIn (vale 30 min) pelo token de 60 dias, guardado cifrado."""
+    cs = os.environ.get('LINKEDIN_CLIENT_SECRET')
+    if not cs:
+        raise RuntimeError('LinkedIn sem LINKEDIN_CLIENT_SECRET')
+    r = http('POST', 'https://www.linkedin.com/oauth/v2/accessToken',
+             urllib.parse.urlencode({'grant_type': 'authorization_code', 'code': codigo.strip(),
+                                     'redirect_uri': RC['linkedin_redirect'], 'client_id': RC['linkedin_client_id'],
+                                     'client_secret': cs}),
+             {'Content-Type': 'application/x-www-form-urlencoded'})
+    if 'access_token' not in r:
+        raise RuntimeError(f'LinkedIn token: {str(r)[:300]}')
+    os.makedirs(os.path.dirname(LI_ENC), exist_ok=True)
+    expira = int(time.time()) + int(r.get('expires_in', 0))
+    open(LI_ENC, 'w').write(_tt_cifra(json.dumps({'access_token': r['access_token'], 'scope': r.get('scope'),
+                                                  'expira': expira}), cs))
+    _log(f"linkedin: autorizado (escopos: {r.get('scope')}), vale até {datetime.datetime.fromtimestamp(expira):%d/%m/%Y}")
+    return r['access_token']
+
+
+def li_expira():
+    """Quando o token do LinkedIn vence (timestamp) ou None."""
+    cs = os.environ.get('LINKEDIN_CLIENT_SECRET')
+    if not (cs and os.path.exists(LI_ENC)):
+        return None
+    return json.loads(_tt_decifra(open(LI_ENC).read(), cs)).get('expira')
+
+
 def li_cab(extra=None):
     tok = os.environ.get('LINKEDIN_TOKEN')
+    if not tok and os.environ.get('LINKEDIN_CLIENT_SECRET') and os.path.exists(LI_ENC):
+        tok = json.loads(_tt_decifra(open(LI_ENC).read(), os.environ['LINKEDIN_CLIENT_SECRET']))['access_token']
     if not tok:
-        raise RuntimeError('LinkedIn sem LINKEDIN_TOKEN')
+        raise RuntimeError('LinkedIn sem autorização (rode a ação com linkedin_codigo)')
     c = {'Authorization': f'Bearer {tok}', 'LinkedIn-Version': RC.get('linkedin_versao', '202510'),
          'X-Restli-Protocol-Version': '2.0.0'}
     c.update(extra or {})

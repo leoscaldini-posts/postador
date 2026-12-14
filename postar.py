@@ -501,6 +501,10 @@ def main():
         item = next(i for i in fila if i['id'] == alvo)
         return executa(item, fila)
 
+    if '--autoriza-linkedin' in sys.argv:
+        import redes
+        redes.li_autoriza(os.environ['LINKEDIN_CODIGO'])
+        return
     if '--autoriza-tiktok' in sys.argv:
         import redes
         return redes.tt_autoriza(os.environ['TIKTOK_CODIGO'])
