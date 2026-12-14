@@ -1007,3 +1007,7 @@
 2026-12-14 16:50:12 ok LinkedIn 2026-12-14-16 -> publicado https://www.linkedin.com/feed/update/urn:li:ugcPost:7538329516331565056/
 2026-12-14 16:50:12 youtube 2026-12-14-16 (reel)
 2026-12-14 16:50:14 ok YouTube 2026-12-14-16 -> publicado https://youtube.com/shorts/9dbjbJMi51c
+2026-12-14 18:28:01 publicando 2026-12-08-t2300 (reel_teste)
+2026-12-14 18:28:01 falhou (HTTP Error 404: Not Found); tentando de novo em 30 s
+2026-12-14 18:28:31 falhou (HTTP Error 404: Not Found); tentando de novo em 60 s
+2026-12-14 18:29:32 ERRO 2026-12-08-t2300: HTTP Error 404: Not Found
