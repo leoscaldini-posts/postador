@@ -953,3 +953,4 @@
 2026-12-13 23:12:26 falhou (HTTP Error 404: Not Found); tentando de novo em 30 s
 2026-12-13 23:12:56 falhou (HTTP Error 404: Not Found); tentando de novo em 60 s
 2026-12-13 23:13:56 ERRO 2026-12-08-t1900: HTTP Error 404: Not Found
+2026-12-13 23:54:48 linkedin: autorizado (escopos: openid,profile,w_member_social), vale até 11/02/2027
