@@ -512,10 +512,33 @@ def pp_publica(item, seco=False):
         IG, TOKEN, SECO = antes
 
 
+_PP_FB_TOKEN = []
+
+
+def pp_token_pagina():
+    """PP_PAGE_TOKEN pode ser a chave da Página ou a chave de usuário estendida; com a de usuário,
+    pega a chave da Página Léo Scaldini na hora (o Facebook só aceita post feito pela própria Página)."""
+    if not _PP_FB_TOKEN:
+        tok = os.environ.get('PP_PAGE_TOKEN')
+        if not tok:
+            raise RuntimeError('falta o segredo PP_PAGE_TOKEN (chave da Página Léo Scaldini)')
+        global TOKEN
+        antes, TOKEN = TOKEN, tok
+        try:
+            r = api(PP['pagina'], {'fields': 'access_token'}, 'GET')
+        except Exception:
+            r = {}
+        finally:
+            TOKEN = antes
+        _PP_FB_TOKEN.append(r.get('access_token') or tok)
+    return _PP_FB_TOKEN[0]
+
+
 def pp_publica_fb(item, seco=False):
     global PAGE, TOKEN
+    tok = pp_token_pagina()
     antes = PAGE, TOKEN
-    PAGE, TOKEN = PP['pagina'], PP_TOKEN
+    PAGE, TOKEN = PP['pagina'], tok
     try:
         return publica_fb(item, seco)
     finally:
