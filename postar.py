@@ -478,7 +478,7 @@ def redes_rodada(fila):
 # ---------------- Patrimônio Paralelo (@patrimonioparalelo) ----------------
 # Repete no segundo perfil, com atraso de N dias (padrão 14), cada post normal que saiu no @leoscaldini.
 # Mesmo arquivo e mesma legenda, sem a chamada "EU QUERO" (o direct automático só roda no @leoscaldini).
-# Não vai para Facebook, TikTok, LinkedIn nem impulsionamento. Um post por rodada, o mais antigo primeiro.
+# Também sai na Página do Facebook ligada a ele (pp.pagina). Não vai para TikTok, LinkedIn nem impulsionamento. Um post por rodada, o mais antigo primeiro.
 # Registro por item em fila.json: pp_status (publicado | erro) / pp_post_id / pp_link / pp_em / pp_erro / pp_tentativas.
 PP = CFG.get('pp', {})
 PP_TOKEN = os.environ.get('PP_PAGE_TOKEN') or os.environ.get('IG_PAGE_TOKEN')  # o acesso do app vale para as duas Páginas
@@ -512,6 +512,34 @@ def pp_publica(item, seco=False):
         IG, TOKEN, SECO = antes
 
 
+def pp_publica_fb(item, seco=False):
+    global PAGE, TOKEN
+    antes = PAGE, TOKEN
+    PAGE, TOKEN = PP['pagina'], PP_TOKEN
+    try:
+        return publica_fb(item, seco)
+    finally:
+        PAGE, TOKEN = antes
+
+
+def pp_fb(item, fila):
+    """Facebook da Página ligada ao Patrimônio Paralelo, logo depois do Instagram do PP."""
+    if not PP.get('pagina') or not PP.get('facebook', True):
+        return
+    try:
+        pid, link = pp_publica_fb(item)
+        item.update(pp_fb_status='publicado', pp_fb_post_id=pid, pp_fb_link=link)
+        item.pop('pp_fb_erro', None)
+        salva(fila)
+        log(f"ok PP FB {item['id']} -> {link}")
+    except Exception as e:
+        item['pp_fb_tentativas'] = item.get('pp_fb_tentativas', 0) + 1
+        item['pp_fb_erro'] = str(e)[:500]
+        item['pp_fb_status'] = 'erro' if item['pp_fb_tentativas'] >= 3 else 'pendente'
+        salva(fila)
+        log(f"ERRO PP FB {item['id']}: {str(e)[:300]}")
+
+
 def pp_checa():
     global TOKEN
     antes, TOKEN = TOKEN, PP_TOKEN
@@ -525,17 +553,27 @@ def pp_checa():
 
 
 def pp_rodada(fila, seco_ids=None):
-    if seco_ids:  # teste: monta o post no Patrimônio Paralelo sem publicar
-        for alvo in seco_ids:
+    if seco_ids:  # teste: monta o post no Patrimônio Paralelo sem publicar (Facebook vira rascunho)
+        so_fb = seco_ids[0] == 'fb'
+        for alvo in seco_ids[1:] if so_fb else seco_ids:
             item = next(i for i in fila if i['id'] == alvo)
+            if not so_fb:
+                try:
+                    pp_publica(item, seco=True)
+                    log(f"SECO PP ok {alvo}: container pronto, nao publicado")
+                except Exception as e:
+                    log(f"SECO PP ERRO {alvo}: {str(e)[:300]}")
             try:
-                pp_publica(item, seco=True)
-                log(f"SECO PP ok {alvo}: container pronto, nao publicado")
+                pid, _ = pp_publica_fb(item, seco=True)
+                log(f"SECO PP FB ok {alvo}: rascunho/nao publicado {pid}")
             except Exception as e:
-                log(f"SECO PP ERRO {alvo}: {str(e)[:300]}")
+                log(f"SECO PP FB ERRO {alvo}: {str(e)[:300]}")
         return
     if SECO or not PP.get('ativo') or not PP_TOKEN or not PP.get('ig_user_id'):
         return
+    atrasado = next((i for i in fila if i.get('pp_status') == 'publicado' and i.get('pp_fb_status') == 'pendente'), None)
+    if atrasado:  # Facebook do PP que falhou antes
+        pp_fb(atrasado, fila)
     fila_pp = pp_vencidos(fila)
     if not fila_pp:
         return
@@ -548,6 +586,7 @@ def pp_rodada(fila, seco_ids=None):
         item.pop('pp_erro', None)
         salva(fila)
         log(f"ok PP {item['id']} -> {link}")
+        pp_fb(item, fila)
     except Exception as e:
         item['pp_tentativas'] = item.get('pp_tentativas', 0) + 1
         item['pp_erro'] = str(e)[:500]
