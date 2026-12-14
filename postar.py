@@ -481,7 +481,7 @@ def redes_rodada(fila):
 # Não vai para Facebook, TikTok, LinkedIn nem impulsionamento. Um post por rodada, o mais antigo primeiro.
 # Registro por item em fila.json: pp_status (publicado | erro) / pp_post_id / pp_link / pp_em / pp_erro / pp_tentativas.
 PP = CFG.get('pp', {})
-PP_TOKEN = os.environ.get('PP_PAGE_TOKEN')
+PP_TOKEN = os.environ.get('PP_PAGE_TOKEN') or os.environ.get('IG_PAGE_TOKEN')  # o acesso do app vale para as duas Páginas
 
 
 def pp_elegivel(i):
@@ -516,8 +516,10 @@ def pp_checa():
     global TOKEN
     antes, TOKEN = TOKEN, PP_TOKEN
     try:
-        eu = api('me', {'fields': 'id,name,instagram_business_account{id,username}'}, 'GET')
-        log('PP pagina: ' + json.dumps(eu, ensure_ascii=False))
+        eu = api('me', {'fields': 'id,name'}, 'GET')
+        log('PP token de: ' + json.dumps(eu, ensure_ascii=False))
+        ig = api(PP['ig_user_id'], {'fields': 'username,media_count,followers_count'}, 'GET')
+        log('PP instagram: ' + json.dumps(ig, ensure_ascii=False))
     finally:
         TOKEN = antes
 
