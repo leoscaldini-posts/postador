@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 14/12 09:12. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **56** (2 por dia → ~28 dias)
+Atualizado 14/12 11:24. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **55** (2 por dia → ~28 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-14-11 Estático: Pra aluguel, baixo padrão | imagem | [2026-12-14](https://www.instagram.com/p/Dg7qLLvHbGy/) | 📥 rascunho 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:share:7538247308052881408/) | —   |
 | 2026-12-14-06 Pra aluguel, baixo padrão | reel | [2026-12-14](https://www.instagram.com/reel/Dg7bBWLNLGz/) | 📥 rascunho 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538214245277048833/) | ✅ [2026-12-14](https://youtube.com/shorts/C3QNN0JjGqQ) |
 | 2026-12-13-20 Carrossel: O problema do imóvel de 1 mil | carrossel | [2026-12-13](https://www.instagram.com/p/Dg6DfH5HY_5/) | —   | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538076019669299200/) | —   |
 | 2026-12-13-16 Imóvel de 1 milhão pra alugar | reel | [2026-12-13](https://www.instagram.com/reel/Dg5pwAoApgg/) | 📥 rascunho 2026-12-14 | —   | ✅ [2026-12-14](https://youtube.com/shorts/puAoYN4CWLU) |
@@ -61,4 +62,4 @@ Atualizado 14/12 09:12. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-01-20 Carrossel: ganho na compra | carrossel | [2026-12-01](https://www.instagram.com/p/DgbHPRvCdry/) | —   | —   | —   |
 | 2026-12-01-16 Onde mais se ganha é na compra | reel | [2026-12-01](https://www.instagram.com/reel/DgayY4zC35M/) | —   | —   | —   |
 | 2026-12-01-11 Carrossel: as 4 peças | carrossel | [2026-12-01](https://www.instagram.com/p/DgaOer8jT9B/) | —   | —   | —   |
-| 2026-12-01-06 A máquina tem 4 peças | reel | [2026-12-01](https://www.instagram.com/reel/DgZ3KdUtQDb/) | —   | —   | —   |
+| 2026-12-01-06 A máquina tem 4 peças | reel | [2026-12-01](https://www.instagram.com/reel/DgZ3KdUtQDb/) | 📥 rascunho 2026-12-14 | —   | —   |
