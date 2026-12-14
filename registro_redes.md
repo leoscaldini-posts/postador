@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 14/12 01:03. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **56** (2 por dia → ~28 dias)
+Atualizado 14/12 09:12. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **56** (2 por dia → ~28 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-14-06 Pra aluguel, baixo padrão | reel | [2026-12-14](https://www.instagram.com/reel/Dg7bBWLNLGz/) | 📥 rascunho 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538214245277048833/) | ✅ [2026-12-14](https://youtube.com/shorts/C3QNN0JjGqQ) |
 | 2026-12-13-20 Carrossel: O problema do imóvel de 1 mil | carrossel | [2026-12-13](https://www.instagram.com/p/Dg6DfH5HY_5/) | —   | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538076019669299200/) | —   |
 | 2026-12-13-16 Imóvel de 1 milhão pra alugar | reel | [2026-12-13](https://www.instagram.com/reel/Dg5pwAoApgg/) | 📥 rascunho 2026-12-14 | —   | ✅ [2026-12-14](https://youtube.com/shorts/puAoYN4CWLU) |
 | 2026-12-13-13 Oferta tabela [550000, 700000, 900000] | imagem | [2026-12-13](https://www.instagram.com/p/Dg5auCOjOtV/) | —   | —   | —   |
