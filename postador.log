@@ -949,3 +949,7 @@
 2026-12-13 20:25:54 ok 2026-12-13-20 -> https://www.instagram.com/p/Dg6DfH5HY_5/
 2026-12-13 20:25:54 facebook 2026-12-13-20 (carrossel)
 2026-12-13 20:26:01 ok FB 2026-12-13-20 -> https://www.facebook.com/164943927543787_2223336335229865
+2026-12-13 23:12:24 publicando 2026-12-08-t1900 (reel_teste)
+2026-12-13 23:12:26 falhou (HTTP Error 404: Not Found); tentando de novo em 30 s
+2026-12-13 23:12:56 falhou (HTTP Error 404: Not Found); tentando de novo em 60 s
+2026-12-13 23:13:56 ERRO 2026-12-08-t1900: HTTP Error 404: Not Found
