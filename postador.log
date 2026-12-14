@@ -958,3 +958,4 @@
 2026-12-13 23:55:52 ERRO LinkedIn 2026-12-13-20: 426 {"status":426,"code":"NONEXISTENT_VERSION","message":"Requested version 20251001 is not active"}
 2026-12-14 00:02:50 linkedin 2026-12-13-20 (carrossel)
 2026-12-14 00:02:54 ok LinkedIn 2026-12-13-20 -> publicado https://www.linkedin.com/feed/update/urn:li:ugcPost:7538076019669299200/
+2026-12-14 00:24:55 tiktok: autorizado (escopos: user.info.basic,video.publish,video.upload)
