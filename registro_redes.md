@@ -1,11 +1,11 @@
 # Registro por rede
 
-Atualizado 14/12 00:02. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **57** (2 por dia → ~29 dias)
+Atualizado 14/12 00:25. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **56** (2 por dia → ~28 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn |
 |---|---|---|---|---|
 | 2026-12-13-20 Carrossel: O problema do imóvel de 1 mil | carrossel | [2026-12-13](https://www.instagram.com/p/Dg6DfH5HY_5/) | —   | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538076019669299200/) |
-| 2026-12-13-16 Imóvel de 1 milhão pra alugar | reel | [2026-12-13](https://www.instagram.com/reel/Dg5pwAoApgg/) | —   | —   |
+| 2026-12-13-16 Imóvel de 1 milhão pra alugar | reel | [2026-12-13](https://www.instagram.com/reel/Dg5pwAoApgg/) | 📥 rascunho 2026-12-14 | —   |
 | 2026-12-13-13 Oferta tabela [550000, 700000, 900000] | imagem | [2026-12-13](https://www.instagram.com/p/Dg5auCOjOtV/) | —   | —   |
 | 2026-12-13-11 Estático: Alto padrão x baixo padrão | imagem | [2026-12-13](https://www.instagram.com/p/Dg5NbcQDVgy/) | —   | —   |
 | 2026-12-13-06 Baixo padrão não fica vago | reel | [2026-12-13](https://www.instagram.com/reel/Dg4y6B1Bnt0/) | —   | —   |
