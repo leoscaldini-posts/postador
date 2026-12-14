@@ -1015,3 +1015,5 @@
 2026-12-14 19:42:15 PP instagram: {"id": "17841442922952248", "followers_count": 4, "media_count": 24, "username": "patrimonioparalelo"}
 2026-12-14 19:43:57 SECO PP ok 2026-12-01-06: container pronto, nao publicado
 2026-12-14 19:45:36 SECO PP ok 2026-12-01-11: container pronto, nao publicado
+2026-12-14 19:46:24 SECO PP FB ERRO 2026-12-01-06: {"error":{"message":"(#200) Subject does not have permission to post videos on this target","type":"OAuthException","code":200,"fbtrace_id":"AkCHMRWSp1_PoMzeMI2L7Yq"}}
+2026-12-14 19:46:24 SECO PP FB ERRO 2026-12-01-11: {"error":{"message":"(#200) Unpublished posts must be posted to a page as the page itself.","type":"OAuthException","code":200,"fbtrace_id":"A374aN2XxMyaKNcm0T2jA9A"}}
