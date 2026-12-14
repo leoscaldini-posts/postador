@@ -275,7 +275,9 @@ def li_cab(extra=None):
         tok = json.loads(_tt_decifra(open(LI_ENC).read(), os.environ['LINKEDIN_CLIENT_SECRET']))['access_token']
     if not tok:
         raise RuntimeError('LinkedIn sem autorização (rode a ação com linkedin_codigo)')
-    c = {'Authorization': f'Bearer {tok}', 'LinkedIn-Version': RC.get('linkedin_versao', '202510'),
+    # versão da API: a do config ou, se vazia, a de 2 meses atrás (o LinkedIn só aceita as dos últimos ~12 meses)
+    versao = RC.get('linkedin_versao') or (datetime.date.today() - datetime.timedelta(days=60)).strftime('%Y%m')
+    c = {'Authorization': f'Bearer {tok}', 'LinkedIn-Version': versao,
          'X-Restli-Protocol-Version': '2.0.0'}
     c.update(extra or {})
     return c
