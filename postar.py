@@ -145,10 +145,10 @@ def com_rodape(legenda):
     return nova if len(nova) <= 2200 else legenda.rstrip()[:2200 - len(rod) - 4].rstrip() + '…\n\n' + rod
 
 
-def publica(item):
+def publica(item, sem_cta=False):
     tipo, legenda = ('reel' if item['tipo'] == 'reel_teste' else item['tipo']), item.get('legenda', '')  # reel de teste sai como reel normal (o Instagram limita os testes pela API)
     cta = CFG.get('cta', {})
-    if cta.get('ativo') and cta.get('legenda') and item.get('cta', True):
+    if cta.get('ativo') and cta.get('legenda') and item.get('cta', True) and not sem_cta:
         legenda = legenda.rstrip() + '\n\n' + cta['legenda']  # chamada só no Instagram (o Facebook fica sem)
     if tipo in ('reel', 'reel_teste'):
         legenda = com_rodape(legenda)
@@ -475,6 +475,86 @@ def redes_rodada(fila):
         log(f"redes: ERRO {str(e)[:300]}")
 
 
+# ---------------- Patrimônio Paralelo (@patrimonioparalelo) ----------------
+# Repete no segundo perfil, com atraso de N dias (padrão 14), cada post normal que saiu no @leoscaldini.
+# Mesmo arquivo e mesma legenda, sem a chamada "EU QUERO" (o direct automático só roda no @leoscaldini).
+# Não vai para Facebook, TikTok, LinkedIn nem impulsionamento. Um post por rodada, o mais antigo primeiro.
+# Registro por item em fila.json: pp_status (publicado | erro) / pp_post_id / pp_link / pp_em / pp_erro / pp_tentativas.
+PP = CFG.get('pp', {})
+PP_TOKEN = os.environ.get('PP_PAGE_TOKEN')
+
+
+def pp_elegivel(i):
+    if i.get('status') != 'publicado' or not i.get('publicado_em') or i.get('pp_status') in ('publicado', 'erro', 'nao'):
+        return False
+    if i['tipo'] not in ('reel', 'carrossel', 'imagem', 'reel_teste'):
+        return False
+    if i['tipo'] == 'reel_teste' and i['publicado_em'] < PP.get('testes_desde', '2026-12-12'):
+        return False  # antes de 12/12 os reels de teste só apareciam para não seguidores
+    return i['publicado_em'] >= PP.get('desde', '2026-12-01')
+
+
+def pp_vencidos(fila, agora=None):
+    agora = agora or datetime.datetime.now(TZ)
+    atraso = datetime.timedelta(days=PP.get('atraso_dias', 14))
+    return sorted((i for i in fila if pp_elegivel(i)
+                   and datetime.datetime.fromisoformat(i['publicado_em']) + atraso <= agora),
+                  key=lambda i: i['publicado_em'])
+
+
+def pp_publica(item, seco=False):
+    global IG, TOKEN, SECO
+    antes = IG, TOKEN, SECO
+    IG, TOKEN, SECO = PP['ig_user_id'], PP_TOKEN, seco
+    try:
+        return publica(item, sem_cta=True)
+    finally:
+        IG, TOKEN, SECO = antes
+
+
+def pp_checa():
+    global TOKEN
+    antes, TOKEN = TOKEN, PP_TOKEN
+    try:
+        eu = api('me', {'fields': 'id,name,instagram_business_account{id,username}'}, 'GET')
+        log('PP pagina: ' + json.dumps(eu, ensure_ascii=False))
+    finally:
+        TOKEN = antes
+
+
+def pp_rodada(fila, seco_ids=None):
+    if seco_ids:  # teste: monta o post no Patrimônio Paralelo sem publicar
+        for alvo in seco_ids:
+            item = next(i for i in fila if i['id'] == alvo)
+            try:
+                pp_publica(item, seco=True)
+                log(f"SECO PP ok {alvo}: container pronto, nao publicado")
+            except Exception as e:
+                log(f"SECO PP ERRO {alvo}: {str(e)[:300]}")
+        return
+    if SECO or not PP.get('ativo') or not PP_TOKEN or not PP.get('ig_user_id'):
+        return
+    fila_pp = pp_vencidos(fila)
+    if not fila_pp:
+        return
+    item = fila_pp[0]
+    log(f"patrimonio paralelo {item['id']} ({item['tipo']}), saiu no leoscaldini em {item['publicado_em'][:16]}")
+    try:
+        pid, link = pp_publica(item)
+        item.update(pp_status='publicado', pp_post_id=pid, pp_link=link,
+                    pp_em=datetime.datetime.now(TZ).isoformat(timespec='seconds'))
+        item.pop('pp_erro', None)
+        salva(fila)
+        log(f"ok PP {item['id']} -> {link}")
+    except Exception as e:
+        item['pp_tentativas'] = item.get('pp_tentativas', 0) + 1
+        item['pp_erro'] = str(e)[:500]
+        if item['pp_tentativas'] >= 3 or '"is_transient":false' in str(e):
+            item['pp_status'] = 'erro'
+        salva(fila)
+        log(f"ERRO PP {item['id']}: {str(e)[:300]}")
+
+
 def main():
     fila = carrega()
     if '--status' in sys.argv:
@@ -500,6 +580,11 @@ def main():
         alvo = sys.argv[sys.argv.index('--teste') + 1]
         item = next(i for i in fila if i['id'] == alvo)
         return executa(item, fila)
+
+    if '--pp-checa' in sys.argv:
+        return pp_checa()
+    if '--pp-seco' in sys.argv:
+        return pp_rodada(fila, sys.argv[sys.argv.index('--pp-seco') + 1:])
 
     if '--autoriza-linkedin' in sys.argv:
         import redes
@@ -552,6 +637,7 @@ def main():
     if not vencidos:
         log('nada vencido na fila')
         redes_rodada(fila)
+        pp_rodada(fila)
         return
     # um post por rodada: o normal mais antigo; sem normal vencido, o reel de teste mais antigo (sai como reel normal)
     normais = sorted((i for i in vencidos if i['tipo'] != 'reel_teste'), key=lambda i: i['quando'])
@@ -560,6 +646,7 @@ def main():
         executa(item, fila)
 
     redes_rodada(fila)
+    pp_rodada(fila)
 
     # aviso do acesso da Meta: precisa renovar o login antes de expirar
     expira = CFG.get('acesso_expira_em')

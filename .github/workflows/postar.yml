@@ -29,6 +29,10 @@ on:
         description: 'Código da tela de autorização do LinkedIn (uso único, vale 30 min)'
         required: false
         default: ''
+      pp_teste:
+        description: 'Patrimônio Paralelo sem publicar: "checa" ou IDs para montar o post sem publicar'
+        required: false
+        default: ''
 
 concurrency:
   group: postador
@@ -84,6 +88,7 @@ jobs:
       - name: Postar
         env:
           IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN }}
+          PP_PAGE_TOKEN: ${{ secrets.PP_PAGE_TOKEN }}
           ADS_TOKEN: ${{ secrets.ADS_TOKEN }}
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
@@ -98,7 +103,11 @@ jobs:
           TZ: America/Sao_Paulo
           PYTHONUNBUFFERED: "1"
         run: |
-          if [ -n "$LINKEDIN_CODIGO" ]; then
+          if [ "${{ inputs.pp_teste }}" = "checa" ]; then
+            python3 postar.py --pp-checa
+          elif [ -n "${{ inputs.pp_teste }}" ]; then
+            python3 postar.py --pp-seco ${{ inputs.pp_teste }}
+          elif [ -n "$LINKEDIN_CODIGO" ]; then
             python3 postar.py --autoriza-linkedin
           elif [ -n "$TIKTOK_CODIGO" ]; then
             python3 postar.py --autoriza-tiktok
