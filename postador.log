@@ -963,3 +963,7 @@
 2026-12-14 00:25:49 ok TikTok 2026-12-13-16 -> rascunho caixa de entrada do app TikTok
 2026-12-14 00:27:46 youtube 2026-12-13-16 (reel)
 2026-12-14 00:27:49 ok YouTube 2026-12-13-16 -> publicado https://youtube.com/shorts/puAoYN4CWLU
+2026-12-14 01:02:26 publicando 2026-12-08-t1900 (reel_teste)
+2026-12-14 01:02:27 falhou (HTTP Error 404: Not Found); tentando de novo em 30 s
+2026-12-14 01:02:57 falhou (HTTP Error 404: Not Found); tentando de novo em 60 s
+2026-12-14 01:03:57 ERRO 2026-12-08-t1900: HTTP Error 404: Not Found

@@ -4054,11 +4054,11 @@
    "release:testes-h/v054-c61-h.mp4"
   ],
   "legenda": "Você que ganha R$ 20 mil por mês e paga aluguel...\n\nQuem ganha mais não encaixa no Minha Casa Minha Vida. A taxa do financiamento pra você não é 10,49% ao ano, pode chegar a 13, 14, 18%.\n\nOu seja: quanto maior a sua renda, maior o tamanho da economia ao fugir do financiamento. E serve também pra autônomo e renda variável.\n\nQuanto você paga de aluguel hoje?",
-  "status": "pendente",
+  "status": "erro",
   "tese": "sair_aluguel",
   "gancho": "Você que ganha R$ 20 mil por mês...",
   "ordem": 47,
-  "tentativas": 2,
+  "tentativas": 3,
   "ultimo_erro": "HTTP Error 404: Not Found"
  },
  {
