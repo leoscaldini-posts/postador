@@ -351,8 +351,23 @@ def li_publica(item):
     return 'publicado', f'https://www.linkedin.com/feed/update/{urn}/', urn
 
 
+# ---------------- YouTube Shorts (só vídeos) ----------------
+def yt_publica(item):
+    if item['tipo'] != 'reel':
+        raise RuntimeError('YouTube Shorts só recebe vídeo')
+    sys.path.insert(0, os.path.join(BASE, 'youtube'))
+    import envio
+    arq = arquivos(item)[0]
+    titulo = re.sub(r'\s+', ' ', EMOJI.sub('', item.get('titulo') or _corpo(item.get('legenda', ''))[:80])).strip()
+    titulo = (titulo[:90].rstrip() + ' #Shorts').strip()
+    desc = legenda_tiktok(item) + '\n\n#Shorts'
+    v, _ = envio.sobe_video(arq, {'titulo': titulo, 'descricao': desc, 'privacidade': 'public', 'categoria': '27'})
+    return 'publicado', f"https://youtube.com/shorts/{v['id']}", v['id']
+
+
 # ---------------- rotina ----------------
-REDE = {'tt': ('TikTok', tt_publica), 'li': ('LinkedIn', li_publica)}
+REDE = {'tt': ('TikTok', tt_publica), 'li': ('LinkedIn', li_publica), 'yt': ('YouTube', yt_publica)}
+SO_VIDEO = {'yt'}
 
 
 def ligada(rede):
@@ -381,6 +396,8 @@ def marca_novo(item):
     """Chamado logo depois de publicar no Instagram."""
     if item['tipo'] in NORMAIS:
         for r in REDE:
+            if r in SO_VIDEO and item['tipo'] != 'reel':
+                continue
             if ligada(r) and not item.get(f'{r}_status'):
                 item[f'{r}_status'] = 'pendente'
 
@@ -431,10 +448,10 @@ def registro(fila):
                         + (f" ({i.get(r + '_erro', '')[:60]})" if i.get(r + '_status') == 'erro' else ''))
     L = [f'# Registro por rede\n\nAtualizado {agora():%d/%m %H:%M}. TikTok: modo **{tt_modo()}** · '
          f'histórico que falta subir no TikTok: **{falta_tt}** (2 por dia → ~{-(-falta_tt // 2)} dias)\n',
-         '| Conteúdo | Tipo | Instagram | TikTok | LinkedIn |', '|---|---|---|---|---|']
+         '| Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |', '|---|---|---|---|---|---|']
     for i in reversed(pub):
         L.append(f"| {i['id']} {(i.get('titulo') or '')[:40]} | {i['tipo']} | [{i['publicado_em'][:10]}]({i.get('link', '')}) | "
-                 f"{cel(i, 'tt')} | {cel(i, 'li')} |")
+                 f"{cel(i, 'tt')} | {cel(i, 'li')} | {cel(i, 'yt')} |")
     open(REGISTRO, 'w').write('\n'.join(L) + '\n')
 
 

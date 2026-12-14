@@ -116,7 +116,7 @@ def token():
 
 def sobe_video(arquivo, meta):
     priv = meta.get('privacidade', 'unlisted')
-    if priv not in ('unlisted', 'private'):
+    if priv not in ('unlisted', 'private', 'public'):
         priv = 'unlisted'
     corpo = {'snippet': {'title': meta['titulo'][:100], 'description': meta.get('descricao', '')[:5000],
                          'categoryId': str(meta.get('categoria', '27')),

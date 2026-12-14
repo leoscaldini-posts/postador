@@ -32,6 +32,7 @@
  "redes": {
   "tt_ligado": false,
   "li_ligado": true,
+  "yt_ligado": false,
   "tiktok_modo": "rascunho",
   "tiktok_usuario": "leoscaldini",
   "midia_publica": "https://leoscaldini-posts.github.io/midia/",
