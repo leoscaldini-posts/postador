@@ -96,7 +96,14 @@
   "tt_status": "rascunho",
   "tt_link": "caixa de entrada do app TikTok",
   "tt_id": "v_inbox_file~v2.7719533101889751041",
-  "tt_em": "2026-12-15T11:12:12-03:00"
+  "tt_em": "2026-12-15T11:12:12-03:00",
+  "pp_status": "publicado",
+  "pp_post_id": "18106596749393431",
+  "pp_link": "https://www.instagram.com/reel/Dg_AfY5hXPf/",
+  "pp_em": "2026-12-15T18:36:14-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "1908610733823412",
+  "pp_fb_link": "https://www.facebook.com/reel/1908610733823412"
  },
  {
   "id": "2026-12-01-20",
@@ -4278,7 +4285,7 @@
   "tese": "sair_aluguel",
   "gancho": "Você que quer financiar R$ 500 mil...",
   "ordem": 50,
-  "tentativas": 1,
+  "tentativas": 2,
   "ultimo_erro": "HTTP Error 404: Not Found"
  },
  {

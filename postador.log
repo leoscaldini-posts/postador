@@ -1080,3 +1080,10 @@
 2026-12-15 16:54:48 ok LinkedIn 2026-12-15-16 -> publicado https://www.linkedin.com/feed/update/urn:li:ugcPost:7538693063049625600/
 2026-12-15 16:54:48 youtube 2026-12-15-16 (reel)
 2026-12-15 16:54:51 ok YouTube 2026-12-15-16 -> publicado https://youtube.com/shorts/hCHO3ZwJmoE
+2026-12-15 18:34:09 publicando 2026-12-09-t0700 (reel_teste)
+2026-12-15 18:34:10 falhou (HTTP Error 404: Not Found); tentando de novo em 30 s
+2026-12-15 18:34:40 falhou (HTTP Error 404: Not Found); tentando de novo em 60 s
+2026-12-15 18:35:40 ERRO 2026-12-09-t0700: HTTP Error 404: Not Found
+2026-12-15 18:35:40 patrimonio paralelo 2026-12-01-16 (reel), saiu no leoscaldini em 2026-12-01T17:00
+2026-12-15 18:36:14 ok PP 2026-12-01-16 -> https://www.instagram.com/reel/Dg_AfY5hXPf/
+2026-12-15 18:36:22 ok PP FB 2026-12-01-16 -> https://www.facebook.com/reel/1908610733823412
