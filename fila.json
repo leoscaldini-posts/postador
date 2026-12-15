@@ -88,7 +88,12 @@
    "termina_em": "2026-12-02T17:01:24-03:00"
   },
   "fb_post_id": "1108455258673894",
-  "fb_link": "https://www.facebook.com/reel/1108455258673894"
+  "fb_link": "https://www.facebook.com/reel/1108455258673894",
+  "tt_historico": "2026-12-15",
+  "tt_status": "rascunho",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7719533101889751041",
+  "tt_em": "2026-12-15T11:12:12-03:00"
  },
  {
   "id": "2026-12-01-20",
@@ -5520,9 +5525,23 @@
    "slides/v2/2026-12-15-11/01.jpg"
   ],
   "legenda": "Você que tem R$ 800 mil pra comprar uma casa pra alugar...\n\nMesmo valor, risco menor. Salva e manda pra quem tá pensando em comprar.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula4-imovel-07.json",
-  "tese": "aluguel_normal"
+  "tese": "aluguel_normal",
+  "post_id": "17901110511414208",
+  "link": "https://www.instagram.com/p/Dg-NmRIl2rN/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-15T11:11:15-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "fb_post_id": "164943927543787_2225126795050819",
+  "fb_link": "https://www.facebook.com/164943927543787_2225126795050819",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7719533007594309684",
+  "tt_em": "2026-12-15T11:11:36-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7538606699293794304/",
+  "li_id": "urn:li:share:7538606699293794304",
+  "li_em": "2026-12-15T11:11:37-03:00"
  },
  {
   "id": "removido-v075-c03",

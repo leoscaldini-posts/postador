@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 15/12 08:59. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **54** (2 por dia → ~27 dias)
+Atualizado 15/12 11:12. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **53** (2 por dia → ~27 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-15-11 Estático: 1 casa ou 2 apartamentos | imagem | [2026-12-15](https://www.instagram.com/p/Dg-NmRIl2rN/) | 📥 rascunho 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:share:7538606699293794304/) | —   |
 | 2026-12-15-06 1 casa ou 2 apartamentos | reel | [2026-12-15](https://www.instagram.com/reel/Dg9-VqCoUqJ/) | 📥 rascunho 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538573385518350336/) | ✅ [2026-12-15](https://youtube.com/shorts/ATJ9qJUzuzQ) |
 | 2026-12-14-20 Estático: Casa ou apartamento | imagem | [2026-12-14](https://www.instagram.com/p/Dg8qCjLl-Az/) | 📥 rascunho 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:share:7538387739436679168/) | —   |
 | 2026-12-14-16 Casa é caixinha de surpresa | reel | [2026-12-14](https://www.instagram.com/reel/Dg8PdydAf7U/) | 📥 rascunho 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538329516331565056/) | ✅ [2026-12-14](https://youtube.com/shorts/9dbjbJMi51c) |
@@ -64,6 +65,6 @@ Atualizado 15/12 08:59. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-02-11 Estático: à vista x renda fixa | imagem | [2026-12-02](https://www.instagram.com/p/DgcuTVMFAxM/) | —   | —   | —   |
 | 2026-12-02-06 À vista é rasgar dinheiro | reel | [2026-12-02](https://www.instagram.com/reel/DgcLudwAwKD/) | —   | —   | —   |
 | 2026-12-01-20 Carrossel: ganho na compra | carrossel | [2026-12-01](https://www.instagram.com/p/DgbHPRvCdry/) | —   | —   | —   |
-| 2026-12-01-16 Onde mais se ganha é na compra | reel | [2026-12-01](https://www.instagram.com/reel/DgayY4zC35M/) | —   | —   | —   |
+| 2026-12-01-16 Onde mais se ganha é na compra | reel | [2026-12-01](https://www.instagram.com/reel/DgayY4zC35M/) | 📥 rascunho 2026-12-15 | —   | —   |
 | 2026-12-01-11 Carrossel: as 4 peças | carrossel | [2026-12-01](https://www.instagram.com/p/DgaOer8jT9B/) | 📥 rascunho 2026-12-14 | —   | —   |
 | 2026-12-01-06 A máquina tem 4 peças | reel | [2026-12-01](https://www.instagram.com/reel/DgZ3KdUtQDb/) | 📥 rascunho 2026-12-14 | —   | —   |
