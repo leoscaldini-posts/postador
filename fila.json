@@ -4277,7 +4277,9 @@
   "status": "pendente",
   "tese": "sair_aluguel",
   "gancho": "Você que quer financiar R$ 500 mil...",
-  "ordem": 50
+  "ordem": 50,
+  "tentativas": 1,
+  "ultimo_erro": "HTTP Error 404: Not Found"
  },
  {
   "id": "2026-12-10-t1000",
