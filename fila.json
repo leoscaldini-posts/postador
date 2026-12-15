@@ -4150,11 +4150,11 @@
    "release:testes-h/v114-c02-h.mp4"
   ],
   "legenda": "Você que vai financiar um imóvel de R$ 500 mil em 360 parcelas...\n\nO sistema quer que você financie. Quem lucra é o banco. E quem fica endividado, com medo de atrasar uma parcela e ter o imóvel tomado em leilão, é você.\n\nO número de imóveis indo pra leilão cresceu muito nos últimos anos.\n\nVocê conhece alguém que se ferrou no financiamento?",
-  "status": "pendente",
+  "status": "erro",
   "tese": "sair_aluguel",
   "gancho": "Você que financiaria R$ 500 mil em 30 anos...",
   "ordem": 49,
-  "tentativas": 2,
+  "tentativas": 3,
   "ultimo_erro": "HTTP Error 404: Not Found"
  },
  {

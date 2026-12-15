@@ -1,6 +1,6 @@
 # Registro por rede
 
-Atualizado 14/12 23:07. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **54** (2 por dia → ~27 dias)
+Atualizado 15/12 00:59. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **54** (2 por dia → ~27 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|

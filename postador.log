@@ -1033,3 +1033,7 @@
 2026-12-14 23:07:06 ERRO 2026-12-08-t2300: HTTP Error 404: Not Found
 2026-12-14 23:07:06 tiktok 2026-12-01-11 (carrossel)
 2026-12-14 23:07:23 ok TikTok 2026-12-01-11 -> rascunho caixa de entrada do app TikTok
+2026-12-15 00:58:14 publicando 2026-12-08-t2300 (reel_teste)
+2026-12-15 00:58:15 falhou (HTTP Error 404: Not Found); tentando de novo em 30 s
+2026-12-15 00:58:45 falhou (HTTP Error 404: Not Found); tentando de novo em 60 s
+2026-12-15 00:59:45 ERRO 2026-12-08-t2300: HTTP Error 404: Not Found
