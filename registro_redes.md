@@ -1,6 +1,6 @@
 # Registro por rede
 
-Atualizado 14/12 20:41. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **55** (2 por dia → ~28 dias)
+Atualizado 14/12 23:07. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **54** (2 por dia → ~27 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
@@ -64,5 +64,5 @@ Atualizado 14/12 20:41. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-02-06 À vista é rasgar dinheiro | reel | [2026-12-02](https://www.instagram.com/reel/DgcLudwAwKD/) | —   | —   | —   |
 | 2026-12-01-20 Carrossel: ganho na compra | carrossel | [2026-12-01](https://www.instagram.com/p/DgbHPRvCdry/) | —   | —   | —   |
 | 2026-12-01-16 Onde mais se ganha é na compra | reel | [2026-12-01](https://www.instagram.com/reel/DgayY4zC35M/) | —   | —   | —   |
-| 2026-12-01-11 Carrossel: as 4 peças | carrossel | [2026-12-01](https://www.instagram.com/p/DgaOer8jT9B/) | —   | —   | —   |
+| 2026-12-01-11 Carrossel: as 4 peças | carrossel | [2026-12-01](https://www.instagram.com/p/DgaOer8jT9B/) | 📥 rascunho 2026-12-14 | —   | —   |
 | 2026-12-01-06 A máquina tem 4 peças | reel | [2026-12-01](https://www.instagram.com/reel/DgZ3KdUtQDb/) | 📥 rascunho 2026-12-14 | —   | —   |
