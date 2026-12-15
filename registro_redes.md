@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 15/12 00:59. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **54** (2 por dia → ~27 dias)
+Atualizado 15/12 08:59. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **54** (2 por dia → ~27 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-15-06 1 casa ou 2 apartamentos | reel | [2026-12-15](https://www.instagram.com/reel/Dg9-VqCoUqJ/) | 📥 rascunho 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538573385518350336/) | ✅ [2026-12-15](https://youtube.com/shorts/ATJ9qJUzuzQ) |
 | 2026-12-14-20 Estático: Casa ou apartamento | imagem | [2026-12-14](https://www.instagram.com/p/Dg8qCjLl-Az/) | 📥 rascunho 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:share:7538387739436679168/) | —   |
 | 2026-12-14-16 Casa é caixinha de surpresa | reel | [2026-12-14](https://www.instagram.com/reel/Dg8PdydAf7U/) | 📥 rascunho 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538329516331565056/) | ✅ [2026-12-14](https://youtube.com/shorts/9dbjbJMi51c) |
 | 2026-12-14-13 Oferta detalhe [750000] | imagem | [2026-12-14](https://www.instagram.com/p/Dg8Cis0j5lm/) | 📥 rascunho 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:share:7538300897215266817/) | —   |
