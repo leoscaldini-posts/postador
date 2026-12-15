@@ -1087,3 +1087,7 @@
 2026-12-15 18:35:40 patrimonio paralelo 2026-12-01-16 (reel), saiu no leoscaldini em 2026-12-01T17:00
 2026-12-15 18:36:14 ok PP 2026-12-01-16 -> https://www.instagram.com/reel/Dg_AfY5hXPf/
 2026-12-15 18:36:22 ok PP FB 2026-12-01-16 -> https://www.facebook.com/reel/1908610733823412
+2026-12-15 20:40:37 publicando 2026-12-15-20 (carrossel)
+2026-12-15 20:41:44 ERRO 2026-12-15-20: {"error":{"message":"Only photo or video can be accepted as media type.","code":9004,"type":"OAuthException","error_subcode":2207052,"is_transient":false,"error_user_msg":"Não foi possível obter a mídia deste URI: https://unsubscribe-counted-rentals-from.trycloudflare.com/01.jpg.Verifique a seção de limitações no nosso documento de desenvolvimento para mais informações: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating","error_user_title
+2026-12-15 20:41:44 patrimonio paralelo 2026-12-01-20 (carrossel), saiu no leoscaldini em 2026-12-01T20:02
+2026-12-15 20:42:50 ERRO PP 2026-12-01-20: {"error":{"message":"Only photo or video can be accepted as media type.","code":9004,"type":"OAuthException","error_subcode":2207052,"is_transient":false,"error_user_msg":"Não foi possível obter a mídia deste URI: https://hopkins-labor-pour-copper.trycloudflare.com/01.jpg.Verifique a seção de limita

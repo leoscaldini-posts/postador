@@ -125,7 +125,10 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-01T20:02:16-03:00",
   "fb_post_id": "164943927543787_2209094553320710",
-  "fb_link": "https://www.facebook.com/164943927543787_2209094553320710"
+  "fb_link": "https://www.facebook.com/164943927543787_2209094553320710",
+  "pp_tentativas": 1,
+  "pp_erro": "{\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Não foi possível obter a mídia deste URI: https://hopkins-labor-pour-copper.trycloudflare.com/01.jpg.Verifique a seção de limitações no nosso documento de desenvolvimento para mais informações: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating\",\"error_user_title\":\"Falh",
+  "pp_status": "erro"
  },
  {
   "id": "2026-12-02-06",
@@ -5678,9 +5681,11 @@
    "slides/v2/2026-12-15-20/05.jpg"
   ],
   "legenda": "Você que quer um imóvel de R$ 600 mil pra alugar no Airbnb...\n\nAirbnb não depende só de praia. Salva e manda pra quem acha que só funciona no litoral.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "erro",
   "origem": "aula4-imovel-08.json",
-  "tese": "aluguel_temporada"
+  "tese": "aluguel_temporada",
+  "tentativas": 1,
+  "ultimo_erro": "{\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Não foi possível obter a mídia deste URI: https://unsubscribe-counted-rentals-from.trycloudflare.com/01.jpg.Verifique a seção de limitações no nosso documento de desenvolvimento para mais informações: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating\",\"error_user_title"
  },
  {
   "id": "removido-v027-c03",
