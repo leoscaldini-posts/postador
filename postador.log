@@ -1069,3 +1069,14 @@
 2026-12-15 14:49:04 falhou (HTTP Error 404: Not Found); tentando de novo em 30 s
 2026-12-15 14:49:34 falhou (HTTP Error 404: Not Found); tentando de novo em 60 s
 2026-12-15 14:50:35 ERRO 2026-12-09-t0700: HTTP Error 404: Not Found
+2026-12-15 16:52:09 publicando 2026-12-15-16 (reel)
+2026-12-15 16:52:44 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 30 s
+2026-12-15 16:53:47 ok 2026-12-15-16 -> https://www.instagram.com/reel/Dg-0w0nxZA3/
+2026-12-15 16:53:47 facebook 2026-12-15-16 (reel)
+2026-12-15 16:53:55 ok FB 2026-12-15-16 -> https://www.facebook.com/reel/2120861302636762
+2026-12-15 16:53:55 tiktok 2026-12-15-16 (reel)
+2026-12-15 16:54:30 ok TikTok 2026-12-15-16 -> rascunho caixa de entrada do app TikTok
+2026-12-15 16:54:30 linkedin 2026-12-15-16 (reel)
+2026-12-15 16:54:48 ok LinkedIn 2026-12-15-16 -> publicado https://www.linkedin.com/feed/update/urn:li:ugcPost:7538693063049625600/
+2026-12-15 16:54:48 youtube 2026-12-15-16 (reel)
+2026-12-15 16:54:51 ok YouTube 2026-12-15-16 -> publicado https://youtube.com/shorts/hCHO3ZwJmoE

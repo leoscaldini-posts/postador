@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 15/12 14:50. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **53** (2 por dia → ~27 dias)
+Atualizado 15/12 16:54. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **53** (2 por dia → ~27 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-15-16 Cidade turística de trabalho | reel | [2026-12-15](https://www.instagram.com/reel/Dg-0w0nxZA3/) | 📥 rascunho 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538693063049625600/) | ✅ [2026-12-15](https://youtube.com/shorts/hCHO3ZwJmoE) |
 | 2026-12-15-11 Estático: 1 casa ou 2 apartamentos | imagem | [2026-12-15](https://www.instagram.com/p/Dg-NmRIl2rN/) | 📥 rascunho 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:share:7538606699293794304/) | —   |
 | 2026-12-15-06 1 casa ou 2 apartamentos | reel | [2026-12-15](https://www.instagram.com/reel/Dg9-VqCoUqJ/) | 📥 rascunho 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538573385518350336/) | ✅ [2026-12-15](https://youtube.com/shorts/ATJ9qJUzuzQ) |
 | 2026-12-14-20 Estático: Casa ou apartamento | imagem | [2026-12-14](https://www.instagram.com/p/Dg8qCjLl-Az/) | 📥 rascunho 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:share:7538387739436679168/) | —   |
