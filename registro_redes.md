@@ -1,6 +1,6 @@
 # Registro por rede
 
-Atualizado 16/12 08:10. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **52** (2 por dia → ~26 dias)
+Atualizado 16/12 10:26. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **51** (2 por dia → ~26 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
@@ -65,7 +65,7 @@ Atualizado 16/12 08:10. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-02-20 Carrossel: SAC x Price | carrossel | [2026-12-02](https://www.instagram.com/p/Dgdr9_anCdi/) | —   | —   | —   |
 | 2026-12-02-16 Financiamento custa 3 vezes | reel | [2026-12-02](https://www.instagram.com/reel/DgdQhzmuNqD/) | —   | —   | —   |
 | 2026-12-02-11 Estático: à vista x renda fixa | imagem | [2026-12-02](https://www.instagram.com/p/DgcuTVMFAxM/) | —   | —   | —   |
-| 2026-12-02-06 À vista é rasgar dinheiro | reel | [2026-12-02](https://www.instagram.com/reel/DgcLudwAwKD/) | —   | —   | —   |
+| 2026-12-02-06 À vista é rasgar dinheiro | reel | [2026-12-02](https://www.instagram.com/reel/DgcLudwAwKD/) | 📥 rascunho 2026-12-16 | —   | —   |
 | 2026-12-01-20 Carrossel: ganho na compra | carrossel | [2026-12-01](https://www.instagram.com/p/DgbHPRvCdry/) | 📥 rascunho 2026-12-15 | —   | —   |
 | 2026-12-01-16 Onde mais se ganha é na compra | reel | [2026-12-01](https://www.instagram.com/reel/DgayY4zC35M/) | 📥 rascunho 2026-12-15 | —   | —   |
 | 2026-12-01-11 Carrossel: as 4 peças | carrossel | [2026-12-01](https://www.instagram.com/p/DgaOer8jT9B/) | 📥 rascunho 2026-12-14 | —   | —   |
