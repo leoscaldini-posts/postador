@@ -216,7 +216,7 @@
   },
   "fb_post_id": "2265363530994392",
   "fb_link": "https://www.facebook.com/reel/2265363530994392",
-  "pp_tentativas": 1,
+  "pp_tentativas": 2,
   "pp_erro": "upload do video: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
  },
  {
@@ -4365,11 +4365,11 @@
    "release:testes-h/v114-c07-h.mp4"
   ],
   "legenda": "Você que quer um imóvel de R$ 500 mil sem pagar 3 pro banco...\n\nCom correção de 7% ao ano, um consórcio de R$ 500 mil em 220 meses sai por cerca de R$ 1.201.000. São R$ 643 mil a menos que o financiamento.\n\nDá pra comprar outro imóvel ou pagar a escola de dois filhos até a faculdade. E enquanto você não contempla, seu crédito é corrigido todo ano.\n\nO que você faria com essa diferença?",
-  "status": "pendente",
+  "status": "erro",
   "tese": "sair_aluguel",
   "gancho": "Você que quer um imóvel de R$ 500 mil...",
   "ordem": 51,
-  "tentativas": 2,
+  "tentativas": 3,
   "ultimo_erro": "HTTP Error 404: Not Found"
  },
  {
