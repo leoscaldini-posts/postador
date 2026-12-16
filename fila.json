@@ -216,8 +216,9 @@
   },
   "fb_post_id": "2265363530994392",
   "fb_link": "https://www.facebook.com/reel/2265363530994392",
-  "pp_tentativas": 2,
-  "pp_erro": "upload do video: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  "pp_tentativas": 3,
+  "pp_erro": "upload do video: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "pp_status": "erro"
  },
  {
   "id": "2026-12-02-20",
@@ -12606,8 +12607,26 @@
    "videos/animados/financiamento-x-consorcio.mp4"
   ],
   "legenda": "Você que vai financiar um imóvel de R$ 300 mil...\n\nDa primeira parcela de R$ 2.945, só R$ 98 abatem a dívida. O resto é juros.\n\nDepois de 1 ano você pagou uns R$ 35 mil e a dívida caiu só R$ 1.200. No final, passa de R$ 1 milhão por uma casa de R$ 300 mil.\n\nTá com pressa? Financia. Mas se dá pra planejar, o consórcio não tem juros nem entrada e pode ser a melhor opção pra você.\n\nManda pra quem vai financiar. E comenta EU QUERO que eu te explico como funciona.\n\nSimulação ilustrativa: tabela Price, 12% a.a., sem seguros e tarifas. Consórcio tem taxa de administração.\n\n#imoveis #consorcio #financiamento #casapropria #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "reel-animado",
-  "tese": "sair_aluguel"
+  "tese": "sair_aluguel",
+  "post_id": "17979884814160154",
+  "link": "https://www.instagram.com/reel/DhBtNRRyefp/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-16T19:45:28-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "yt_status": "publicado",
+  "fb_post_id": "29599649006354055",
+  "fb_link": "https://www.facebook.com/reel/29599649006354055",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7720036410803406900",
+  "tt_em": "2026-12-16T19:46:12-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539098661260165120/",
+  "li_id": "urn:li:ugcPost:7539098661260165120",
+  "li_em": "2026-12-16T19:46:30-03:00",
+  "yt_link": "https://youtube.com/shorts/YIwUd7CMidY",
+  "yt_id": "YIwUd7CMidY",
+  "yt_em": "2026-12-16T19:46:33-03:00"
  }
 ]

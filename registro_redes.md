@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 16/12 18:00. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **51** (2 por dia → ~26 dias)
+Atualizado 16/12 19:46. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **51** (2 por dia → ~26 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-16-animado Financiamento x consórcio: a conta que n | reel | [2026-12-16](https://www.instagram.com/reel/DhBtNRRyefp/) | 📥 rascunho 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539098661260165120/) | ✅ [2026-12-16](https://youtube.com/shorts/YIwUd7CMidY) |
 | 2026-12-16-16 Kitnet rende 3% | reel | [2026-12-16](https://www.instagram.com/reel/DhBUD0HuUc6/) | 📥 rascunho 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539043370053038080/) | ✅ [2026-12-16](https://youtube.com/shorts/i9Ic3oxqVSs) |
 | 2026-12-16-06 Airbnb em Caçapava? | reel | [2026-12-16](https://www.instagram.com/reel/DhAdgffzzrB/) | 📥 rascunho 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538923418927304705/) | ✅ [2026-12-16](https://youtube.com/shorts/YCqQjesR70Y) |
 | 2026-12-15-16 Cidade turística de trabalho | reel | [2026-12-15](https://www.instagram.com/reel/Dg-0w0nxZA3/) | 📥 rascunho 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538693063049625600/) | ✅ [2026-12-15](https://youtube.com/shorts/hCHO3ZwJmoE) |
