@@ -1158,3 +1158,7 @@
 2026-12-16 19:46:33 ok YouTube 2026-12-16-animado -> publicado https://youtube.com/shorts/YIwUd7CMidY
 2026-12-16 19:46:33 patrimonio paralelo 2026-12-02-16 (reel), saiu no leoscaldini em 2026-12-02T16:02
 2026-12-16 19:47:07 ERRO PP 2026-12-02-16: upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+2026-12-16 19:54:00 publicando 2026-12-09-t1000 (reel_teste)
+2026-12-16 19:54:00 falhou (HTTP Error 404: Not Found); tentando de novo em 30 s
+2026-12-16 19:54:31 falhou (HTTP Error 404: Not Found); tentando de novo em 60 s
+2026-12-16 19:55:31 ERRO 2026-12-09-t1000: HTTP Error 404: Not Found

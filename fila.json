@@ -4483,7 +4483,9 @@
   "status": "pendente",
   "tese": "sair_aluguel",
   "gancho": "Você que quer um imóvel de R$ 500 mil...",
-  "ordem": 52
+  "ordem": 52,
+  "tentativas": 1,
+  "ultimo_erro": "HTTP Error 404: Not Found"
  },
  {
   "id": "removido-2026-12-11-20",
