@@ -404,7 +404,14 @@
    "termina_em": "2026-12-04T16:02:15-03:00"
   },
   "fb_post_id": "1144474095173549",
-  "fb_link": "https://www.facebook.com/reel/1144474095173549"
+  "fb_link": "https://www.facebook.com/reel/1144474095173549",
+  "pp_status": "publicado",
+  "pp_post_id": "17973166317216507",
+  "pp_link": "https://www.instagram.com/reel/DhD5b11TYaI/",
+  "pp_em": "2026-12-17T16:10:51-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "1201034012276406",
+  "pp_fb_link": "https://www.facebook.com/reel/1201034012276406"
  },
  {
   "id": "2026-12-03-20",
@@ -6174,9 +6181,27 @@
    "videos/v2/aula4-imovel/12-O-imovel-que-se-paga-sozinho.mp4"
   ],
   "legenda": "Você que vai comprar seu primeiro imóvel de R$ 500 mil pra alugar...\n\nO imóvel certo é aquele que se paga sozinho.\n\nResumindo a aula: pra aluguel, baixo padrão em vez de alto padrão. Apartamento em vez de casa. O foco é residencial, não comercial. E a kitnet é a mais interessante, porque cabe em qualquer lugar.\n\nSalva esse resumo e manda pra quem vai comprar o primeiro imóvel.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula4-imovel-12.json",
-  "tese": "aluguel_normal"
+  "tese": "aluguel_normal",
+  "post_id": "18000213831098370",
+  "link": "https://www.instagram.com/reel/DhD5OynTpKG/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-17T16:09:06-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "yt_status": "publicado",
+  "fb_post_id": "1563112725644725",
+  "fb_link": "https://www.facebook.com/reel/1563112725644725",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7720351842122778645",
+  "tt_em": "2026-12-17T16:09:53-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539406609953746944/",
+  "li_id": "urn:li:ugcPost:7539406609953746944",
+  "li_em": "2026-12-17T16:10:11-03:00",
+  "yt_link": "https://youtube.com/shorts/pkwSxgFhmZg",
+  "yt_id": "pkwSxgFhmZg",
+  "yt_em": "2026-12-17T16:10:13-03:00"
  },
  {
   "id": "removido-ouro-2026-12-17-t1730",

@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 17/12 14:02. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **49** (2 por dia → ~25 dias)
+Atualizado 17/12 16:10. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **49** (2 por dia → ~25 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-17-16 O imóvel que se paga sozinho | reel | [2026-12-17](https://www.instagram.com/reel/DhD5OynTpKG/) | 📥 rascunho 2026-12-17 | ✅ [2026-12-17](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539406609953746944/) | ✅ [2026-12-17](https://youtube.com/shorts/pkwSxgFhmZg) |
 | 2026-12-17-06 Kitnet dá trabalho? | reel | [2026-12-17](https://www.instagram.com/reel/DhDBXv5SdgY/) | 📥 rascunho 2026-12-17 | ✅ [2026-12-17](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539283733967757312/) | ✅ [2026-12-17](https://youtube.com/shorts/dONRpcd2vgM) |
 | 2026-12-16-20 Estático: Kitnet normal x temporada | imagem | [2026-12-16](https://www.instagram.com/p/DhB_nqHGn4D/) | 📥 rascunho 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:share:7539138890998321152/) | —   |
 | 2026-12-16-animado Financiamento x consórcio: a conta que n | reel | [2026-12-16](https://www.instagram.com/reel/DhBtNRRyefp/) | 📥 rascunho 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539098661260165120/) | ✅ [2026-12-16](https://youtube.com/shorts/YIwUd7CMidY) |
