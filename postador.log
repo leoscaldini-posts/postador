@@ -1192,3 +1192,9 @@
 2026-12-17 08:01:57 patrimonio paralelo 2026-12-03-06 (reel), saiu no leoscaldini em 2026-12-03T06:01
 2026-12-17 08:02:30 ok PP 2026-12-03-06 -> https://www.instagram.com/reel/DhDBjawOjvU/
 2026-12-17 08:02:35 ok PP FB 2026-12-03-06 -> https://www.facebook.com/reel/2716946632098645
+2026-12-17 10:22:26 publicando 2026-12-09-t1000 (reel_teste)
+2026-12-17 10:22:27 falhou (HTTP Error 404: Not Found); tentando de novo em 30 s
+2026-12-17 10:22:57 falhou (HTTP Error 404: Not Found); tentando de novo em 60 s
+2026-12-17 10:23:57 ERRO 2026-12-09-t1000: HTTP Error 404: Not Found
+2026-12-17 10:23:57 tiktok 2026-12-02-16 (reel)
+2026-12-17 10:24:33 ok TikTok 2026-12-02-16 -> rascunho caixa de entrada do app TikTok

@@ -223,7 +223,12 @@
   "fb_link": "https://www.facebook.com/reel/2265363530994392",
   "pp_tentativas": 3,
   "pp_erro": "upload do video: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "pp_status": "erro"
+  "pp_status": "erro",
+  "tt_historico": "2026-12-17",
+  "tt_status": "rascunho",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7720262601804138514",
+  "tt_em": "2026-12-17T10:24:33-03:00"
  },
  {
   "id": "2026-12-02-20",
@@ -4499,11 +4504,11 @@
    "release:testes-h/v114-c08-h.mp4"
   ],
   "legenda": "Você que quer um imóvel de R$ 500 mil e está com pressa...\n\nNo consórcio, quanto mais tempo você espera, mais crédito recebe. Quem tem pressa pega menos.\n\nEnquanto quem financia paga três casas pro banco pra ter uma, quem faz consórcio compra o mesmo imóvel e ainda sobra pra comprar o segundo e alugar.\n\nVocê prefere pagar três casas ou ter duas?",
-  "status": "pendente",
+  "status": "erro",
   "tese": "sair_aluguel",
   "gancho": "Você que quer um imóvel de R$ 500 mil...",
   "ordem": 52,
-  "tentativas": 2,
+  "tentativas": 3,
   "ultimo_erro": "HTTP Error 404: Not Found"
  },
  {

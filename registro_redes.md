@@ -1,6 +1,6 @@
 # Registro por rede
 
-Atualizado 17/12 08:01. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **50** (2 por dia → ~25 dias)
+Atualizado 17/12 10:24. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **49** (2 por dia → ~25 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
@@ -67,7 +67,7 @@ Atualizado 17/12 08:01. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-03-11 Estático: Financiar pra alugar nunca val | imagem | [2026-12-03](https://www.instagram.com/p/DgfS_GWGw4s/) | —   | —   | —   |
 | 2026-12-03-06 Financiar pra alugar nunca vale | reel | [2026-12-03](https://www.instagram.com/reel/DgewiG0K3PZ/) | —   | —   | —   |
 | 2026-12-02-20 Carrossel: SAC x Price | carrossel | [2026-12-02](https://www.instagram.com/p/Dgdr9_anCdi/) | —   | —   | —   |
-| 2026-12-02-16 Financiamento custa 3 vezes | reel | [2026-12-02](https://www.instagram.com/reel/DgdQhzmuNqD/) | —   | —   | —   |
+| 2026-12-02-16 Financiamento custa 3 vezes | reel | [2026-12-02](https://www.instagram.com/reel/DgdQhzmuNqD/) | 📥 rascunho 2026-12-17 | —   | —   |
 | 2026-12-02-11 Estático: à vista x renda fixa | imagem | [2026-12-02](https://www.instagram.com/p/DgcuTVMFAxM/) | 📥 rascunho 2026-12-16 | —   | —   |
 | 2026-12-02-06 À vista é rasgar dinheiro | reel | [2026-12-02](https://www.instagram.com/reel/DgcLudwAwKD/) | 📥 rascunho 2026-12-16 | —   | —   |
 | 2026-12-01-20 Carrossel: ganho na compra | carrossel | [2026-12-01](https://www.instagram.com/p/DgbHPRvCdry/) | 📥 rascunho 2026-12-15 | —   | —   |
