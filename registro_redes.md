@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 17/12 00:03. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **50** (2 por dia → ~25 dias)
+Atualizado 17/12 08:01. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **50** (2 por dia → ~25 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-17-06 Kitnet dá trabalho? | reel | [2026-12-17](https://www.instagram.com/reel/DhDBXv5SdgY/) | 📥 rascunho 2026-12-17 | ✅ [2026-12-17](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539283733967757312/) | ✅ [2026-12-17](https://youtube.com/shorts/dONRpcd2vgM) |
 | 2026-12-16-20 Estático: Kitnet normal x temporada | imagem | [2026-12-16](https://www.instagram.com/p/DhB_nqHGn4D/) | 📥 rascunho 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:share:7539138890998321152/) | —   |
 | 2026-12-16-animado Financiamento x consórcio: a conta que n | reel | [2026-12-16](https://www.instagram.com/reel/DhBtNRRyefp/) | 📥 rascunho 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539098661260165120/) | ✅ [2026-12-16](https://youtube.com/shorts/YIwUd7CMidY) |
 | 2026-12-16-16 Kitnet rende 3% | reel | [2026-12-16](https://www.instagram.com/reel/DhBUD0HuUc6/) | 📥 rascunho 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539043370053038080/) | ✅ [2026-12-16](https://youtube.com/shorts/i9Ic3oxqVSs) |
