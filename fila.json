@@ -355,7 +355,14 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-03T11:01:48-03:00",
   "fb_post_id": "164943927543787_2210893766474122",
-  "fb_link": "https://www.facebook.com/164943927543787_2210893766474122"
+  "fb_link": "https://www.facebook.com/164943927543787_2210893766474122",
+  "pp_status": "publicado",
+  "pp_post_id": "17963054343270087",
+  "pp_link": "https://www.instagram.com/p/DhDdavopJbn/",
+  "pp_em": "2026-12-17T12:05:43-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122233365098875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122233365098875869"
  },
  {
   "id": "2026-12-03-t1230",
@@ -6099,9 +6106,11 @@
    "slides/v2/2026-12-17-11/05.jpg"
   ],
   "legenda": "Você que quer R$ 5 mil por mês de renda com kitnet...\n\nKitnet é fonte de renda, não emprego. Salva e manda pra quem tem esse medo.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "erro",
   "origem": "aula4-imovel-11.json",
-  "tese": "aluguel_normal"
+  "tese": "aluguel_normal",
+  "tentativas": 1,
+  "ultimo_erro": "{\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Não foi possível obter a mídia deste URI: https://checklist-pam-completing-request.trycloudflare.com/01.jpg.Verifique a seção de limitações no nosso documento de desenvolvimento para mais informações: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating\",\"error_user_title"
  },
  {
   "id": "removido-v019-c05",
