@@ -190,7 +190,12 @@
   "fb_link": "https://www.facebook.com/164943927543787_2209773806586118",
   "pp_tentativas": 1,
   "pp_erro": "{\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Não foi possível obter a mídia deste URI: https://soft-improve-dimensions-latest.trycloudflare.com/01.jpg.Verifique a seção de limitações no nosso documento de desenvolvimento para mais informações: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating\",\"error_user_title\":",
-  "pp_status": "erro"
+  "pp_status": "erro",
+  "tt_historico": "2026-12-16",
+  "tt_status": "rascunho",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7720076018023614516",
+  "tt_em": "2026-12-16T22:26:38-03:00"
  },
  {
   "id": "2026-12-02-16",
@@ -239,7 +244,14 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-02T20:01:37-03:00",
   "fb_post_id": "164943927543787_2210216583208507",
-  "fb_link": "https://www.facebook.com/164943927543787_2210216583208507"
+  "fb_link": "https://www.facebook.com/164943927543787_2210216583208507",
+  "pp_status": "publicado",
+  "pp_post_id": "18036802235862788",
+  "pp_link": "https://www.instagram.com/p/DhB_xhroN34/",
+  "pp_em": "2026-12-16T22:27:19-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122233288172875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122233288172875869"
  },
  {
   "id": "2026-12-03-06",
@@ -2159,7 +2171,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:04:57-03:00",
+   "em": "2026-12-16T22:25:34-03:00",
    "pontos": 0.0
   }
  },
@@ -2295,7 +2307,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:04:57-03:00",
+   "em": "2026-12-16T22:25:35-03:00",
    "pontos": 0.0
   }
  },
@@ -2336,7 +2348,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:04:58-03:00",
+   "em": "2026-12-16T22:25:35-03:00",
    "pontos": 0.0
   }
  },
@@ -2383,7 +2395,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:04:58-03:00",
+   "em": "2026-12-16T22:25:35-03:00",
    "pontos": 0.0
   }
  },
@@ -2429,7 +2441,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:04:59-03:00",
+   "em": "2026-12-16T22:25:36-03:00",
    "pontos": 0.0
   }
  },
@@ -2457,7 +2469,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:04:59-03:00",
+   "em": "2026-12-16T22:25:36-03:00",
    "pontos": 0.0
   }
  },
@@ -2512,7 +2524,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:05:00-03:00",
+   "em": "2026-12-16T22:25:36-03:00",
    "pontos": 19.23
   }
  },
@@ -2553,7 +2565,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:05:00-03:00",
+   "em": "2026-12-16T22:25:37-03:00",
    "pontos": 0.0
   }
  },
@@ -2626,7 +2638,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:05:01-03:00",
+   "em": "2026-12-16T22:25:37-03:00",
    "pontos": 0.0
   }
  },
@@ -2680,7 +2692,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:05:02-03:00",
+   "em": "2026-12-16T22:25:37-03:00",
    "pontos": 0.0
   }
  },
@@ -2761,7 +2773,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:05:02-03:00",
+   "em": "2026-12-16T22:25:38-03:00",
    "pontos": 0.0
   }
  },
@@ -2797,12 +2809,12 @@
   "fb_status": "nao",
   "publicado_em": "2026-12-08T08:32:04-03:00",
   "metricas": {
-   "alcance": 32,
+   "alcance": 33,
    "salvos": 0,
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:05:03-03:00",
+   "em": "2026-12-16T22:25:38-03:00",
    "pontos": 0.0
   }
  },
@@ -2843,7 +2855,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:05:03-03:00",
+   "em": "2026-12-16T22:25:39-03:00",
    "pontos": 0.0
   }
  },
@@ -2890,7 +2902,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:05:04-03:00",
+   "em": "2026-12-16T22:25:39-03:00",
    "pontos": 0.0
   }
  },
@@ -2988,7 +3000,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:05:04-03:00",
+   "em": "2026-12-16T22:25:39-03:00",
    "pontos": 0.0
   }
  },
@@ -3016,7 +3028,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:05:05-03:00",
+   "em": "2026-12-16T22:25:40-03:00",
    "pontos": 0.0
   }
  },
@@ -3123,7 +3135,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:05:05-03:00",
+   "em": "2026-12-16T22:25:40-03:00",
    "pontos": 0.0
   }
  },
@@ -3177,7 +3189,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:05:06-03:00",
+   "em": "2026-12-16T22:25:41-03:00",
    "pontos": 0.0
   }
  },
@@ -3254,7 +3266,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:05:06-03:00",
+   "em": "2026-12-16T22:25:41-03:00",
    "pontos": 0.0
   }
  },
@@ -3295,7 +3307,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:05:07-03:00",
+   "em": "2026-12-16T22:25:41-03:00",
    "pontos": 0.0
   }
  },
@@ -3383,7 +3395,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:05:07-03:00",
+   "em": "2026-12-16T22:25:42-03:00",
    "pontos": 0.0
   }
  },
@@ -3411,7 +3423,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:05:08-03:00",
+   "em": "2026-12-16T22:25:42-03:00",
    "pontos": 0.0
   }
  },
@@ -3465,7 +3477,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-16T16:05:08-03:00",
+   "em": "2026-12-16T22:25:42-03:00",
    "pontos": 0.0
   }
  },
@@ -5961,9 +5973,23 @@
    "slides/v2/2026-12-16-20/01.jpg"
   ],
   "legenda": "Você que quer investir R$ 1 milhão em kitnets pra alugar por temporada...\n\nMesma kitnet, rentabilidade dobrada na temporada. Salva esse.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula4-imovel-10.json",
-  "tese": "aluguel_temporada"
+  "tese": "aluguel_temporada",
+  "post_id": "18049792196834882",
+  "link": "https://www.instagram.com/p/DhB_nqHGn4D/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-16T22:26:01-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "fb_post_id": "164943927543787_2226929278203904",
+  "fb_link": "https://www.facebook.com/164943927543787_2226929278203904",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7720077840829499413",
+  "tt_em": "2026-12-16T22:26:21-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7539138890998321152/",
+  "li_id": "urn:li:share:7539138890998321152",
+  "li_em": "2026-12-16T22:26:22-03:00"
  },
  {
   "id": "removido-ouro-2026-12-16-t2130",

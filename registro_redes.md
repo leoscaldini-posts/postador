@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 16/12 19:55. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **51** (2 por dia → ~26 dias)
+Atualizado 16/12 22:26. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **50** (2 por dia → ~25 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-16-20 Estático: Kitnet normal x temporada | imagem | [2026-12-16](https://www.instagram.com/p/DhB_nqHGn4D/) | 📥 rascunho 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:share:7539138890998321152/) | —   |
 | 2026-12-16-animado Financiamento x consórcio: a conta que n | reel | [2026-12-16](https://www.instagram.com/reel/DhBtNRRyefp/) | 📥 rascunho 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539098661260165120/) | ✅ [2026-12-16](https://youtube.com/shorts/YIwUd7CMidY) |
 | 2026-12-16-16 Kitnet rende 3% | reel | [2026-12-16](https://www.instagram.com/reel/DhBUD0HuUc6/) | 📥 rascunho 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539043370053038080/) | ✅ [2026-12-16](https://youtube.com/shorts/i9Ic3oxqVSs) |
 | 2026-12-16-06 Airbnb em Caçapava? | reel | [2026-12-16](https://www.instagram.com/reel/DhAdgffzzrB/) | 📥 rascunho 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538923418927304705/) | ✅ [2026-12-16](https://youtube.com/shorts/YCqQjesR70Y) |
@@ -66,7 +67,7 @@ Atualizado 16/12 19:55. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-03-06 Financiar pra alugar nunca vale | reel | [2026-12-03](https://www.instagram.com/reel/DgewiG0K3PZ/) | —   | —   | —   |
 | 2026-12-02-20 Carrossel: SAC x Price | carrossel | [2026-12-02](https://www.instagram.com/p/Dgdr9_anCdi/) | —   | —   | —   |
 | 2026-12-02-16 Financiamento custa 3 vezes | reel | [2026-12-02](https://www.instagram.com/reel/DgdQhzmuNqD/) | —   | —   | —   |
-| 2026-12-02-11 Estático: à vista x renda fixa | imagem | [2026-12-02](https://www.instagram.com/p/DgcuTVMFAxM/) | —   | —   | —   |
+| 2026-12-02-11 Estático: à vista x renda fixa | imagem | [2026-12-02](https://www.instagram.com/p/DgcuTVMFAxM/) | 📥 rascunho 2026-12-16 | —   | —   |
 | 2026-12-02-06 À vista é rasgar dinheiro | reel | [2026-12-02](https://www.instagram.com/reel/DgcLudwAwKD/) | 📥 rascunho 2026-12-16 | —   | —   |
 | 2026-12-01-20 Carrossel: ganho na compra | carrossel | [2026-12-01](https://www.instagram.com/p/DgbHPRvCdry/) | 📥 rascunho 2026-12-15 | —   | —   |
 | 2026-12-01-16 Onde mais se ganha é na compra | reel | [2026-12-01](https://www.instagram.com/reel/DgayY4zC35M/) | 📥 rascunho 2026-12-15 | —   | —   |
