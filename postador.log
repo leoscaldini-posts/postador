@@ -1222,3 +1222,7 @@
 2026-12-17 17:58:22 falhou (HTTP Error 404: Not Found); tentando de novo em 30 s
 2026-12-17 17:58:52 falhou (HTTP Error 404: Not Found); tentando de novo em 60 s
 2026-12-17 17:59:52 ERRO 2026-12-09-t1400: HTTP Error 404: Not Found
+2026-12-17 19:52:09 publicando 2026-12-09-t1400 (reel_teste)
+2026-12-17 19:52:10 falhou (HTTP Error 404: Not Found); tentando de novo em 30 s
+2026-12-17 19:52:40 falhou (HTTP Error 404: Not Found); tentando de novo em 60 s
+2026-12-17 19:53:40 ERRO 2026-12-09-t1400: HTTP Error 404: Not Found

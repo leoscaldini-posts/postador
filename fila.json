@@ -4634,7 +4634,7 @@
   "tese": "sair_aluguel",
   "gancho": "Você que paga R$ 3 mil de financiamento...",
   "ordem": 54,
-  "tentativas": 1,
+  "tentativas": 2,
   "ultimo_erro": "HTTP Error 404: Not Found"
  },
  {
