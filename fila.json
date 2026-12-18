@@ -903,7 +903,14 @@
    "termina_em": "2026-12-05T16:03:27-03:00"
   },
   "fb_post_id": "1186708803795026",
-  "fb_link": "https://www.facebook.com/reel/1186708803795026"
+  "fb_link": "https://www.facebook.com/reel/1186708803795026",
+  "pp_status": "publicado",
+  "pp_post_id": "18118226219144019",
+  "pp_link": "https://www.instagram.com/reel/DhGemWNxlC7/",
+  "pp_em": "2026-12-18T16:14:01-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "1899795207896726",
+  "pp_fb_link": "https://www.facebook.com/reel/1899795207896726"
  },
  {
   "id": "removido-ouro-2026-12-04-t1730",
@@ -3191,7 +3198,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-18T08:00:17-03:00",
+   "em": "2026-12-18T16:11:49-03:00",
    "pontos": 0.0
   }
  },
@@ -3245,7 +3252,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-18T08:00:17-03:00",
+   "em": "2026-12-18T16:11:49-03:00",
    "pontos": 0.0
   }
  },
@@ -3322,7 +3329,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-18T08:00:18-03:00",
+   "em": "2026-12-18T16:11:49-03:00",
    "pontos": 0.0
   }
  },
@@ -3363,7 +3370,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-18T08:00:18-03:00",
+   "em": "2026-12-18T16:11:50-03:00",
    "pontos": 0.0
   }
  },
@@ -3451,7 +3458,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-18T08:00:18-03:00",
+   "em": "2026-12-18T16:11:51-03:00",
    "pontos": 0.0
   }
  },
@@ -3479,7 +3486,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-18T08:00:20-03:00",
+   "em": "2026-12-18T16:11:51-03:00",
    "pontos": 0.0
   }
  },
@@ -3533,7 +3540,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-18T08:00:20-03:00",
+   "em": "2026-12-18T16:11:52-03:00",
    "pontos": 0.0
   }
  },
@@ -6509,9 +6516,27 @@
    "videos/v2/aula5-compra-locacao/03-Leilao-pela-metade-do-preco.mp4"
   ],
   "legenda": "Você que quer arrematar um imóvel de R$ 800 mil em leilão...\n\nLeilão pela metade do preço? Hoje não é bem assim.\n\nJá foi assim no passado, mas o leilão viralizou nos últimos anos e muita gente começou a procurar. Hoje não é 50% de desconto. Geralmente fica na casa de 30, 40%.\n\nVocê já participou de algum leilão? Comenta aqui.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula5-compra-locacao-03.json",
-  "tese": "leilao"
+  "tese": "leilao",
+  "post_id": "17984950239130689",
+  "link": "https://www.instagram.com/reel/DhGeakRs0Dl/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-18T16:12:24-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "yt_status": "publicado",
+  "fb_post_id": "2221665568563339",
+  "fb_link": "https://www.facebook.com/reel/2221665568563339",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7720723667973556232",
+  "tt_em": "2026-12-18T16:13:08-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539769814622400512/",
+  "li_id": "urn:li:ugcPost:7539769814622400512",
+  "li_em": "2026-12-18T16:13:26-03:00",
+  "yt_link": "https://youtube.com/shorts/2VFoQHP0fCs",
+  "yt_id": "2VFoQHP0fCs",
+  "yt_em": "2026-12-18T16:13:28-03:00"
  },
  {
   "id": "removido-ouro-2026-12-18-t1730",

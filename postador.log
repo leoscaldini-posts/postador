@@ -1276,3 +1276,16 @@
 2026-12-18 13:57:03 ERRO 2026-12-18-13: {"error":{"message":"Only photo or video can be accepted as media type.","code":9004,"type":"OAuthException","error_subcode":2207052,"is_transient":false,"error_user_msg":"Não foi possível obter a mídia deste URI: https://software-decisions-arrested-favorite.trycloudflare.com/01.jpg.Verifique a seção de limitações no nosso documento de desenvolvimento para mais informações: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating","error_user_t
 2026-12-18 13:57:03 patrimonio paralelo 2026-12-04-13 (imagem), saiu no leoscaldini em 2026-12-04T12:30
 2026-12-18 13:58:09 ERRO PP 2026-12-04-13: {"error":{"message":"Only photo or video can be accepted as media type.","code":9004,"type":"OAuthException","error_subcode":2207052,"is_transient":false,"error_user_msg":"Não foi possível obter a mídia deste URI: https://sacrifice-brian-supervisor-barnes.trycloudflare.com/01.jpg.Verifique a seção d
+2026-12-18 16:11:52 publicando 2026-12-18-16 (reel)
+2026-12-18 16:12:24 ok 2026-12-18-16 -> https://www.instagram.com/reel/DhGeakRs0Dl/
+2026-12-18 16:12:24 facebook 2026-12-18-16 (reel)
+2026-12-18 16:12:31 ok FB 2026-12-18-16 -> https://www.facebook.com/reel/2221665568563339
+2026-12-18 16:12:31 tiktok 2026-12-18-16 (reel)
+2026-12-18 16:13:08 ok TikTok 2026-12-18-16 -> rascunho caixa de entrada do app TikTok
+2026-12-18 16:13:08 linkedin 2026-12-18-16 (reel)
+2026-12-18 16:13:26 ok LinkedIn 2026-12-18-16 -> publicado https://www.linkedin.com/feed/update/urn:li:ugcPost:7539769814622400512/
+2026-12-18 16:13:26 youtube 2026-12-18-16 (reel)
+2026-12-18 16:13:28 ok YouTube 2026-12-18-16 -> publicado https://youtube.com/shorts/2VFoQHP0fCs
+2026-12-18 16:13:28 patrimonio paralelo 2026-12-04-16 (reel), saiu no leoscaldini em 2026-12-04T16:02
+2026-12-18 16:14:01 ok PP 2026-12-04-16 -> https://www.instagram.com/reel/DhGemWNxlC7/
+2026-12-18 16:14:09 ok PP FB 2026-12-04-16 -> https://www.facebook.com/reel/1899795207896726
