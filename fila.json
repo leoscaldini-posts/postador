@@ -4642,11 +4642,11 @@
    "release:testes-h/v114-c11-h.mp4"
   ],
   "legenda": "Você que paga R$ 3 mil por mês de financiamento ou de aluguel...\n\nOs endividados tomam decisão com pressa. Quem constrói patrimônio usa estratégia. Tem gente com a mesma renda presa no financiamento e gente multiplicando imóveis.\n\nA pergunta é: você quer ser refém do banco ou entender o jogo?\n\nManda pra quem está preso no financiamento ou quer sair do aluguel.",
-  "status": "pendente",
+  "status": "erro",
   "tese": "sair_aluguel",
   "gancho": "Você que paga R$ 3 mil de financiamento...",
   "ordem": 54,
-  "tentativas": 2,
+  "tentativas": 3,
   "ultimo_erro": "HTTP Error 404: Not Found"
  },
  {

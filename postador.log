@@ -1239,3 +1239,7 @@
 2026-12-17 22:27:38 patrimonio paralelo 2026-12-03-20 (carrossel), saiu no leoscaldini em 2026-12-03T20:02
 2026-12-17 22:28:22 ok PP 2026-12-03-20 -> https://www.instagram.com/p/DhEkrJvCavj/
 2026-12-17 22:28:32 ok PP FB 2026-12-03-20 -> https://www.facebook.com/677009262158621_122233412966875869
+2026-12-18 00:05:00 publicando 2026-12-09-t1400 (reel_teste)
+2026-12-18 00:05:00 falhou (HTTP Error 404: Not Found); tentando de novo em 30 s
+2026-12-18 00:05:30 falhou (HTTP Error 404: Not Found); tentando de novo em 60 s
+2026-12-18 00:06:31 ERRO 2026-12-09-t1400: HTTP Error 404: Not Found
