@@ -4758,11 +4758,11 @@
    "release:testes-h/v146-c01-h.mp4"
   ],
   "legenda": "Você que vai financiar um imóvel de R$ 500 mil em 30 anos...\n\nSem entrada e a 11% ao ano, você paga no mínimo R$ 1.844.460 no final.\n\nO consórcio também tem reajuste anual pelo INCC, média de 7%. Mesmo corrigindo 7% num consórcio de R$ 500 mil em 220 meses, o total fica em cerca de R$ 1.201.000.\n\nManda pra quem está simulando financiamento agora.",
-  "status": "pendente",
+  "status": "erro",
   "tese": "sair_aluguel",
   "gancho": "Você que quer financiar R$ 500 mil...",
   "ordem": 58,
-  "tentativas": 2,
+  "tentativas": 3,
   "ultimo_erro": "HTTP Error 404: Not Found"
  },
  {
