@@ -690,7 +690,10 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-04T11:03:46-03:00",
   "fb_post_id": "164943927543787_2212027726360726",
-  "fb_link": "https://www.facebook.com/164943927543787_2212027726360726"
+  "fb_link": "https://www.facebook.com/164943927543787_2212027726360726",
+  "pp_tentativas": 1,
+  "pp_erro": "{\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Não foi possível obter a mídia deste URI: https://insured-simpsons-display-catalogue.trycloudflare.com/01.jpg.Verifique a seção de limitações no nosso documento de desenvolvimento para mais informações: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating\",\"error_user_tit",
+  "pp_status": "erro"
  },
  {
   "id": "removido-v011-c01",
@@ -6410,9 +6413,23 @@
    "slides/v2/2026-12-18-11/04.jpg"
   ],
   "legenda": "Você que tem R$ 500 mil pra comprar um imóvel...\n\nTrês jeitos de comprar e o que o pronto te custa. Salva esse.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula5-compra-locacao-02.json",
-  "tese": "leilao"
+  "tese": "leilao",
+  "post_id": "17959856334037644",
+  "link": "https://www.instagram.com/p/DhGB-jFHsx9/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-18T12:03:38-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "fb_post_id": "164943927543787_2228880271342138",
+  "fb_link": "https://www.facebook.com/164943927543787_2228880271342138",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7720659896194271240",
+  "tt_em": "2026-12-18T12:05:34-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539707449239396352/",
+  "li_id": "urn:li:ugcPost:7539707449239396352",
+  "li_em": "2026-12-18T12:05:37-03:00"
  },
  {
   "id": "2026-12-18-13",

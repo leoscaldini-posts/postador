@@ -1262,3 +1262,13 @@
 2026-12-18 10:19:01 ERRO 2026-12-09-t2130: HTTP Error 404: Not Found
 2026-12-18 10:19:01 tiktok 2026-12-03-06 (reel)
 2026-12-18 10:19:22 ok TikTok 2026-12-03-06 -> rascunho caixa de entrada do app TikTok
+2026-12-18 12:02:00 publicando 2026-12-18-11 (carrossel)
+2026-12-18 12:03:38 ok 2026-12-18-11 -> https://www.instagram.com/p/DhGB-jFHsx9/
+2026-12-18 12:03:38 facebook 2026-12-18-11 (carrossel)
+2026-12-18 12:03:44 ok FB 2026-12-18-11 -> https://www.facebook.com/164943927543787_2228880271342138
+2026-12-18 12:03:44 tiktok 2026-12-18-11 (carrossel)
+2026-12-18 12:05:34 ok TikTok 2026-12-18-11 -> rascunho caixa de entrada do app TikTok
+2026-12-18 12:05:34 linkedin 2026-12-18-11 (carrossel)
+2026-12-18 12:05:37 ok LinkedIn 2026-12-18-11 -> publicado https://www.linkedin.com/feed/update/urn:li:ugcPost:7539707449239396352/
+2026-12-18 12:05:37 patrimonio paralelo 2026-12-04-11 (carrossel), saiu no leoscaldini em 2026-12-04T11:03
+2026-12-18 12:06:42 ERRO PP 2026-12-04-11: {"error":{"message":"Only photo or video can be accepted as media type.","code":9004,"type":"OAuthException","error_subcode":2207052,"is_transient":false,"error_user_msg":"Não foi possível obter a mídia deste URI: https://insured-simpsons-display-catalogue.trycloudflare.com/01.jpg.Verifique a seção 
