@@ -737,7 +737,10 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-04T12:30:53-03:00",
   "fb_post_id": "164943927543787_2212122263017939",
-  "fb_link": "https://www.facebook.com/164943927543787_2212122263017939"
+  "fb_link": "https://www.facebook.com/164943927543787_2212122263017939",
+  "pp_tentativas": 1,
+  "pp_erro": "{\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Não foi possível obter a mídia deste URI: https://sacrifice-brian-supervisor-barnes.trycloudflare.com/01.jpg.Verifique a seção de limitações no nosso documento de desenvolvimento para mais informações: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating\",\"error_user_titl",
+  "pp_status": "erro"
  },
  {
   "id": "2026-12-06-t1530",
@@ -6440,8 +6443,10 @@
    "slides/2026-12-18-13/01.jpg"
   ],
   "legenda": "Você que acha que precisa de entrada pra um imóvel de R$ 850 mil... não precisa. 👇\n\n🔸 Crédito de R$ 850.000,00\nParcela cheia de R$ 4.798,64 por apenas R$ 3.060,00/mês até contemplar\n✅ Com lance embutido de 20%, libera R$ 638.860 sem tirar dinheiro do bolso\n✅ Depois de contemplar, a parcela fica R$ 4.131,00\n\nUse o crédito pra comprar imóvel, arrematar em leilão, reformar ou construir.\n\n📌 Sem entrada e sem taxa de adesão\n📌 Custo efetivo de 1,76% ao ano\n📌 Prazo de 220 meses\n\nComece agora e aumente o valor depois.\n👉 Me chama no WhatsApp: (12) 99707-8150 ou comenta \"IMÓVEL\" que eu te mando a simulação.\n\n#consorcio #consorcioimobiliario #ademicon #imovel #investimentoimobiliario #rendapassiva #alavancagempatrimonial #saojosedoscampos",
-  "status": "pendente",
-  "origem": "oferta"
+  "status": "erro",
+  "origem": "oferta",
+  "tentativas": 1,
+  "ultimo_erro": "{\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Não foi possível obter a mídia deste URI: https://software-decisions-arrested-favorite.trycloudflare.com/01.jpg.Verifique a seção de limitações no nosso documento de desenvolvimento para mais informações: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating\",\"error_user_t"
  },
  {
   "id": "removido-v018-c06",
