@@ -1289,3 +1289,7 @@
 2026-12-18 16:13:28 patrimonio paralelo 2026-12-04-16 (reel), saiu no leoscaldini em 2026-12-04T16:02
 2026-12-18 16:14:01 ok PP 2026-12-04-16 -> https://www.instagram.com/reel/DhGemWNxlC7/
 2026-12-18 16:14:09 ok PP FB 2026-12-04-16 -> https://www.facebook.com/reel/1899795207896726
+2026-12-18 17:56:23 publicando 2026-12-09-t2130 (reel_teste)
+2026-12-18 17:56:24 falhou (HTTP Error 404: Not Found); tentando de novo em 30 s
+2026-12-18 17:56:54 falhou (HTTP Error 404: Not Found); tentando de novo em 60 s
+2026-12-18 17:57:55 ERRO 2026-12-09-t2130: HTTP Error 404: Not Found

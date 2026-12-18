@@ -4762,7 +4762,7 @@
   "tese": "sair_aluguel",
   "gancho": "Você que quer financiar R$ 500 mil...",
   "ordem": 58,
-  "tentativas": 1,
+  "tentativas": 2,
   "ultimo_erro": "HTTP Error 404: Not Found"
  },
  {
