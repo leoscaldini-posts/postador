@@ -256,7 +256,12 @@
   "pp_em": "2026-12-16T22:27:19-03:00",
   "pp_fb_status": "publicado",
   "pp_fb_post_id": "677009262158621_122233288172875869",
-  "pp_fb_link": "https://www.facebook.com/677009262158621_122233288172875869"
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122233288172875869",
+  "tt_historico": "2026-12-17",
+  "tt_status": "rascunho",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7720449336676583476",
+  "tt_em": "2026-12-17T22:27:38-03:00"
  },
  {
   "id": "2026-12-03-06",
@@ -434,7 +439,14 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-03T20:02:18-03:00",
   "fb_post_id": "164943927543787_2211320676431431",
-  "fb_link": "https://www.facebook.com/164943927543787_2211320676431431"
+  "fb_link": "https://www.facebook.com/164943927543787_2211320676431431",
+  "pp_status": "publicado",
+  "pp_post_id": "18118521926155471",
+  "pp_link": "https://www.instagram.com/p/DhEkrJvCavj/",
+  "pp_em": "2026-12-17T22:28:22-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122233412966875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122233412966875869"
  },
  {
   "id": "2026-12-03-t2130",
@@ -2718,7 +2730,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T14:00:50-03:00",
+   "em": "2026-12-17T22:25:56-03:00",
    "pontos": 0.0
   }
  },
@@ -2799,7 +2811,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T14:00:50-03:00",
+   "em": "2026-12-17T22:25:57-03:00",
    "pontos": 0.0
   }
  },
@@ -2840,7 +2852,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T14:00:51-03:00",
+   "em": "2026-12-17T22:25:57-03:00",
    "pontos": 0.0
   }
  },
@@ -2881,7 +2893,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T14:00:51-03:00",
+   "em": "2026-12-17T22:25:58-03:00",
    "pontos": 0.0
   }
  },
@@ -2928,7 +2940,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T14:00:52-03:00",
+   "em": "2026-12-17T22:25:59-03:00",
    "pontos": 0.0
   }
  },
@@ -3026,7 +3038,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T14:00:53-03:00",
+   "em": "2026-12-17T22:26:00-03:00",
    "pontos": 0.0
   }
  },
@@ -3054,7 +3066,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T14:00:53-03:00",
+   "em": "2026-12-17T22:26:00-03:00",
    "pontos": 0.0
   }
  },
@@ -3161,7 +3173,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T14:00:54-03:00",
+   "em": "2026-12-17T22:26:01-03:00",
    "pontos": 0.0
   }
  },
@@ -3215,7 +3227,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T14:00:55-03:00",
+   "em": "2026-12-17T22:26:01-03:00",
    "pontos": 0.0
   }
  },
@@ -3292,7 +3304,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T14:00:55-03:00",
+   "em": "2026-12-17T22:26:01-03:00",
    "pontos": 0.0
   }
  },
@@ -3333,7 +3345,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T14:00:56-03:00",
+   "em": "2026-12-17T22:26:02-03:00",
    "pontos": 0.0
   }
  },
@@ -3421,7 +3433,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T14:00:56-03:00",
+   "em": "2026-12-17T22:26:03-03:00",
    "pontos": 0.0
   }
  },
@@ -3449,7 +3461,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T14:00:57-03:00",
+   "em": "2026-12-17T22:26:03-03:00",
    "pontos": 0.0
   }
  },
@@ -3503,7 +3515,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T14:00:58-03:00",
+   "em": "2026-12-17T22:26:04-03:00",
    "pontos": 0.0
   }
  },
@@ -6232,9 +6244,23 @@
    "slides/v2/2026-12-17-20/06.jpg"
   ],
   "legenda": "Você que vai comprar seu primeiro imóvel de R$ 500 mil pra alugar...\n\nO resumo das escolhas que fazem o imóvel se pagar. Salva pra consultar depois.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula4-imovel-12.json",
-  "tese": "aluguel_normal"
+  "tese": "aluguel_normal",
+  "post_id": "18508412113101424",
+  "link": "https://www.instagram.com/p/DhEkgUhiWIr/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-17T22:26:47-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "fb_post_id": "164943927543787_2228190711411094",
+  "fb_link": "https://www.facebook.com/164943927543787_2228190711411094",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7720449242128599041",
+  "tt_em": "2026-12-17T22:27:17-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539501527971880960/",
+  "li_id": "urn:li:ugcPost:7539501527971880960",
+  "li_em": "2026-12-17T22:27:21-03:00"
  },
  {
   "id": "removido-v027-c04",
