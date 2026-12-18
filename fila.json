@@ -506,7 +506,14 @@
    "termina_em": "2026-12-05T06:02:08-03:00"
   },
   "fb_post_id": "3566389353534842",
-  "fb_link": "https://www.facebook.com/reel/3566389353534842"
+  "fb_link": "https://www.facebook.com/reel/3566389353534842",
+  "pp_status": "publicado",
+  "pp_post_id": "18138759001664260",
+  "pp_link": "https://www.instagram.com/reel/DhFmT-YOdk6/",
+  "pp_em": "2026-12-18T08:02:10-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "995263200041579",
+  "pp_fb_link": "https://www.facebook.com/reel/995263200041579"
  },
  {
   "id": "removido-v007-c01",
@@ -2852,7 +2859,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T22:25:57-03:00",
+   "em": "2026-12-18T08:00:15-03:00",
    "pontos": 0.0
   }
  },
@@ -2893,7 +2900,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T22:25:58-03:00",
+   "em": "2026-12-18T08:00:15-03:00",
    "pontos": 0.0
   }
  },
@@ -2940,7 +2947,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T22:25:59-03:00",
+   "em": "2026-12-18T08:00:16-03:00",
    "pontos": 0.0
   }
  },
@@ -3038,7 +3045,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T22:26:00-03:00",
+   "em": "2026-12-18T08:00:16-03:00",
    "pontos": 0.0
   }
  },
@@ -3066,7 +3073,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T22:26:00-03:00",
+   "em": "2026-12-18T08:00:17-03:00",
    "pontos": 0.0
   }
  },
@@ -3173,7 +3180,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T22:26:01-03:00",
+   "em": "2026-12-18T08:00:17-03:00",
    "pontos": 0.0
   }
  },
@@ -3227,7 +3234,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T22:26:01-03:00",
+   "em": "2026-12-18T08:00:17-03:00",
    "pontos": 0.0
   }
  },
@@ -3299,12 +3306,12 @@
   "fb_status": "nao",
   "publicado_em": "2026-12-08T21:31:43-03:00",
   "metricas": {
-   "alcance": 56,
+   "alcance": 57,
    "salvos": 0,
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T22:26:01-03:00",
+   "em": "2026-12-18T08:00:18-03:00",
    "pontos": 0.0
   }
  },
@@ -3345,7 +3352,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T22:26:02-03:00",
+   "em": "2026-12-18T08:00:18-03:00",
    "pontos": 0.0
   }
  },
@@ -3433,7 +3440,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T22:26:03-03:00",
+   "em": "2026-12-18T08:00:18-03:00",
    "pontos": 0.0
   }
  },
@@ -3461,7 +3468,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T22:26:03-03:00",
+   "em": "2026-12-18T08:00:20-03:00",
    "pontos": 0.0
   }
  },
@@ -3515,7 +3522,7 @@
    "compart": 0,
    "seguidores": 0,
    "comentarios_chave": 0,
-   "em": "2026-12-17T22:26:04-03:00",
+   "em": "2026-12-18T08:00:20-03:00",
    "pontos": 0.0
   }
  },
@@ -6310,9 +6317,27 @@
    "videos/v2/aula5-compra-locacao/02-Ganhe-na-compra.mp4"
   ],
   "legenda": "Você que tem R$ 500 mil pra comprar um imóvel...\n\nVocê não precisa ganhar só no aluguel. Dá pra ganhar na compra.\n\nVocê pode comprar no normal, no leilão ou construir. O imóvel pronto é rápido e líquido, só que é preço cheio: você perde poder de compra e paga exatamente o que ele vale.\n\nVocê compraria no normal, no leilão ou construiria? Comenta aqui.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula5-compra-locacao-02.json",
-  "tese": "leilao"
+  "tese": "leilao",
+  "post_id": "17896998681653081",
+  "link": "https://www.instagram.com/reel/DhFmKgtu2ZT/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-18T08:00:54-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "yt_status": "publicado",
+  "fb_post_id": "1495773292725078",
+  "fb_link": "https://www.facebook.com/reel/1495773292725078",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7720597380076619782",
+  "tt_em": "2026-12-18T08:01:19-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539646041583845376/",
+  "li_id": "urn:li:ugcPost:7539646041583845376",
+  "li_em": "2026-12-18T08:01:36-03:00",
+  "yt_link": "https://youtube.com/shorts/KO76xVJOc1A",
+  "yt_id": "KO76xVJOc1A",
+  "yt_em": "2026-12-18T08:01:38-03:00"
  },
  {
   "id": "removido-v028-c04",

@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 18/12 00:06. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **48** (2 por dia → ~24 dias)
+Atualizado 18/12 08:01. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **48** (2 por dia → ~24 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-18-06 Ganhe na compra | reel | [2026-12-18](https://www.instagram.com/reel/DhFmKgtu2ZT/) | 📥 rascunho 2026-12-18 | ✅ [2026-12-18](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539646041583845376/) | ✅ [2026-12-18](https://youtube.com/shorts/KO76xVJOc1A) |
 | 2026-12-17-20 Carrossel: O imóvel que se paga sozinho | carrossel | [2026-12-17](https://www.instagram.com/p/DhEkgUhiWIr/) | 📥 rascunho 2026-12-17 | ✅ [2026-12-17](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539501527971880960/) | —   |
 | 2026-12-17-16 O imóvel que se paga sozinho | reel | [2026-12-17](https://www.instagram.com/reel/DhD5OynTpKG/) | 📥 rascunho 2026-12-17 | ✅ [2026-12-17](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539406609953746944/) | ✅ [2026-12-17](https://youtube.com/shorts/pkwSxgFhmZg) |
 | 2026-12-17-06 Kitnet dá trabalho? | reel | [2026-12-17](https://www.instagram.com/reel/DhDBXv5SdgY/) | 📥 rascunho 2026-12-17 | ✅ [2026-12-17](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539283733967757312/) | ✅ [2026-12-17](https://youtube.com/shorts/dONRpcd2vgM) |
