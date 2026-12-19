@@ -3,7 +3,7 @@
   "ig_user_id": "17841402926935386",
   "acesso_expira_em": 1803901120,
   "ads": {
-    "ativo": true,
+    "ativo": false,
     "valor_reel_centavos": 1600,
     "teto_mensal_centavos": 100000,
     "idade_min": 28,
@@ -43,7 +43,7 @@
     "tt_ligado_em": "2026-12-14T00:28:19",
     "li_ligado": true,
     "yt_ligado": true,
-    "tiktok_modo": "rascunho",
+    "tiktok_modo": "direto",
     "tiktok_usuario": "leoscaldini",
     "midia_publica": "https://leoscaldini-posts.github.io/midia/",
     "tiktok_redirect": "https://leoscaldini-posts.github.io/midia/tiktok.html",
