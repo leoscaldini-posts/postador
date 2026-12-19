@@ -1341,7 +1341,14 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-05T12:30:53-03:00",
   "fb_post_id": "164943927543787_2213285332901632",
-  "fb_link": "https://www.facebook.com/164943927543787_2213285332901632"
+  "fb_link": "https://www.facebook.com/164943927543787_2213285332901632",
+  "pp_status": "publicado",
+  "pp_post_id": "17928282384224855",
+  "pp_link": "https://www.instagram.com/p/DhIzw8ZICTN/",
+  "pp_em": "2026-12-19T13:57:05-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122233627766875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122233627766875869"
  },
  {
   "id": "2026-12-10-t2130",
@@ -6780,8 +6787,22 @@
    "slides/2026-12-19-13/01.jpg"
   ],
   "legenda": "Você que quer seu imóvel de R$ 850 mil em 2027: olha o caminho. 🔑\n\n🔸 Crédito de R$ 850.000,00 por R$ 3.060,00/mês até contemplar\n✅ Lance embutido de 20% libera R$ 638.860\n✅ Depois de contemplar, parcela de R$ 4.131,00\n\n📌 Sem entrada e sem taxa de adesão\n📌 Custo efetivo de 1,76% ao ano\n📌 Prazo de 220 meses\n\nComece agora e aumente o valor depois.\n👉 Me chama no WhatsApp: (12) 99707-8150 ou comenta \"IMÓVEL\" que eu te mando a simulação.\n\n#consorcio #consorcioimobiliario #ademicon #imovel #investimentoimobiliario #rendapassiva #alavancagempatrimonial #saojosedoscampos",
-  "status": "pendente",
-  "origem": "oferta"
+  "status": "publicado",
+  "origem": "oferta",
+  "post_id": "18420366595089323",
+  "link": "https://www.instagram.com/p/DhIzsJ3AEO6/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-19T13:56:26-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "fb_post_id": "164943927543787_2230199264543572",
+  "fb_link": "https://www.facebook.com/164943927543787_2230199264543572",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7721059961299929108",
+  "tt_em": "2026-12-19T13:56:47-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7540097818863128576/",
+  "li_id": "urn:li:share:7540097818863128576",
+  "li_em": "2026-12-19T13:56:48-03:00"
  },
  {
   "id": "removido-v054-c06",

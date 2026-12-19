@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 19/12 11:53. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **45** (2 por dia → ~23 dias)
+Atualizado 19/12 13:56. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **45** (2 por dia → ~23 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-19-13 Oferta numero [850000] | imagem | [2026-12-19](https://www.instagram.com/p/DhIzsJ3AEO6/) | 📥 rascunho 2026-12-19 | ✅ [2026-12-19](https://www.linkedin.com/feed/update/urn:li:share:7540097818863128576/) | —   |
 | 2026-12-19-11 Estático: A parcela caber é um problema | imagem | [2026-12-19](https://www.instagram.com/p/DhIliaODezT/) | 📥 rascunho 2026-12-19 | ✅ [2026-12-19](https://www.linkedin.com/feed/update/urn:li:share:7540066718229008384/) | —   |
 | 2026-12-19-presente Presentão da Larissa Massuia | reel | [2026-12-19](https://www.instagram.com/reel/DhIa5XBAc4F/) | ✅ publicado 2026-12-19 | ✅ [2026-12-19](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540043630573596672/) | ✅ [2026-12-19](https://youtube.com/shorts/dMy7h2tBNI8) |
 | 2026-12-19-06 A Caixa libera e toma | reel | [2026-12-19](https://www.instagram.com/reel/DhIKCFLCGa1/) | 📥 rascunho 2026-12-19 | ✅ [2026-12-19](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540006436790165504/) | ✅ [2026-12-19](https://youtube.com/shorts/BTn8Y11hpSM) |
@@ -82,4 +83,4 @@ Atualizado 19/12 11:53. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-01-20 Carrossel: ganho na compra | carrossel | [2026-12-01](https://www.instagram.com/p/DgbHPRvCdry/) | 📥 rascunho 2026-12-15 | —   | —   |
 | 2026-12-01-16 Onde mais se ganha é na compra | reel | [2026-12-01](https://www.instagram.com/reel/DgayY4zC35M/) | 📥 rascunho 2026-12-15 | —   | —   |
 | 2026-12-01-11 Carrossel: as 4 peças | carrossel | [2026-12-01](https://www.instagram.com/p/DgaOer8jT9B/) | 📥 rascunho 2026-12-14 | —   | —   |
-| 2026-12-01-06 A máquina tem 4 peças | reel | [2026-12-01](https://www.instagram.com/reel/DgZ3KdUtQDb/) | 📥 rascunho 2026-12-14 | —   | —   |
+| 2026-12-01-06 A máquina tem 4 peças | reel | [2026-12-01](https://www.instagram.com/reel/DgZ3KdUtQDb/) | ✅ publicado 2026-12-14 | —   | —   |
