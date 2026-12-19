@@ -12885,5 +12885,23 @@
   "yt_link": "https://youtube.com/shorts/YIwUd7CMidY",
   "yt_id": "YIwUd7CMidY",
   "yt_em": "2026-12-16T19:46:33-03:00"
+ },
+ {
+  "id": "2026-12-19-presente",
+  "quando": "2026-12-19T10:16:37-03:00",
+  "tipo": "reel",
+  "titulo": "Presentão da Larissa Massuia",
+  "arquivos": [
+   "videos/animados/presente-larissa.mp4"
+  ],
+  "legenda": "Grandes negócios começam com grandes conexões. 🤝\n\nCheguei na loja no sábado e tinha um presentão me esperando, todo personalizado. Obrigado, @larissamassuia! Você já me gerou muito negócio.\n\n#gratidao #conexoes #networking #consorcio #imoveis",
+  "status": "pendente",
+  "origem": "presente",
+  "tese": "sair_aluguel",
+  "colaboradores": [
+   "larissamassuia"
+  ],
+  "cta": false,
+  "impulsionar": false
  }
 ]

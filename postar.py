@@ -165,6 +165,8 @@ def publica(item, sem_cta=False):
             extra.pop('share_to_feed')  # com share_to_feed=true o reel saiu normal no perfil
         if item.get('capa_ms') is not None:
             extra['thumb_offset'] = str(item['capa_ms'])
+        if item.get('colaboradores'):  # convite de collab (a pessoa aceita no app dela)
+            extra['collaborators'] = json.dumps(item['colaboradores'])
         if tipo == 'reel_teste':
             # o upload direto (resumable) ignora o trial_params; por link o Instagram respeita
             with Hospedagem(os.path.dirname(arqs[0])) as h:
@@ -412,7 +414,7 @@ def gasto_do_mes(fila, mes):
 
 def impulsiona(item, fila, pausado=False):
     """Cria um impulsionamento de engajamento de 24h para o reel publicado."""
-    if not ADS.get('ativo') or not ADS_TOKEN or item['tipo'] != 'reel' or item.get('ads', {}).get('status') == 'criado':
+    if not ADS.get('ativo') or not ADS_TOKEN or item['tipo'] != 'reel' or item.get('impulsionar') is False or item.get('ads', {}).get('status') == 'criado':
         return
     agora = datetime.datetime.now(TZ)
     mes = agora.strftime('%Y-%m')
