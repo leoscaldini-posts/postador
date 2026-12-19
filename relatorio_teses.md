@@ -1,8 +1,8 @@
 # Testes por tese
 
-Atualizado 18/12 19:54. Pontos = (salvos + 1,5×compart. + 3×coment. IMÓVEL/QUERO + 2×seguidores) por mil de alcance. Views não contam.
+Atualizado 18/12 22:25. Pontos = (salvos + 1,5×compart. + 3×coment. IMÓVEL/QUERO + 2×seguidores) por mil de alcance. Views não contam.
 
-Vencedora atual: **Leilão** · Mortas: Revenda de cota, Aluguel por temporada, Aluguel normal · Testes na fila até 2026-12-12
+Vencedora atual: **Leilão** · Mortas: Revenda de cota, Aluguel por temporada, Aluguel normal · Testes na fila até -
 
 
 | Tese | Medidos (48h+) | Pontos | Alcance | Salvos | Compart. | Coment. chave | Seguidores | Na fila |
@@ -11,7 +11,7 @@ Vencedora atual: **Leilão** · Mortas: Revenda de cota, Aluguel por temporada, 
 | Revenda de cota ✝ | 0 | - | 0 | 0 | 0 | 0 | 0 | 0 |
 | Aluguel normal ✝ | 3 | 0.0 | 108 | 0 | 0 | 0 | 0 | 0 |
 | Aluguel por temporada ✝ | 0 | - | 0 | 0 | 0 | 0 | 0 | 0 |
-| Sair do aluguel | 2 | 0.0 | 65 | 0 | 0 | 0 | 0 | 1 |
+| Sair do aluguel | 1 | 0.0 | 8 | 0 | 0 | 0 | 0 | 0 |
 
 ## Decisões
 

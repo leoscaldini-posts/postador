@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 18/12 19:55. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **47** (2 por dia → ~24 dias)
+Atualizado 18/12 22:27. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **46** (2 por dia → ~23 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-18-20 Estático: Desconto no leilão hoje | imagem | [2026-12-18](https://www.instagram.com/p/DhHJQQQj-8Q/) | 📥 rascunho 2026-12-18 | ✅ [2026-12-18](https://www.linkedin.com/feed/update/urn:li:share:7539863769884057600/) | —   |
 | 2026-12-18-16 Leilão pela metade do preço? | reel | [2026-12-18](https://www.instagram.com/reel/DhGeakRs0Dl/) | 📥 rascunho 2026-12-18 | ✅ [2026-12-18](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539769814622400512/) | ✅ [2026-12-18](https://youtube.com/shorts/2VFoQHP0fCs) |
 | 2026-12-18-11 Carrossel: Ganhe na compra | carrossel | [2026-12-18](https://www.instagram.com/p/DhGB-jFHsx9/) | 📥 rascunho 2026-12-18 | ✅ [2026-12-18](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539707449239396352/) | —   |
 | 2026-12-18-06 Ganhe na compra | reel | [2026-12-18](https://www.instagram.com/reel/DhFmKgtu2ZT/) | 📥 rascunho 2026-12-18 | ✅ [2026-12-18](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539646041583845376/) | ✅ [2026-12-18](https://youtube.com/shorts/KO76xVJOc1A) |
@@ -69,7 +70,7 @@ Atualizado 18/12 19:55. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-04-06 3 imóveis em vez de 1 | reel | [2026-12-04](https://www.instagram.com/reel/DghVVBzyBW2/) | —   | —   | —   |
 | 2026-12-03-20 Carrossel: Consórcio sem entrada | carrossel | [2026-12-03](https://www.instagram.com/p/DggQ1Kkmujx/) | —   | —   | —   |
 | 2026-12-03-16 Consórcio sem entrada | reel | [2026-12-03](https://www.instagram.com/reel/Dgf1NNGCBqM/) | —   | —   | —   |
-| 2026-12-03-11 Estático: Financiar pra alugar nunca val | imagem | [2026-12-03](https://www.instagram.com/p/DgfS_GWGw4s/) | —   | —   | —   |
+| 2026-12-03-11 Estático: Financiar pra alugar nunca val | imagem | [2026-12-03](https://www.instagram.com/p/DgfS_GWGw4s/) | 📥 rascunho 2026-12-18 | —   | —   |
 | 2026-12-03-06 Financiar pra alugar nunca vale | reel | [2026-12-03](https://www.instagram.com/reel/DgewiG0K3PZ/) | 📥 rascunho 2026-12-18 | —   | —   |
 | 2026-12-02-20 Carrossel: SAC x Price | carrossel | [2026-12-02](https://www.instagram.com/p/Dgdr9_anCdi/) | 📥 rascunho 2026-12-17 | —   | —   |
 | 2026-12-02-16 Financiamento custa 3 vezes | reel | [2026-12-02](https://www.instagram.com/reel/DgdQhzmuNqD/) | 📥 rascunho 2026-12-17 | —   | —   |
