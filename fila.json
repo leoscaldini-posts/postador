@@ -1290,7 +1290,14 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-05T11:01:19-03:00",
   "fb_post_id": "164943927543787_2213197939577038",
-  "fb_link": "https://www.facebook.com/164943927543787_2213197939577038"
+  "fb_link": "https://www.facebook.com/164943927543787_2213197939577038",
+  "pp_status": "publicado",
+  "pp_post_id": "18109421294021052",
+  "pp_link": "https://www.instagram.com/p/DhIln6jCYci/",
+  "pp_em": "2026-12-19T11:53:30-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122233615622875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122233615622875869"
  },
  {
   "id": "removido-v027-c01",
@@ -6720,9 +6727,23 @@
    "slides/v2/2026-12-19-11/01.jpg"
   ],
   "legenda": "Você que pensa em financiar R$ 500 mil porque a parcela cabe...\n\nParcela que cabe não é planejamento. Manda pra quem tá pra financiar.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula5-compra-locacao-04.json",
-  "tese": "sair_aluguel"
+  "tese": "sair_aluguel",
+  "post_id": "18116443247620349",
+  "link": "https://www.instagram.com/p/DhIliaODezT/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-19T11:52:52-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "fb_post_id": "164943927543787_2230088437887988",
+  "fb_link": "https://www.facebook.com/164943927543787_2230088437887988",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7721028050275649554",
+  "tt_em": "2026-12-19T11:53:12-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7540066718229008384/",
+  "li_id": "urn:li:share:7540066718229008384",
+  "li_em": "2026-12-19T11:53:13-03:00"
  },
  {
   "id": "removido-v025-c05",

@@ -1,10 +1,11 @@
 # Registro por rede
 
-Atualizado 19/12 10:35. TikTok: modo **direto** · histórico que falta subir no TikTok: **45** (2 por dia → ~23 dias)
+Atualizado 19/12 11:53. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **45** (2 por dia → ~23 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
-| 2026-12-19-presente Presentão da Larissa Massuia | reel | [2026-12-19](https://www.instagram.com/reel/DhIa5XBAc4F/) | ⚠️ erro 2026-12-19 (403 {"error":{"code":"unaudited_client_can_only_post_to_priv) | ✅ [2026-12-19](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540043630573596672/) | ✅ [2026-12-19](https://youtube.com/shorts/dMy7h2tBNI8) |
+| 2026-12-19-11 Estático: A parcela caber é um problema | imagem | [2026-12-19](https://www.instagram.com/p/DhIliaODezT/) | 📥 rascunho 2026-12-19 | ✅ [2026-12-19](https://www.linkedin.com/feed/update/urn:li:share:7540066718229008384/) | —   |
+| 2026-12-19-presente Presentão da Larissa Massuia | reel | [2026-12-19](https://www.instagram.com/reel/DhIa5XBAc4F/) | ✅ publicado 2026-12-19 | ✅ [2026-12-19](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540043630573596672/) | ✅ [2026-12-19](https://youtube.com/shorts/dMy7h2tBNI8) |
 | 2026-12-19-06 A Caixa libera e toma | reel | [2026-12-19](https://www.instagram.com/reel/DhIKCFLCGa1/) | 📥 rascunho 2026-12-19 | ✅ [2026-12-19](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540006436790165504/) | ✅ [2026-12-19](https://youtube.com/shorts/BTn8Y11hpSM) |
 | 2026-12-18-20 Estático: Desconto no leilão hoje | imagem | [2026-12-18](https://www.instagram.com/p/DhHJQQQj-8Q/) | 📥 rascunho 2026-12-18 | ✅ [2026-12-18](https://www.linkedin.com/feed/update/urn:li:share:7539863769884057600/) | —   |
 | 2026-12-18-16 Leilão pela metade do preço? | reel | [2026-12-18](https://www.instagram.com/reel/DhGeakRs0Dl/) | 📥 rascunho 2026-12-18 | ✅ [2026-12-18](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539769814622400512/) | ✅ [2026-12-18](https://youtube.com/shorts/2VFoQHP0fCs) |
@@ -14,8 +15,8 @@ Atualizado 19/12 10:35. TikTok: modo **direto** · histórico que falta subir no
 | 2026-12-17-16 O imóvel que se paga sozinho | reel | [2026-12-17](https://www.instagram.com/reel/DhD5OynTpKG/) | 📥 rascunho 2026-12-17 | ✅ [2026-12-17](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539406609953746944/) | ✅ [2026-12-17](https://youtube.com/shorts/pkwSxgFhmZg) |
 | 2026-12-17-06 Kitnet dá trabalho? | reel | [2026-12-17](https://www.instagram.com/reel/DhDBXv5SdgY/) | 📥 rascunho 2026-12-17 | ✅ [2026-12-17](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539283733967757312/) | ✅ [2026-12-17](https://youtube.com/shorts/dONRpcd2vgM) |
 | 2026-12-16-20 Estático: Kitnet normal x temporada | imagem | [2026-12-16](https://www.instagram.com/p/DhB_nqHGn4D/) | 📥 rascunho 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:share:7539138890998321152/) | —   |
-| 2026-12-16-animado Financiamento x consórcio: a conta que n | reel | [2026-12-16](https://www.instagram.com/reel/DhBtNRRyefp/) | 📥 rascunho 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539098661260165120/) | ✅ [2026-12-16](https://youtube.com/shorts/YIwUd7CMidY) |
-| 2026-12-16-16 Kitnet rende 3% | reel | [2026-12-16](https://www.instagram.com/reel/DhBUD0HuUc6/) | 📥 rascunho 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539043370053038080/) | ✅ [2026-12-16](https://youtube.com/shorts/i9Ic3oxqVSs) |
+| 2026-12-16-animado Financiamento x consórcio: a conta que n | reel | [2026-12-16](https://www.instagram.com/reel/DhBtNRRyefp/) | ✅ publicado 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539098661260165120/) | ✅ [2026-12-16](https://youtube.com/shorts/YIwUd7CMidY) |
+| 2026-12-16-16 Kitnet rende 3% | reel | [2026-12-16](https://www.instagram.com/reel/DhBUD0HuUc6/) | ✅ publicado 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539043370053038080/) | ✅ [2026-12-16](https://youtube.com/shorts/i9Ic3oxqVSs) |
 | 2026-12-16-06 Airbnb em Caçapava? | reel | [2026-12-16](https://www.instagram.com/reel/DhAdgffzzrB/) | 📥 rascunho 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538923418927304705/) | ✅ [2026-12-16](https://youtube.com/shorts/YCqQjesR70Y) |
 | 2026-12-15-16 Cidade turística de trabalho | reel | [2026-12-15](https://www.instagram.com/reel/Dg-0w0nxZA3/) | 📥 rascunho 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538693063049625600/) | ✅ [2026-12-15](https://youtube.com/shorts/hCHO3ZwJmoE) |
 | 2026-12-15-11 Estático: 1 casa ou 2 apartamentos | imagem | [2026-12-15](https://www.instagram.com/p/Dg-NmRIl2rN/) | 📥 rascunho 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:share:7538606699293794304/) | —   |
@@ -77,7 +78,7 @@ Atualizado 19/12 10:35. TikTok: modo **direto** · histórico que falta subir no
 | 2026-12-02-20 Carrossel: SAC x Price | carrossel | [2026-12-02](https://www.instagram.com/p/Dgdr9_anCdi/) | 📥 rascunho 2026-12-17 | —   | —   |
 | 2026-12-02-16 Financiamento custa 3 vezes | reel | [2026-12-02](https://www.instagram.com/reel/DgdQhzmuNqD/) | 📥 rascunho 2026-12-17 | —   | —   |
 | 2026-12-02-11 Estático: à vista x renda fixa | imagem | [2026-12-02](https://www.instagram.com/p/DgcuTVMFAxM/) | 📥 rascunho 2026-12-16 | —   | —   |
-| 2026-12-02-06 À vista é rasgar dinheiro | reel | [2026-12-02](https://www.instagram.com/reel/DgcLudwAwKD/) | 📥 rascunho 2026-12-16 | —   | —   |
+| 2026-12-02-06 À vista é rasgar dinheiro | reel | [2026-12-02](https://www.instagram.com/reel/DgcLudwAwKD/) | ✅ publicado 2026-12-16 | —   | —   |
 | 2026-12-01-20 Carrossel: ganho na compra | carrossel | [2026-12-01](https://www.instagram.com/p/DgbHPRvCdry/) | 📥 rascunho 2026-12-15 | —   | —   |
 | 2026-12-01-16 Onde mais se ganha é na compra | reel | [2026-12-01](https://www.instagram.com/reel/DgayY4zC35M/) | 📥 rascunho 2026-12-15 | —   | —   |
 | 2026-12-01-11 Carrossel: as 4 peças | carrossel | [2026-12-01](https://www.instagram.com/p/DgaOer8jT9B/) | 📥 rascunho 2026-12-14 | —   | —   |
