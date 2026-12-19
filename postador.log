@@ -1339,3 +1339,5 @@
 2026-12-19 10:21:29 ok LinkedIn 2026-12-19-presente -> publicado https://www.linkedin.com/feed/update/urn:li:ugcPost:7540043630573596672/
 2026-12-19 10:21:29 youtube 2026-12-19-presente (reel)
 2026-12-19 10:21:30 ok YouTube 2026-12-19-presente -> publicado https://youtube.com/shorts/dMy7h2tBNI8
+2026-12-19 10:35:19 tiktok 2026-12-19-presente (reel)
+2026-12-19 10:35:22 ERRO TikTok 2026-12-19-presente: 403 {"error":{"code":"unaudited_client_can_only_post_to_private_accounts","message":"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/","log_id":"20261219213522F3E5183941D945FD7914"}}

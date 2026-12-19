@@ -12907,7 +12907,7 @@
   "link": "https://www.instagram.com/reel/DhIa5XBAc4F/",
   "fb_status": "publicado",
   "publicado_em": "2026-12-19T10:20:12-03:00",
-  "tt_status": "rascunho",
+  "tt_status": "erro",
   "li_status": "publicado",
   "yt_status": "publicado",
   "fb_post_id": "1734408051577099",
@@ -12920,6 +12920,9 @@
   "li_em": "2026-12-19T10:21:29-03:00",
   "yt_link": "https://youtube.com/shorts/dMy7h2tBNI8",
   "yt_id": "dMy7h2tBNI8",
-  "yt_em": "2026-12-19T10:21:30-03:00"
+  "yt_em": "2026-12-19T10:21:30-03:00",
+  "tt_tentativas": 1,
+  "tt_erro": "403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261219213522F3E5183941D945FD7914\"}}",
+  "tt_proxima": "2026-12-20T10:35:22-03:00"
  }
 ]
