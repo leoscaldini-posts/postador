@@ -1,6 +1,6 @@
 # Registro por rede
 
-Atualizado 19/12 07:53. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **46** (2 por dia → ~23 dias)
+Atualizado 19/12 10:10. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **45** (2 por dia → ~23 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
@@ -70,7 +70,7 @@ Atualizado 19/12 07:53. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-04-11 Carrossel: 3 imóveis em vez de 1 | carrossel | [2026-12-04](https://www.instagram.com/p/Dgh4AjzGJ5I/) | —   | —   | —   |
 | 2026-12-04-06 3 imóveis em vez de 1 | reel | [2026-12-04](https://www.instagram.com/reel/DghVVBzyBW2/) | —   | —   | —   |
 | 2026-12-03-20 Carrossel: Consórcio sem entrada | carrossel | [2026-12-03](https://www.instagram.com/p/DggQ1Kkmujx/) | —   | —   | —   |
-| 2026-12-03-16 Consórcio sem entrada | reel | [2026-12-03](https://www.instagram.com/reel/Dgf1NNGCBqM/) | —   | —   | —   |
+| 2026-12-03-16 Consórcio sem entrada | reel | [2026-12-03](https://www.instagram.com/reel/Dgf1NNGCBqM/) | 📥 rascunho 2026-12-19 | —   | —   |
 | 2026-12-03-11 Estático: Financiar pra alugar nunca val | imagem | [2026-12-03](https://www.instagram.com/p/DgfS_GWGw4s/) | 📥 rascunho 2026-12-18 | —   | —   |
 | 2026-12-03-06 Financiar pra alugar nunca vale | reel | [2026-12-03](https://www.instagram.com/reel/DgewiG0K3PZ/) | 📥 rascunho 2026-12-18 | —   | —   |
 | 2026-12-02-20 Carrossel: SAC x Price | carrossel | [2026-12-02](https://www.instagram.com/p/Dgdr9_anCdi/) | 📥 rascunho 2026-12-17 | —   | —   |
