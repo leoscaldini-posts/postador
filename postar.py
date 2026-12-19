@@ -663,6 +663,9 @@ def main():
         import redes
         rede, alvo = sys.argv[sys.argv.index('--rede-teste') + 1:][:2]
         item = next(i for i in fila if i['id'] == alvo)
+        if rede == 'ttleg':  # só manda por e-mail a legenda do rascunho do TikTok
+            redes.manda_legenda_tt(item)
+            return
         redes.tenta(item, rede, fila, salva)
         redes.registro(fila)
         return

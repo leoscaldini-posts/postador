@@ -19,7 +19,7 @@ Credenciais (só nos secrets do GitHub, nunca no código):
   tokens/tiktok.enc                         -> refresh token do TikTok, cifrado com o client secret
   LINKEDIN_TOKEN                            -> token de 60 dias do LinkedIn (gerador de token do portal)
 """
-import json, os, re, sys, time, datetime, subprocess, urllib.request, urllib.parse, urllib.error
+import html, json, os, re, sys, time, datetime, subprocess, urllib.request, urllib.parse, urllib.error
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(BASE, 'config.json')))
@@ -383,6 +383,8 @@ def tenta(item, rede, fila, salva):
                      f'{rede}_em': agora().isoformat(timespec='seconds')})
         item.pop(f'{rede}_proxima', None)
         _log(f'ok {nome} {item["id"]} -> {st} {link}')
+        if rede == 'tt' and st == 'rascunho':
+            manda_legenda_tt(item)
     except Exception as e:
         item[f'{rede}_tentativas'] = item.get(f'{rede}_tentativas', 0) + 1
         item[f'{rede}_erro'] = str(e)[:500]
@@ -390,6 +392,20 @@ def tenta(item, rede, fila, salva):
         item[f'{rede}_proxima'] = (agora() + datetime.timedelta(days=1)).isoformat(timespec='seconds')  # de novo amanhã
         _log(f'ERRO {nome} {item["id"]}: {str(e)[:300]}')
     salva(fila)
+
+
+def manda_legenda_tt(item):
+    """O rascunho do TikTok chega sem descrição (limite da API): manda a legenda por e-mail pra copiar e colar."""
+    try:
+        import envia_email
+        leg = legenda_tiktok(item)
+        envia_email.envia(f"🎵 TikTok: legenda para colar · {item.get('titulo', item['id'])}",
+                          leg + '\n\n(Abra o rascunho na caixa de entrada do TikTok, cole a legenda e publique.)',
+                          '<div style="font-family:Arial;font-size:17px;white-space:pre-wrap">' + html.escape(leg) + '</div>'
+                          '<p style="color:#888">Abra o rascunho na caixa de entrada do TikTok, cole a legenda e publique.</p>')
+        _log(f'e-mail com a legenda do TikTok enviado ({item["id"]})')
+    except Exception as e:
+        _log(f'ERRO e-mail legenda TikTok {item["id"]}: {str(e)[:200]}')
 
 
 def marca_novo(item):

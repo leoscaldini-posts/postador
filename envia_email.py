@@ -70,14 +70,19 @@ def para_html(md):
 def main():
     arq = sys.argv[1]
     md = open(arq).read()
-    para = CFG['relatorio_email']
     titulo = md.splitlines()[0].lstrip('# ').strip()
+    envia('📊 ' + titulo, md, para_html(md))
+
+
+def envia(assunto, texto, html_txt=None):
+    para = CFG['relatorio_email']
     msg = MIMEMultipart('alternative')
-    msg['Subject'] = '📊 ' + titulo
+    msg['Subject'] = assunto
     msg['From'] = f'Postador Instagram <{para}>'
     msg['To'] = para
-    msg.attach(MIMEText(md, 'plain', 'utf-8'))
-    msg.attach(MIMEText(para_html(md), 'html', 'utf-8'))
+    msg.attach(MIMEText(texto, 'plain', 'utf-8'))
+    if html_txt:
+        msg.attach(MIMEText(html_txt, 'html', 'utf-8'))
     senha = re.sub(r'\s', '', os.environ.get('GMAIL_APP_PASSWORD', ''))
     print(f'senha: {len(senha)} caracteres, só letras a-z: {senha.isascii() and senha.isalpha() and senha.islower()}')
     erro = None
