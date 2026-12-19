@@ -383,8 +383,6 @@ def tenta(item, rede, fila, salva):
                      f'{rede}_em': agora().isoformat(timespec='seconds')})
         item.pop(f'{rede}_proxima', None)
         _log(f'ok {nome} {item["id"]} -> {st} {link}')
-        if rede == 'tt' and st == 'rascunho':
-            manda_legenda_tt(item)
     except Exception as e:
         item[f'{rede}_tentativas'] = item.get(f'{rede}_tentativas', 0) + 1
         item[f'{rede}_erro'] = str(e)[:500]
