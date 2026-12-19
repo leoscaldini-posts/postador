@@ -1327,3 +1327,15 @@
 2026-12-19 10:10:09 nada vencido na fila
 2026-12-19 10:10:09 tiktok 2026-12-03-16 (reel)
 2026-12-19 10:10:32 ok TikTok 2026-12-03-16 -> rascunho caixa de entrada do app TikTok
+2026-12-19 10:16:59 publicando 2026-12-19-presente (reel)
+2026-12-19 10:17:33 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 30 s
+2026-12-19 10:18:37 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 60 s
+2026-12-19 10:20:12 ok 2026-12-19-presente -> https://www.instagram.com/reel/DhIa5XBAc4F/
+2026-12-19 10:20:12 facebook 2026-12-19-presente (reel)
+2026-12-19 10:20:21 ok FB 2026-12-19-presente -> https://www.facebook.com/reel/1734408051577099
+2026-12-19 10:20:21 tiktok 2026-12-19-presente (reel)
+2026-12-19 10:21:11 ok TikTok 2026-12-19-presente -> rascunho caixa de entrada do app TikTok
+2026-12-19 10:21:11 linkedin 2026-12-19-presente (reel)
+2026-12-19 10:21:29 ok LinkedIn 2026-12-19-presente -> publicado https://www.linkedin.com/feed/update/urn:li:ugcPost:7540043630573596672/
+2026-12-19 10:21:29 youtube 2026-12-19-presente (reel)
+2026-12-19 10:21:30 ok YouTube 2026-12-19-presente -> publicado https://youtube.com/shorts/dMy7h2tBNI8

@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 19/12 10:10. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **45** (2 por dia → ~23 dias)
+Atualizado 19/12 10:21. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **45** (2 por dia → ~23 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-19-presente Presentão da Larissa Massuia | reel | [2026-12-19](https://www.instagram.com/reel/DhIa5XBAc4F/) | 📥 rascunho 2026-12-19 | ✅ [2026-12-19](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540043630573596672/) | ✅ [2026-12-19](https://youtube.com/shorts/dMy7h2tBNI8) |
 | 2026-12-19-06 A Caixa libera e toma | reel | [2026-12-19](https://www.instagram.com/reel/DhIKCFLCGa1/) | 📥 rascunho 2026-12-19 | ✅ [2026-12-19](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540006436790165504/) | ✅ [2026-12-19](https://youtube.com/shorts/BTn8Y11hpSM) |
 | 2026-12-18-20 Estático: Desconto no leilão hoje | imagem | [2026-12-18](https://www.instagram.com/p/DhHJQQQj-8Q/) | 📥 rascunho 2026-12-18 | ✅ [2026-12-18](https://www.linkedin.com/feed/update/urn:li:share:7539863769884057600/) | —   |
 | 2026-12-18-16 Leilão pela metade do preço? | reel | [2026-12-18](https://www.instagram.com/reel/DhGeakRs0Dl/) | 📥 rascunho 2026-12-18 | ✅ [2026-12-18](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539769814622400512/) | ✅ [2026-12-18](https://youtube.com/shorts/2VFoQHP0fCs) |
