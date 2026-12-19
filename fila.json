@@ -1511,7 +1511,14 @@
    "termina_em": "2026-12-06T16:02:08-03:00"
   },
   "fb_post_id": "1159916049914241",
-  "fb_link": "https://www.facebook.com/reel/1159916049914241"
+  "fb_link": "https://www.facebook.com/reel/1159916049914241",
+  "pp_status": "publicado",
+  "pp_post_id": "18179821024455542",
+  "pp_link": "https://www.instagram.com/reel/DhJCB4Cuha9/",
+  "pp_em": "2026-12-19T16:02:05-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "1220538210662257",
+  "pp_fb_link": "https://www.facebook.com/reel/1220538210662257"
  },
  {
   "id": "2026-12-04-t1530",
@@ -6839,9 +6846,27 @@
    "videos/v2/aula5-compra-locacao/05-Leilao-nao-e-triste.mp4"
   ],
   "legenda": "Você que quer arrematar um imóvel de R$ 700 mil em leilão...\n\nComprar imóvel no leilão não é pra ser triste.\n\nVocê tá fazendo a máquina do mercado financeiro girar. Se a pessoa não paga, o banco toma a garantia e coloca no leilão, porque ele não pode ficar com o imóvel: precisa vender pra recuperar o que emprestou. Sem leilão, o banco não liberaria financiamento pra ninguém.\n\nVocê já teve esse peso na consciência? Comenta aqui.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula5-compra-locacao-05.json",
-  "tese": "leilao"
+  "tese": "leilao",
+  "post_id": "18042564953656795",
+  "link": "https://www.instagram.com/reel/DhJB2VGBU46/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-19T16:00:33-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "yt_status": "publicado",
+  "fb_post_id": "1727806189016875",
+  "fb_link": "https://www.facebook.com/reel/1727806189016875",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7721092008689076231",
+  "tt_em": "2026-12-19T16:01:14-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540129205892767744/",
+  "li_id": "urn:li:ugcPost:7540129205892767744",
+  "li_em": "2026-12-19T16:01:31-03:00",
+  "yt_link": "https://youtube.com/shorts/FRlq4dgHDYw",
+  "yt_id": "FRlq4dgHDYw",
+  "yt_em": "2026-12-19T16:01:33-03:00"
  },
  {
   "id": "removido-v028-c05",

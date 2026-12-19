@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 19/12 13:56. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **45** (2 por dia → ~23 dias)
+Atualizado 19/12 16:01. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **45** (2 por dia → ~23 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-19-16 Leilão não é triste | reel | [2026-12-19](https://www.instagram.com/reel/DhJB2VGBU46/) | 📥 rascunho 2026-12-19 | ✅ [2026-12-19](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540129205892767744/) | ✅ [2026-12-19](https://youtube.com/shorts/FRlq4dgHDYw) |
 | 2026-12-19-13 Oferta numero [850000] | imagem | [2026-12-19](https://www.instagram.com/p/DhIzsJ3AEO6/) | 📥 rascunho 2026-12-19 | ✅ [2026-12-19](https://www.linkedin.com/feed/update/urn:li:share:7540097818863128576/) | —   |
 | 2026-12-19-11 Estático: A parcela caber é um problema | imagem | [2026-12-19](https://www.instagram.com/p/DhIliaODezT/) | 📥 rascunho 2026-12-19 | ✅ [2026-12-19](https://www.linkedin.com/feed/update/urn:li:share:7540066718229008384/) | —   |
 | 2026-12-19-presente Presentão da Larissa Massuia | reel | [2026-12-19](https://www.instagram.com/reel/DhIa5XBAc4F/) | ✅ publicado 2026-12-19 | ✅ [2026-12-19](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540043630573596672/) | ✅ [2026-12-19](https://youtube.com/shorts/dMy7h2tBNI8) |
