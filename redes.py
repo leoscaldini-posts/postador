@@ -404,7 +404,7 @@ def manda_legenda_tt(item):
                           '<div style="font-family:Arial;font-size:17px;white-space:pre-wrap">' + html.escape(leg) + '</div>'
                           '<p style="color:#888">Abra o rascunho na caixa de entrada do TikTok, cole a legenda e publique.</p>')
         _log(f'e-mail com a legenda do TikTok enviado ({item["id"]})')
-    except Exception as e:
+    except BaseException as e:
         _log(f'ERRO e-mail legenda TikTok {item["id"]}: {str(e)[:200]}')
 
 
