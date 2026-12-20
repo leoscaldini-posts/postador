@@ -292,11 +292,14 @@ def executa(item, fila):
             log(f"SECO ok {item['id']}: {link}")
             return
         item.update(status='publicado', post_id=pid, link=link,
-                    fb_status='nao' if item['tipo'] == 'reel_teste' else 'pendente',
+                    fb_status='nao' if item['tipo'] == 'reel_teste' or item.get('so_instagram') else 'pendente',
                     publicado_em=datetime.datetime.now(TZ).isoformat(timespec='seconds'))
         salva(fila)
         log(f"ok {item['id']} -> {link}")
-        if item['tipo'] != 'reel_teste':  # teste: sem impulsionar e sem Facebook
+        if item.get('so_instagram'):  # ex.: historinha com "comente MÁQUINA": o direct automático só existe no Instagram
+            item.update(fb_status='nao')
+            salva(fila)
+        elif item['tipo'] != 'reel_teste':  # teste: sem impulsionar e sem Facebook
             try:
                 import redes
                 redes.marca_novo(item)  # TikTok e LinkedIn (se ligados) saem no fim da rodada

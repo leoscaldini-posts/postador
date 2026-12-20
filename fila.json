@@ -13066,5 +13066,40 @@
   "yt_link": "https://youtube.com/shorts/dMy7h2tBNI8",
   "yt_id": "dMy7h2tBNI8",
   "yt_em": "2026-12-19T10:21:30-03:00"
+ },
+ {
+  "id": "historinha-porteiro",
+  "quando": "2026-12-20T09:00:00-03:00",
+  "tipo": "carrossel",
+  "titulo": "Historinha do porteiro (MÁQUINA)",
+  "arquivos": [
+   "slides/historinha-porteiro/01.jpg",
+   "slides/historinha-porteiro/02.jpg",
+   "slides/historinha-porteiro/03.jpg",
+   "slides/historinha-porteiro/04.jpg",
+   "slides/historinha-porteiro/05.jpg",
+   "slides/historinha-porteiro/06.jpg",
+   "slides/historinha-porteiro/07.jpg",
+   "slides/historinha-porteiro/08.jpg",
+   "slides/historinha-porteiro/09.jpg",
+   "slides/historinha-porteiro/10.jpg",
+   "slides/historinha-porteiro/11.jpg",
+   "slides/historinha-porteiro/12.jpg",
+   "slides/historinha-porteiro/13.jpg",
+   "slides/historinha-porteiro/14.jpg",
+   "slides/historinha-porteiro/15.jpg",
+   "slides/historinha-porteiro/16.jpg",
+   "slides/historinha-porteiro/17.jpg",
+   "slides/historinha-porteiro/18.jpg"
+  ],
+  "legenda": "No prédio, todo mundo achava que o Seu Antônio era só o porteiro do caderninho.\n\nO que ninguém sabia é que, enquanto anotava o aluguel dos apartamentos, ele e a Lurdes pagavam uma carta de crédito. Quando a primeira kitnet veio, o aluguel dela começou a pagar a próxima. E ele continuou na portaria, sem contar pra ninguém.\n\nDoze anos depois, quem riu dele precisou vender o apartamento. E quem comprou foi o porteiro.\n\nPatrimônio não é sobre quanto você ganha. É sobre o que você faz o seu dinheiro construir.\n\nComente MÁQUINA que eu te mando no direct 1h30 de aula gratuita sobre como alavancar o seu patrimônio.\n\nHistória ilustrativa.",
+  "status": "aguardando_ok",
+  "cta": false,
+  "so_instagram": true,
+  "pp_status": "nao",
+  "motivo": "só publica depois do sim do Léo (troque status para pendente)",
+  "tt_status": "nao",
+  "li_status": "nao",
+  "yt_status": "nao"
  }
 ]

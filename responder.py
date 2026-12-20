@@ -1,4 +1,4 @@
-"""Responde quem comenta "EU QUERO" nos posts do Instagram.
+"""Responde quem comenta "EU QUERO" (ou a palavra de uma campanha extra, como MÁQUINA) nos posts do Instagram.
 
 Para cada comentário novo com "eu quero" (sem ligar para maiúscula/acento):
   1. manda um direct (resposta privada ao comentário) pedindo nome, e-mail e telefone;
@@ -21,9 +21,20 @@ def normaliza(txt):
     return ' '.join(''.join(c if c.isalnum() else ' ' for c in txt).split())
 
 
-def quer(txt):
+def quer(txt, camp=None):
+    camp = CTA if camp is None else camp
     t = normaliza(txt)
-    return any(p in t or p.replace(' ', '') in t.replace(' ', '') for p in CTA.get('palavras', ['eu quero']))
+    return any(normaliza(p) in t or normaliza(p).replace(' ', '') in t.replace(' ', '') for p in camp.get('palavras', ['eu quero']))
+
+
+def campanha(txt):
+    """Campanhas extras (cta.extras, ex.: MÁQUINA da historinha) vêm antes da principal (EU QUERO)."""
+    for camp in CTA.get('extras', []):
+        if camp.get('ativo', True) and quer(txt, camp):
+            return camp
+    if CTA.get('ativo') and quer(txt):
+        return CTA
+    return None
 
 
 def carrega():
@@ -54,9 +65,8 @@ def manda_direct(comentario_id, texto):
 
 
 def roda(limite=60):
-    if not CTA.get('ativo'):
+    if not CTA.get('ativo') and not any(c.get('ativo', True) for c in CTA.get('extras', [])):
         return
-    inicio = CTA.get('desde', '')  # só atende comentários feitos depois que a campanha começou
     agora = datetime.datetime.now(datetime.timezone.utc)
     feitos = carrega()
     eu = CTA.get('meu_usuario', 'leoscaldini')
@@ -69,22 +79,26 @@ def roda(limite=60):
             continue
         for c in pagina(f"{m['id']}/comments", {'fields': 'id,text,timestamp,username', 'limit': 50}):
             cid = c['id']
-            if cid in feitos or c.get('username') == eu or not quer(c.get('text')):
+            if cid in feitos or c.get('username') == eu:
                 continue
+            camp = campanha(c.get('text'))
+            if not camp:
+                continue
+            inicio = camp.get('desde', '')  # só atende comentários feitos depois que a campanha começou
             cts = datetime.datetime.strptime(c['timestamp'], '%Y-%m-%dT%H:%M:%S%z')
             if inicio and cts < datetime.datetime.fromisoformat(inicio):
                 continue
             if agora - cts > datetime.timedelta(days=7):
                 continue
-            reg = {'em': datetime.datetime.now(TZ).isoformat(timespec='seconds'), 'midia': m['id'], 'usuario': c.get('username'), 'texto': (c.get('text') or '')[:200]}
+            reg = {'em': datetime.datetime.now(TZ).isoformat(timespec='seconds'), 'midia': m['id'], 'usuario': c.get('username'), 'texto': (c.get('text') or '')[:200], 'campanha': camp.get('nome', 'eu quero')}
             try:
-                manda_direct(cid, CTA['direct'].replace('{link}', CTA.get('link', '')))
+                manda_direct(cid, camp['direct'].replace('{link}', camp.get('link', '')))
                 reg['dm'] = 'ok'
             except Exception as e:
                 reg['dm'] = 'erro'
                 reg['erro'] = str(e)[:300]
             try:
-                api(f"{cid}/replies", {'message': random.choice(CTA['respostas_publicas'])})
+                api(f"{cid}/replies", {'message': random.choice(camp.get('respostas_publicas') or CTA['respostas_publicas'])})
                 reg['publico'] = 'ok'
             except Exception as e:
                 reg['publico'] = 'erro'
