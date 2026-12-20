@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 20/12 10:14. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **43** (2 por dia → ~22 dias)
+Atualizado 20/12 12:03. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **43** (2 por dia → ~22 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-20-11 Carrossel: De onde vem o seu financiamen | carrossel | [2026-12-20](https://www.instagram.com/p/DhLLdE6D5Qu/) | 📥 rascunho 2026-12-20 | ✅ [2026-12-20](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540431589260984320/) | —   |
 | 2026-12-20-06 O dinheiro do seu financiamento | reel | [2026-12-20](https://www.instagram.com/reel/DhKu3CQM1AC/) | 📥 rascunho 2026-12-20 | ✅ [2026-12-20](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540368938820427778/) | ✅ [2026-12-20](https://youtube.com/shorts/u-8M0tqB_Ao) |
 | 2026-12-19-20 Carrossel: Leilão não é triste | carrossel | [2026-12-19](https://www.instagram.com/p/DhJtdBiDuaf/) | 📥 rascunho 2026-12-19 | ✅ [2026-12-19](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540224912964153345/) | —   |
 | 2026-12-19-16 Leilão não é triste | reel | [2026-12-19](https://www.instagram.com/reel/DhJB2VGBU46/) | 📥 rascunho 2026-12-19 | ✅ [2026-12-19](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540129205892767744/) | ✅ [2026-12-19](https://youtube.com/shorts/FRlq4dgHDYw) |
@@ -83,7 +84,7 @@ Atualizado 20/12 10:14. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-02-16 Financiamento custa 3 vezes | reel | [2026-12-02](https://www.instagram.com/reel/DgdQhzmuNqD/) | 📥 rascunho 2026-12-17 | —   | —   |
 | 2026-12-02-11 Estático: à vista x renda fixa | imagem | [2026-12-02](https://www.instagram.com/p/DgcuTVMFAxM/) | 📥 rascunho 2026-12-16 | —   | —   |
 | 2026-12-02-06 À vista é rasgar dinheiro | reel | [2026-12-02](https://www.instagram.com/reel/DgcLudwAwKD/) | ✅ publicado 2026-12-16 | —   | —   |
-| 2026-12-01-20 Carrossel: ganho na compra | carrossel | [2026-12-01](https://www.instagram.com/p/DgbHPRvCdry/) | 📥 rascunho 2026-12-15 | —   | —   |
+| 2026-12-01-20 Carrossel: ganho na compra | carrossel | [2026-12-01](https://www.instagram.com/p/DgbHPRvCdry/) | ✅ publicado 2026-12-15 | —   | —   |
 | 2026-12-01-16 Onde mais se ganha é na compra | reel | [2026-12-01](https://www.instagram.com/reel/DgayY4zC35M/) | ✅ publicado 2026-12-15 | —   | —   |
 | 2026-12-01-11 Carrossel: as 4 peças | carrossel | [2026-12-01](https://www.instagram.com/p/DgaOer8jT9B/) | ✅ publicado 2026-12-14 | —   | —   |
 | 2026-12-01-06 A máquina tem 4 peças | reel | [2026-12-01](https://www.instagram.com/reel/DgZ3KdUtQDb/) | ✅ publicado 2026-12-14 | —   | —   |

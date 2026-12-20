@@ -1916,7 +1916,14 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-06T11:01:50-03:00",
   "fb_post_id": "164943927543787_2214397569457075",
-  "fb_link": "https://www.facebook.com/164943927543787_2214397569457075"
+  "fb_link": "https://www.facebook.com/164943927543787_2214397569457075",
+  "pp_status": "publicado",
+  "pp_post_id": "18394423645229195",
+  "pp_link": "https://www.instagram.com/p/DhLLlK1j1b9/",
+  "pp_em": "2026-12-20T12:03:40-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122233739858875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122233739858875869"
  },
  {
   "id": "2026-12-04-t1000",
@@ -7111,9 +7118,23 @@
    "slides/v2/2026-12-20-11/05.jpg"
   ],
   "legenda": "Você que quer arrematar um imóvel de R$ 600 mil retomado pelo banco...\n\nEntenda o caminho do dinheiro e por que o leilão existe. Salva e compartilha.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula5-compra-locacao-06.json",
-  "tese": "leilao"
+  "tese": "leilao",
+  "post_id": "17882615280566146",
+  "link": "https://www.instagram.com/p/DhLLdE6D5Qu/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-20T12:02:37-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "fb_post_id": "164943927543787_2231216071108558",
+  "fb_link": "https://www.facebook.com/164943927543787_2231216071108558",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7721401810728847361",
+  "tt_em": "2026-12-20T12:03:02-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540431589260984320/",
+  "li_id": "urn:li:ugcPost:7540431589260984320",
+  "li_em": "2026-12-20T12:03:05-03:00"
  },
  {
   "id": "removido-ouro-2026-12-20-t1230",
