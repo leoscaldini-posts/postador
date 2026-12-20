@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 20/12 14:20. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **43** (2 por dia → ~22 dias)
+Atualizado 20/12 16:08. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **43** (2 por dia → ~22 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-20-16 Judicial ou extrajudicial | reel | [2026-12-20](https://www.instagram.com/reel/DhLnZy1OkX9/) | 📥 rascunho 2026-12-20 | ✅ [2026-12-20](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540493266853445632/) | ✅ [2026-12-20](https://youtube.com/shorts/mZlwBKjL4Js) |
 | 2026-12-20-13 Oferta detalhe [900000] | imagem | [2026-12-20](https://www.instagram.com/p/DhLbOEflMtk/) | 📥 rascunho 2026-12-20 | ✅ [2026-12-20](https://www.linkedin.com/feed/update/urn:li:share:7540466224938422272/) | —   |
 | historinha-porteiro Historinha do porteiro (MÁQUINA) | carrossel | [2026-12-20](https://www.instagram.com/p/DhLNUaaD7Tf/) | — nao  | — nao  | — nao  |
 | 2026-12-20-11 Carrossel: De onde vem o seu financiamen | carrossel | [2026-12-20](https://www.instagram.com/p/DhLLdE6D5Qu/) | 📥 rascunho 2026-12-20 | ✅ [2026-12-20](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540431589260984320/) | —   |

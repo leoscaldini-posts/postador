@@ -2124,7 +2124,14 @@
    "termina_em": "2026-12-07T16:02:01-03:00"
   },
   "fb_post_id": "1155223990451906",
-  "fb_link": "https://www.facebook.com/reel/1155223990451906"
+  "fb_link": "https://www.facebook.com/reel/1155223990451906",
+  "pp_status": "publicado",
+  "pp_post_id": "17950519203374117",
+  "pp_link": "https://www.instagram.com/reel/DhLnlcGOP_q/",
+  "pp_em": "2026-12-20T16:08:44-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "1021853933832643",
+  "pp_fb_link": "https://www.facebook.com/reel/1021853933832643"
  },
  {
   "id": "2026-12-11-t0830",
@@ -7230,9 +7237,27 @@
    "videos/v2/aula5-compra-locacao/07-Judicial-ou-extrajudicial.mp4"
   ],
   "legenda": "Você que quer arrematar um imóvel de R$ 800 mil usando consórcio...\n\nLeilão judicial ou extrajudicial: qual a diferença?\n\nO extrajudicial vem de não pagamento, geralmente leilão de banco que tomou o imóvel, e tende a ser mais simples. O judicial vem de um processo, como um trabalhista em que o juiz manda o imóvel pro leilão. E dá pra arrematar nos dois usando o consórcio da Ademicon.\n\nSalva pra não confundir mais.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula5-compra-locacao-07.json",
-  "tese": "leilao"
+  "tese": "leilao",
+  "post_id": "17903559060395060",
+  "link": "https://www.instagram.com/reel/DhLnZy1OkX9/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-20T16:07:09-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "yt_status": "publicado",
+  "fb_post_id": "1791044675301607",
+  "fb_link": "https://www.facebook.com/reel/1791044675301607",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7721464743382665224",
+  "tt_em": "2026-12-20T16:07:51-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540493266853445632/",
+  "li_id": "urn:li:ugcPost:7540493266853445632",
+  "li_em": "2026-12-20T16:08:10-03:00",
+  "yt_link": "https://youtube.com/shorts/mZlwBKjL4Js",
+  "yt_id": "mZlwBKjL4Js",
+  "yt_em": "2026-12-20T16:08:12-03:00"
  },
  {
   "id": "removido-v054-c07",
