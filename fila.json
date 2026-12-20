@@ -461,7 +461,12 @@
   "pp_em": "2026-12-17T22:28:22-03:00",
   "pp_fb_status": "publicado",
   "pp_fb_post_id": "677009262158621_122233412966875869",
-  "pp_fb_link": "https://www.facebook.com/677009262158621_122233412966875869"
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122233412966875869",
+  "tt_historico": "2026-12-19",
+  "tt_status": "rascunho",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7721189622210201607",
+  "tt_em": "2026-12-19T22:22:06-03:00"
  },
  {
   "id": "2026-12-03-t2130",
@@ -1610,7 +1615,14 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-05T19:58:08-03:00",
   "fb_post_id": "164943927543787_2213653019531530",
-  "fb_link": "https://www.facebook.com/164943927543787_2213653019531530"
+  "fb_link": "https://www.facebook.com/164943927543787_2213653019531530",
+  "pp_status": "publicado",
+  "pp_post_id": "18658369321041749",
+  "pp_link": "https://www.instagram.com/p/DhJtqREjfTd/",
+  "pp_em": "2026-12-19T22:23:04-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122233667186875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122233667186875869"
  },
  {
   "id": "removido-ouro-2026-12-05-t2130",
@@ -6933,9 +6945,23 @@
    "slides/v2/2026-12-19-20/05.jpg"
   ],
   "legenda": "Você que quer arrematar um imóvel de R$ 700 mil em leilão...\n\nEntenda por que o leilão é o que mantém o crédito existindo. Salva e manda pra quem tem esse receio.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula5-compra-locacao-05.json",
-  "tese": "leilao"
+  "tese": "leilao",
+  "post_id": "18486384625186190",
+  "link": "https://www.instagram.com/p/DhJtdBiDuaf/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-19T22:21:17-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "fb_post_id": "164943927543787_2230566327840199",
+  "fb_link": "https://www.facebook.com/164943927543787_2230566327840199",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7721189715885541428",
+  "tt_em": "2026-12-19T22:21:46-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540224912964153345/",
+  "li_id": "urn:li:ugcPost:7540224912964153345",
+  "li_em": "2026-12-19T22:21:50-03:00"
  },
  {
   "id": "removido-ouro-2026-12-19-t2130",

@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 19/12 19:50. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **45** (2 por dia → ~23 dias)
+Atualizado 19/12 22:22. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **44** (2 por dia → ~22 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-19-20 Carrossel: Leilão não é triste | carrossel | [2026-12-19](https://www.instagram.com/p/DhJtdBiDuaf/) | 📥 rascunho 2026-12-19 | ✅ [2026-12-19](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540224912964153345/) | —   |
 | 2026-12-19-16 Leilão não é triste | reel | [2026-12-19](https://www.instagram.com/reel/DhJB2VGBU46/) | 📥 rascunho 2026-12-19 | ✅ [2026-12-19](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540129205892767744/) | ✅ [2026-12-19](https://youtube.com/shorts/FRlq4dgHDYw) |
 | 2026-12-19-13 Oferta numero [850000] | imagem | [2026-12-19](https://www.instagram.com/p/DhIzsJ3AEO6/) | 📥 rascunho 2026-12-19 | ✅ [2026-12-19](https://www.linkedin.com/feed/update/urn:li:share:7540097818863128576/) | —   |
 | 2026-12-19-11 Estático: A parcela caber é um problema | imagem | [2026-12-19](https://www.instagram.com/p/DhIliaODezT/) | 📥 rascunho 2026-12-19 | ✅ [2026-12-19](https://www.linkedin.com/feed/update/urn:li:share:7540066718229008384/) | —   |
@@ -73,7 +74,7 @@ Atualizado 19/12 19:50. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-04-13 Oferta detalhe [500000] | imagem | [2026-12-04](https://www.instagram.com/p/DgiB-UQEURj/) | —   | —   | —   |
 | 2026-12-04-11 Carrossel: 3 imóveis em vez de 1 | carrossel | [2026-12-04](https://www.instagram.com/p/Dgh4AjzGJ5I/) | —   | —   | —   |
 | 2026-12-04-06 3 imóveis em vez de 1 | reel | [2026-12-04](https://www.instagram.com/reel/DghVVBzyBW2/) | —   | —   | —   |
-| 2026-12-03-20 Carrossel: Consórcio sem entrada | carrossel | [2026-12-03](https://www.instagram.com/p/DggQ1Kkmujx/) | —   | —   | —   |
+| 2026-12-03-20 Carrossel: Consórcio sem entrada | carrossel | [2026-12-03](https://www.instagram.com/p/DggQ1Kkmujx/) | 📥 rascunho 2026-12-19 | —   | —   |
 | 2026-12-03-16 Consórcio sem entrada | reel | [2026-12-03](https://www.instagram.com/reel/Dgf1NNGCBqM/) | 📥 rascunho 2026-12-19 | —   | —   |
 | 2026-12-03-11 Estático: Financiar pra alugar nunca val | imagem | [2026-12-03](https://www.instagram.com/p/DgfS_GWGw4s/) | 📥 rascunho 2026-12-18 | —   | —   |
 | 2026-12-03-06 Financiar pra alugar nunca vale | reel | [2026-12-03](https://www.instagram.com/reel/DgewiG0K3PZ/) | 📥 rascunho 2026-12-18 | —   | —   |
