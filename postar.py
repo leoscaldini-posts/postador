@@ -640,7 +640,15 @@ def main():
         return
     if '--checa' in sys.argv:
         log('IG: ' + api(IG, {'fields': 'username'}, 'GET')['username'])
-        log('ADS: ' + (ads_api(ADS['conta'], {'fields': 'name,account_status'}, 'GET')['name'] if ADS_TOKEN else 'SEM TOKEN'))
+        try:  # o direct automático (resposta privada a comentário) precisa da permissão de mensagens do Instagram
+            api(f"{PAGE}/conversations", {'platform': 'instagram', 'limit': 1, 'fields': 'id'}, 'GET')
+            log('DIRECT: permissão de mensagens do Instagram ok')
+        except Exception as e:
+            log(f'DIRECT: sem acesso às mensagens do Instagram ({str(e)[:200]})')
+        try:
+            log('ADS: ' + (ads_api(ADS['conta'], {'fields': 'name,account_status'}, 'GET')['name'] if ADS_TOKEN else 'SEM TOKEN'))
+        except Exception as e:
+            log(f'ADS: erro ({str(e)[:150]})')
         return
     if '--teste-ads' in sys.argv:
         alvo = sys.argv[sys.argv.index('--teste-ads') + 1]
