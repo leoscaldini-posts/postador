@@ -225,7 +225,7 @@
   "pp_erro": "upload do video: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
   "pp_status": "erro",
   "tt_historico": "2026-12-17",
-  "tt_status": "rascunho",
+  "tt_status": "publicado",
   "tt_link": "caixa de entrada do app TikTok",
   "tt_id": "v_inbox_file~v2.7720262601804138514",
   "tt_em": "2026-12-17T10:24:33-03:00"
