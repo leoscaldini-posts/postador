@@ -1731,7 +1731,9 @@
    "termina_em": "2026-12-07T06:01:59-03:00"
   },
   "fb_post_id": "1164564143139123",
-  "fb_link": "https://www.facebook.com/reel/1164564143139123"
+  "fb_link": "https://www.facebook.com/reel/1164564143139123",
+  "pp_tentativas": 1,
+  "pp_erro": "upload do video: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
  },
  {
   "id": "2026-12-11-t0700",
@@ -7011,9 +7013,27 @@
    "videos/v2/aula5-compra-locacao/06-O-dinheiro-do-seu-financiamento.mp4"
   ],
   "legenda": "Você que quer arrematar um imóvel de R$ 600 mil retomado pelo banco...\n\nO dinheiro do seu financiamento não é do banco.\n\nO banco pega o dinheiro de um investidor e empresta pra você. Se você não paga, o investidor não pode ficar no prejuízo, o banco precisa pagar o lucro dele. Por isso toma o imóvel e manda pro leilão. Sem leilão, não teria crédito liberado pra ninguém no Brasil.\n\nVocê sabia disso? Comenta aqui.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula5-compra-locacao-06.json",
-  "tese": "leilao"
+  "tese": "leilao",
+  "post_id": "18099358316677995",
+  "link": "https://www.instagram.com/reel/DhKu3CQM1AC/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-20T07:53:06-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "yt_status": "publicado",
+  "fb_post_id": "1556773369841643",
+  "fb_link": "https://www.facebook.com/reel/1556773369841643",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7721336968123746324",
+  "tt_em": "2026-12-20T07:53:48-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540368938820427778/",
+  "li_id": "urn:li:ugcPost:7540368938820427778",
+  "li_em": "2026-12-20T07:54:08-03:00",
+  "yt_link": "https://youtube.com/shorts/u-8M0tqB_Ao",
+  "yt_id": "u-8M0tqB_Ao",
+  "yt_em": "2026-12-20T07:54:10-03:00"
  },
  {
   "id": "removido-ouro-2026-12-20-t0830",

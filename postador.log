@@ -1392,3 +1392,15 @@
 2026-12-19 22:23:04 ok PP 2026-12-05-20 -> https://www.instagram.com/p/DhJtqREjfTd/
 2026-12-19 22:23:15 ok PP FB 2026-12-05-20 -> https://www.facebook.com/677009262158621_122233667186875869
 2026-12-19 23:59:14 nada vencido na fila
+2026-12-20 07:52:32 publicando 2026-12-20-06 (reel)
+2026-12-20 07:53:06 ok 2026-12-20-06 -> https://www.instagram.com/reel/DhKu3CQM1AC/
+2026-12-20 07:53:06 facebook 2026-12-20-06 (reel)
+2026-12-20 07:53:12 ok FB 2026-12-20-06 -> https://www.facebook.com/reel/1556773369841643
+2026-12-20 07:53:12 tiktok 2026-12-20-06 (reel)
+2026-12-20 07:53:48 ok TikTok 2026-12-20-06 -> rascunho caixa de entrada do app TikTok
+2026-12-20 07:53:48 linkedin 2026-12-20-06 (reel)
+2026-12-20 07:54:08 ok LinkedIn 2026-12-20-06 -> publicado https://www.linkedin.com/feed/update/urn:li:ugcPost:7540368938820427778/
+2026-12-20 07:54:08 youtube 2026-12-20-06 (reel)
+2026-12-20 07:54:10 ok YouTube 2026-12-20-06 -> publicado https://youtube.com/shorts/u-8M0tqB_Ao
+2026-12-20 07:54:10 patrimonio paralelo 2026-12-06-06 (reel), saiu no leoscaldini em 2026-12-06T06:00
+2026-12-20 07:54:43 ERRO PP 2026-12-06-06: upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
