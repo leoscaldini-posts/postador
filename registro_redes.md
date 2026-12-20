@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 20/12 12:03. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **43** (2 por dia → ~22 dias)
+Atualizado 20/12 12:18. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **43** (2 por dia → ~22 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| historinha-porteiro Historinha do porteiro (MÁQUINA) | carrossel | [2026-12-20](https://www.instagram.com/p/DhLNUaaD7Tf/) | — nao  | — nao  | — nao  |
 | 2026-12-20-11 Carrossel: De onde vem o seu financiamen | carrossel | [2026-12-20](https://www.instagram.com/p/DhLLdE6D5Qu/) | 📥 rascunho 2026-12-20 | ✅ [2026-12-20](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540431589260984320/) | —   |
 | 2026-12-20-06 O dinheiro do seu financiamento | reel | [2026-12-20](https://www.instagram.com/reel/DhKu3CQM1AC/) | 📥 rascunho 2026-12-20 | ✅ [2026-12-20](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540368938820427778/) | ✅ [2026-12-20](https://youtube.com/shorts/u-8M0tqB_Ao) |
 | 2026-12-19-20 Carrossel: Leilão não é triste | carrossel | [2026-12-19](https://www.instagram.com/p/DhJtdBiDuaf/) | 📥 rascunho 2026-12-19 | ✅ [2026-12-19](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540224912964153345/) | —   |
