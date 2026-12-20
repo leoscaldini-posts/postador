@@ -13186,6 +13186,9 @@
   "tt_status": "nao",
   "li_status": "nao",
   "yt_status": "nao",
-  "fb_status": "nao"
+  "fb_status": "nao",
+  "colaboradores": [
+   "noticias.sjcampos"
+  ]
  }
 ]

@@ -145,6 +145,17 @@ def com_rodape(legenda):
     return nova if len(nova) <= 2200 else legenda.rstrip()[:2200 - len(rod) - 4].rstrip() + '…\n\n' + rod
 
 
+def cria_com_collab(params, item):
+    """Cria o container (imagem ou carrossel) com o convite de collab, se o item tiver colaboradores.
+    Se o Instagram recusar o colaborador, cria sem ele para o post não ficar parado."""
+    if item.get('colaboradores'):
+        try:
+            return api(f"{IG}/media", dict(params, collaborators=json.dumps(item['colaboradores'])))['id']
+        except Exception as e:
+            log(f"collab recusado em {item['id']} ({str(e)[:200]}); seguindo sem colaborador")
+    return api(f"{IG}/media", params)['id']
+
+
 def publica(item, sem_cta=False):
     tipo, legenda = ('reel' if item['tipo'] == 'reel_teste' else item['tipo']), item.get('legenda', '')  # reel de teste sai como reel normal (o Instagram limita os testes pela API)
     cta = CFG.get('cta', {})
@@ -180,7 +191,7 @@ def publica(item, sem_cta=False):
         pasta = os.path.commonpath([os.path.dirname(a) for a in arqs])
         with Hospedagem(pasta) as h:
             if tipo == 'imagem':
-                cid = api(f"{IG}/media", {'image_url': h.link(arqs[0]), 'caption': legenda})['id']
+                cid = cria_com_collab({'image_url': h.link(arqs[0]), 'caption': legenda}, item)
                 espera_pronto(cid)
             else:  # carrossel
                 filhos = []
@@ -192,7 +203,7 @@ def publica(item, sem_cta=False):
                     filhos.append(fid)
                 for fid in filhos:
                     espera_pronto(fid)
-                cid = api(f"{IG}/media", {'media_type': 'CAROUSEL', 'children': ','.join(filhos), 'caption': legenda})['id']
+                cid = cria_com_collab({'media_type': 'CAROUSEL', 'children': ','.join(filhos), 'caption': legenda}, item)
                 espera_pronto(cid)
 
     if SECO:
