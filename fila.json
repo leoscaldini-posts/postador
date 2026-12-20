@@ -2232,7 +2232,14 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-06T19:58:53-03:00",
   "fb_post_id": "164943927543787_2214886146074884",
-  "fb_link": "https://www.facebook.com/164943927543787_2214886146074884"
+  "fb_link": "https://www.facebook.com/164943927543787_2214886146074884",
+  "pp_status": "publicado",
+  "pp_post_id": "18085865171737335",
+  "pp_link": "https://www.instagram.com/p/DhMCfDPkujz/",
+  "pp_em": "2026-12-20T20:03:30-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122233782854875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122233782854875869"
  },
  {
   "id": "removido-v048-c01",
@@ -7294,9 +7301,23 @@
    "slides/v2/2026-12-20-20/01.jpg"
   ],
   "legenda": "Você que quer arrematar um imóvel de R$ 800 mil usando consórcio...\n\nOs dois tipos de leilão em uma imagem. Salva esse.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula5-compra-locacao-07.json",
-  "tese": "leilao"
+  "tese": "leilao",
+  "post_id": "18261980311309148",
+  "link": "https://www.instagram.com/p/DhMCS27kn24/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-20T20:01:52-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "fb_post_id": "164943927543787_2231573651072800",
+  "fb_link": "https://www.facebook.com/164943927543787_2231573651072800",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7721525296809199636",
+  "tt_em": "2026-12-20T20:02:12-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7540552168202715138/",
+  "li_id": "urn:li:share:7540552168202715138",
+  "li_em": "2026-12-20T20:02:13-03:00"
  },
  {
   "id": "removido-ouro-2026-12-20-t2130",

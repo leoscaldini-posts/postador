@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 20/12 18:14. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **43** (2 por dia → ~22 dias)
+Atualizado 20/12 20:02. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **43** (2 por dia → ~22 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-20-20 Estático: Judicial x extrajudicial | imagem | [2026-12-20](https://www.instagram.com/p/DhMCS27kn24/) | 📥 rascunho 2026-12-20 | ✅ [2026-12-20](https://www.linkedin.com/feed/update/urn:li:share:7540552168202715138/) | —   |
 | 2026-12-20-16 Judicial ou extrajudicial | reel | [2026-12-20](https://www.instagram.com/reel/DhLnZy1OkX9/) | 📥 rascunho 2026-12-20 | ✅ [2026-12-20](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540493266853445632/) | ✅ [2026-12-20](https://youtube.com/shorts/mZlwBKjL4Js) |
 | 2026-12-20-13 Oferta detalhe [900000] | imagem | [2026-12-20](https://www.instagram.com/p/DhLbOEflMtk/) | 📥 rascunho 2026-12-20 | ✅ [2026-12-20](https://www.linkedin.com/feed/update/urn:li:share:7540466224938422272/) | —   |
 | historinha-porteiro Historinha do porteiro (MÁQUINA) | carrossel | [2026-12-20](https://www.instagram.com/p/DhLNUaaD7Tf/) | — nao  | — nao  | — nao  |
@@ -84,8 +85,8 @@ Atualizado 20/12 18:14. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-03-11 Estático: Financiar pra alugar nunca val | imagem | [2026-12-03](https://www.instagram.com/p/DgfS_GWGw4s/) | 📥 rascunho 2026-12-18 | —   | —   |
 | 2026-12-03-06 Financiar pra alugar nunca vale | reel | [2026-12-03](https://www.instagram.com/reel/DgewiG0K3PZ/) | 📥 rascunho 2026-12-18 | —   | —   |
 | 2026-12-02-20 Carrossel: SAC x Price | carrossel | [2026-12-02](https://www.instagram.com/p/Dgdr9_anCdi/) | 📥 rascunho 2026-12-17 | —   | —   |
-| 2026-12-02-16 Financiamento custa 3 vezes | reel | [2026-12-02](https://www.instagram.com/reel/DgdQhzmuNqD/) | 📥 rascunho 2026-12-17 | —   | —   |
-| 2026-12-02-11 Estático: à vista x renda fixa | imagem | [2026-12-02](https://www.instagram.com/p/DgcuTVMFAxM/) | 📥 rascunho 2026-12-16 | —   | —   |
+| 2026-12-02-16 Financiamento custa 3 vezes | reel | [2026-12-02](https://www.instagram.com/reel/DgdQhzmuNqD/) | ✅ publicado 2026-12-17 | —   | —   |
+| 2026-12-02-11 Estático: à vista x renda fixa | imagem | [2026-12-02](https://www.instagram.com/p/DgcuTVMFAxM/) | ✅ publicado 2026-12-16 | —   | —   |
 | 2026-12-02-06 À vista é rasgar dinheiro | reel | [2026-12-02](https://www.instagram.com/reel/DgcLudwAwKD/) | ✅ publicado 2026-12-16 | —   | —   |
 | 2026-12-01-20 Carrossel: ganho na compra | carrossel | [2026-12-01](https://www.instagram.com/p/DgbHPRvCdry/) | ✅ publicado 2026-12-15 | —   | —   |
 | 2026-12-01-16 Onde mais se ganha é na compra | reel | [2026-12-01](https://www.instagram.com/reel/DgayY4zC35M/) | ✅ publicado 2026-12-15 | —   | —   |
