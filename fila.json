@@ -2547,7 +2547,14 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-07T11:02:22-03:00",
   "fb_post_id": "164943927543787_2215647322665433",
-  "fb_link": "https://www.facebook.com/164943927543787_2215647322665433"
+  "fb_link": "https://www.facebook.com/164943927543787_2215647322665433",
+  "pp_status": "publicado",
+  "pp_post_id": "18487530070114259",
+  "pp_link": "https://www.instagram.com/p/DhNvVlBGoNJ/",
+  "pp_em": "2026-12-21T11:54:40-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122233878998875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122233878998875869"
  },
  {
   "id": "2026-12-05-t1900",
@@ -13288,6 +13295,9 @@
    "slides/historinha-marquinhas-2/18.jpg",
    "slides/historinha-marquinhas-2/19.jpg"
   ],
-  "status": "pendente"
+  "status": "publicado",
+  "post_id": "18144790679502613",
+  "link": "https://www.instagram.com/p/DhNvQMFjskL/",
+  "publicado_em": "2026-12-21T11:53:54-03:00"
  }
 ]

@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 21/12 10:30. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **41** (2 por dia → ~21 dias)
+Atualizado 21/12 11:53. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **41** (2 por dia → ~21 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| historinha-marquinhas-2 Historinha das marquinhas, sem capa (MÁQ | carrossel | [2026-12-21](https://www.instagram.com/p/DhNvQMFjskL/) | — nao  | — nao  | — nao  |
 | historinha-marquinhas Historinha das marquinhas na porta (MÁQU | carrossel | [2026-12-21](https://www.instagram.com/p/DhNltSajDaE/) | — nao  | — nao  | — nao  |
 | 2026-12-21-06 Consórcio no leilão: a manobra | reel | [2026-12-21](https://www.instagram.com/reel/DhNVb6rBn3r/) | 📥 rascunho 2026-12-21 | ✅ [2026-12-21](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540735233227317248/) | ✅ [2026-12-21](https://youtube.com/shorts/-OFYKycYXRI) |
 | 2026-12-20-20 Estático: Judicial x extrajudicial | imagem | [2026-12-20](https://www.instagram.com/p/DhMCS27kn24/) | 📥 rascunho 2026-12-20 | ✅ [2026-12-20](https://www.linkedin.com/feed/update/urn:li:share:7540552168202715138/) | —   |
@@ -79,7 +80,7 @@ Atualizado 21/12 10:30. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-05-06 O imóvel que se paga | reel | [2026-12-05](https://www.instagram.com/reel/Dgj6HfPuOmV/) | —   | —   | —   |
 | 2026-12-04-20 Carrossel: 922 mil x 2 milhões | carrossel | [2026-12-04](https://www.instagram.com/p/Dgi1iUgDWBi/) | —   | —   | —   |
 | 2026-12-04-16 922 mil x 2 milhões | reel | [2026-12-04](https://www.instagram.com/reel/DgiaHhcPWpN/) | —   | —   | —   |
-| 2026-12-04-13 Oferta detalhe [500000] | imagem | [2026-12-04](https://www.instagram.com/p/DgiB-UQEURj/) | 📥 rascunho 2026-12-21 | —   | —   |
+| 2026-12-04-13 Oferta detalhe [500000] | imagem | [2026-12-04](https://www.instagram.com/p/DgiB-UQEURj/) | ✅ publicado 2026-12-21 | —   | —   |
 | 2026-12-04-11 Carrossel: 3 imóveis em vez de 1 | carrossel | [2026-12-04](https://www.instagram.com/p/Dgh4AjzGJ5I/) | ✅ publicado 2026-12-20 | —   | —   |
 | 2026-12-04-06 3 imóveis em vez de 1 | reel | [2026-12-04](https://www.instagram.com/reel/DghVVBzyBW2/) | ✅ publicado 2026-12-20 | —   | —   |
 | 2026-12-03-20 Carrossel: Consórcio sem entrada | carrossel | [2026-12-03](https://www.instagram.com/p/DggQ1Kkmujx/) | ✅ publicado 2026-12-19 | —   | —   |
