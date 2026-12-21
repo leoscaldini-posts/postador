@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 21/12 17:59. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **41** (2 por dia → ~21 dias)
+Atualizado 21/12 19:58. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **41** (2 por dia → ~21 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-21-20 Carrossel: Imóvel quitado vira garantia | carrossel | [2026-12-21](https://www.instagram.com/p/DhOmmc1GgB5/) | 📥 rascunho 2026-12-21 | ✅ [2026-12-21](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540913519546925056/) | —   |
 | 2026-12-21-16 O imóvel quitado vira garantia | reel | [2026-12-21](https://www.instagram.com/reel/DhONLYRhkNc/) | 📥 rascunho 2026-12-21 | ✅ [2026-12-21](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540857875745705984/) | ✅ [2026-12-21](https://youtube.com/shorts/tzY4XAiqwfU) |
 | 2026-12-21-13 Oferta tabela [500000, 650000, 800000] | imagem | [2026-12-21](https://www.instagram.com/p/DhN-jjLGJA2/) | 📥 rascunho 2026-12-21 | ✅ [2026-12-21](https://www.linkedin.com/feed/update/urn:li:share:7540825406489190401/) | —   |
 | 2026-12-21-11 Carrossel: Consórcio no leilão | carrossel | [2026-12-21](https://www.instagram.com/p/DhNxY3BD5n0/) | 📥 rascunho 2026-12-21 | ✅ [2026-12-21](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540796494904274944/) | —   |
@@ -38,7 +39,7 @@ Atualizado 21/12 17:59. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-15-06 1 casa ou 2 apartamentos | reel | [2026-12-15](https://www.instagram.com/reel/Dg9-VqCoUqJ/) | 📥 rascunho 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538573385518350336/) | ✅ [2026-12-15](https://youtube.com/shorts/ATJ9qJUzuzQ) |
 | 2026-12-14-20 Estático: Casa ou apartamento | imagem | [2026-12-14](https://www.instagram.com/p/Dg8qCjLl-Az/) | 📥 rascunho 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:share:7538387739436679168/) | —   |
 | 2026-12-14-16 Casa é caixinha de surpresa | reel | [2026-12-14](https://www.instagram.com/reel/Dg8PdydAf7U/) | 📥 rascunho 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538329516331565056/) | ✅ [2026-12-14](https://youtube.com/shorts/9dbjbJMi51c) |
-| 2026-12-14-13 Oferta detalhe [750000] | imagem | [2026-12-14](https://www.instagram.com/p/Dg8Cis0j5lm/) | 📥 rascunho 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:share:7538300897215266817/) | —   |
+| 2026-12-14-13 Oferta detalhe [750000] | imagem | [2026-12-14](https://www.instagram.com/p/Dg8Cis0j5lm/) | ✅ publicado 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:share:7538300897215266817/) | —   |
 | 2026-12-14-11 Estático: Pra aluguel, baixo padrão | imagem | [2026-12-14](https://www.instagram.com/p/Dg7qLLvHbGy/) | ✅ publicado 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:share:7538247308052881408/) | —   |
 | 2026-12-14-06 Pra aluguel, baixo padrão | reel | [2026-12-14](https://www.instagram.com/reel/Dg7bBWLNLGz/) | ✅ publicado 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538214245277048833/) | ✅ [2026-12-14](https://youtube.com/shorts/C3QNN0JjGqQ) |
 | 2026-12-13-20 Carrossel: O problema do imóvel de 1 mil | carrossel | [2026-12-13](https://www.instagram.com/p/Dg6DfH5HY_5/) | —   | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538076019669299200/) | —   |
