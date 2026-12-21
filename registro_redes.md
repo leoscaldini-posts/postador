@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 21/12 11:53. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **41** (2 por dia → ~21 dias)
+Atualizado 21/12 12:13. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **41** (2 por dia → ~21 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-21-11 Carrossel: Consórcio no leilão | carrossel | [2026-12-21](https://www.instagram.com/p/DhNxY3BD5n0/) | 📥 rascunho 2026-12-21 | ✅ [2026-12-21](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540796494904274944/) | —   |
 | historinha-marquinhas-2 Historinha das marquinhas, sem capa (MÁQ | carrossel | [2026-12-21](https://www.instagram.com/p/DhNvQMFjskL/) | — nao  | — nao  | — nao  |
 | historinha-marquinhas Historinha das marquinhas na porta (MÁQU | carrossel | [2026-12-21](https://www.instagram.com/p/DhNltSajDaE/) | — nao  | — nao  | — nao  |
 | 2026-12-21-06 Consórcio no leilão: a manobra | reel | [2026-12-21](https://www.instagram.com/reel/DhNVb6rBn3r/) | 📥 rascunho 2026-12-21 | ✅ [2026-12-21](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540735233227317248/) | ✅ [2026-12-21](https://youtube.com/shorts/-OFYKycYXRI) |
