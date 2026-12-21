@@ -2366,7 +2366,14 @@
    "termina_em": "2026-12-08T06:02:09-03:00"
   },
   "fb_post_id": "1042331425555500",
-  "fb_link": "https://www.facebook.com/reel/1042331425555500"
+  "fb_link": "https://www.facebook.com/reel/1042331425555500",
+  "pp_status": "publicado",
+  "pp_post_id": "18017312577001993",
+  "pp_link": "https://www.instagram.com/reel/DhNVnuOT9Ye/",
+  "pp_em": "2026-12-21T08:10:16-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "2095369337835414",
+  "pp_fb_link": "https://www.facebook.com/reel/2095369337835414"
  },
  {
   "id": "2026-12-11-t1000",
@@ -7372,9 +7379,27 @@
    "videos/v2/aula5-compra-locacao/08-Consorcio-no-leilao-a-manobra-cara.mp4"
   ],
   "legenda": "Você que quer arrematar um imóvel de R$ 1 milhão com consórcio...\n\nPor que tanta gente acha que consórcio não compra imóvel em leilão?\n\nQuando você arremata, tem 24 horas pra pagar o boleto. Não dá tempo de ir no cartório alienar o imóvel. Até pouco tempo, a saída era uma manobra que pagava ITBI duas vezes, comprando na pessoa física e vendendo pra jurídica. Você jogava o lucro fora em imposto.\n\nVocê conhecia essa manobra? Comenta aqui.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula5-compra-locacao-08.json",
-  "tese": "leilao"
+  "tese": "leilao",
+  "post_id": "18124857805978981",
+  "link": "https://www.instagram.com/reel/DhNVb6rBn3r/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-21T08:08:40-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "yt_status": "publicado",
+  "fb_post_id": "1176794525318754",
+  "fb_link": "https://www.facebook.com/reel/1176794525318754",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7721712436525385749",
+  "tt_em": "2026-12-21T08:09:21-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540735233227317248/",
+  "li_id": "urn:li:ugcPost:7540735233227317248",
+  "li_em": "2026-12-21T08:09:40-03:00",
+  "yt_link": "https://youtube.com/shorts/-OFYKycYXRI",
+  "yt_id": "-OFYKycYXRI",
+  "yt_em": "2026-12-21T08:09:43-03:00"
  },
  {
   "id": "removido-v028-c06",

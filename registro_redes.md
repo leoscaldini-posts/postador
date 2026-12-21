@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 21/12 00:11. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **42** (2 por dia → ~21 dias)
+Atualizado 21/12 08:09. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **42** (2 por dia → ~21 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-21-06 Consórcio no leilão: a manobra | reel | [2026-12-21](https://www.instagram.com/reel/DhNVb6rBn3r/) | 📥 rascunho 2026-12-21 | ✅ [2026-12-21](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540735233227317248/) | ✅ [2026-12-21](https://youtube.com/shorts/-OFYKycYXRI) |
 | 2026-12-20-20 Estático: Judicial x extrajudicial | imagem | [2026-12-20](https://www.instagram.com/p/DhMCS27kn24/) | 📥 rascunho 2026-12-20 | ✅ [2026-12-20](https://www.linkedin.com/feed/update/urn:li:share:7540552168202715138/) | —   |
 | 2026-12-20-16 Judicial ou extrajudicial | reel | [2026-12-20](https://www.instagram.com/reel/DhLnZy1OkX9/) | 📥 rascunho 2026-12-20 | ✅ [2026-12-20](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540493266853445632/) | ✅ [2026-12-20](https://youtube.com/shorts/mZlwBKjL4Js) |
 | 2026-12-20-13 Oferta detalhe [900000] | imagem | [2026-12-20](https://www.instagram.com/p/DhLbOEflMtk/) | 📥 rascunho 2026-12-20 | ✅ [2026-12-20](https://www.linkedin.com/feed/update/urn:li:share:7540466224938422272/) | —   |
@@ -79,10 +80,10 @@ Atualizado 21/12 00:11. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-04-16 922 mil x 2 milhões | reel | [2026-12-04](https://www.instagram.com/reel/DgiaHhcPWpN/) | —   | —   | —   |
 | 2026-12-04-13 Oferta detalhe [500000] | imagem | [2026-12-04](https://www.instagram.com/p/DgiB-UQEURj/) | —   | —   | —   |
 | 2026-12-04-11 Carrossel: 3 imóveis em vez de 1 | carrossel | [2026-12-04](https://www.instagram.com/p/Dgh4AjzGJ5I/) | 📥 rascunho 2026-12-20 | —   | —   |
-| 2026-12-04-06 3 imóveis em vez de 1 | reel | [2026-12-04](https://www.instagram.com/reel/DghVVBzyBW2/) | 📥 rascunho 2026-12-20 | —   | —   |
-| 2026-12-03-20 Carrossel: Consórcio sem entrada | carrossel | [2026-12-03](https://www.instagram.com/p/DggQ1Kkmujx/) | 📥 rascunho 2026-12-19 | —   | —   |
-| 2026-12-03-16 Consórcio sem entrada | reel | [2026-12-03](https://www.instagram.com/reel/Dgf1NNGCBqM/) | 📥 rascunho 2026-12-19 | —   | —   |
-| 2026-12-03-11 Estático: Financiar pra alugar nunca val | imagem | [2026-12-03](https://www.instagram.com/p/DgfS_GWGw4s/) | 📥 rascunho 2026-12-18 | —   | —   |
+| 2026-12-04-06 3 imóveis em vez de 1 | reel | [2026-12-04](https://www.instagram.com/reel/DghVVBzyBW2/) | ✅ publicado 2026-12-20 | —   | —   |
+| 2026-12-03-20 Carrossel: Consórcio sem entrada | carrossel | [2026-12-03](https://www.instagram.com/p/DggQ1Kkmujx/) | ✅ publicado 2026-12-19 | —   | —   |
+| 2026-12-03-16 Consórcio sem entrada | reel | [2026-12-03](https://www.instagram.com/reel/Dgf1NNGCBqM/) | ✅ publicado 2026-12-19 | —   | —   |
+| 2026-12-03-11 Estático: Financiar pra alugar nunca val | imagem | [2026-12-03](https://www.instagram.com/p/DgfS_GWGw4s/) | ✅ publicado 2026-12-18 | —   | —   |
 | 2026-12-03-06 Financiar pra alugar nunca vale | reel | [2026-12-03](https://www.instagram.com/reel/DgewiG0K3PZ/) | ✅ publicado 2026-12-18 | —   | —   |
 | 2026-12-02-20 Carrossel: SAC x Price | carrossel | [2026-12-02](https://www.instagram.com/p/Dgdr9_anCdi/) | ✅ publicado 2026-12-17 | —   | —   |
 | 2026-12-02-16 Financiamento custa 3 vezes | reel | [2026-12-02](https://www.instagram.com/reel/DgdQhzmuNqD/) | ✅ publicado 2026-12-17 | —   | —   |
