@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       seco:
-        description: 'IDs para testar sem publicar (ex: 2026-12-02-06 2026-12-02-11). Vazio = rodada normal'
+        description: 'IDs para testar sem publicar (ex: 2026-12-02-06 2026-12-02-11). "responder" = só manda os directs da palavra-chave. Vazio = rodada normal'
         required: false
         default: ''
       seco_fb:
@@ -114,6 +114,8 @@ jobs:
             python3 postar.py --autoriza-tiktok
           elif [ -n "${{ inputs.rede_teste }}" ]; then
             python3 postar.py --rede-teste ${{ inputs.rede_teste }}
+          elif [ "${{ inputs.seco }}" = "responder" ]; then
+            python3 postar.py --so-responder
           elif [ "${{ inputs.seco }}" = "checa" ]; then
             python3 postar.py --checa
           elif [ -n "${{ inputs.seco_fb }}" ]; then

@@ -641,6 +641,10 @@ def main():
         for i in fila:
             print(f"{i['quando'][:16]}  {i['tipo']:9} {i['status']:10} {i.get('titulo', '')}")
         return
+    if '--so-responder' in sys.argv:  # só atende quem comentou a palavra-chave, sem publicar nada
+        import responder
+        responder.roda()
+        return
     if '--seco' in sys.argv and '--teste' not in sys.argv:
         for alvo in sys.argv[sys.argv.index('--seco') + 1:]:
             executa(next(i for i in fila if i['id'] == alvo), fila)
