@@ -696,12 +696,8 @@ def main():
         redes.registro(fila)
         return
 
-    # Quem comentou "EU QUERO": manda o direct com o link do curso
-    try:
-        import responder
-        responder.roda()
-    except Exception as e:
-        log(f"responder: ERRO {str(e)[:300]}")
+    # Quem comentou a palavra-chave: agora roda a cada 5 min no workflow responder.yml (não aqui,
+    # para os dois não mandarem o mesmo direct duas vezes)
 
     # Testes por tese: a cada 48h promove a vencedora e mata a perdedora; reorganiza os horários
     try:
