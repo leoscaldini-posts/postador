@@ -2690,7 +2690,9 @@
    "termina_em": "2026-12-08T16:02:17-03:00"
   },
   "fb_post_id": "1847558856363897",
-  "fb_link": "https://www.facebook.com/reel/1847558856363897"
+  "fb_link": "https://www.facebook.com/reel/1847558856363897",
+  "pp_tentativas": 1,
+  "pp_erro": "upload do video: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
  },
  {
   "id": "2026-12-06-t0700",
@@ -7603,9 +7605,27 @@
    "videos/v2/aula5-compra-locacao/09-O-imovel-quitado-vira-garantia.mp4"
   ],
   "legenda": "Você que tem um imóvel quitado e quer arrematar outro de R$ 800 mil...\n\nComo usar consórcio no leilão mesmo com 24 horas pra pagar?\n\nSe você já tem um imóvel quitado no seu nome, vai no cartório e deixa ele alienado como garantia no consórcio da Ademicon. Aí você dá o lance no leilão, ganha, e a Ademicon paga o boleto em 24 horas sem nem olhar pro imóvel arrematado, porque a garantia é o outro.\n\nManda pra quem acha que consórcio não serve pra leilão.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula5-compra-locacao-09.json",
-  "tese": "leilao"
+  "tese": "leilao",
+  "post_id": "18041870330905142",
+  "link": "https://www.instagram.com/reel/DhONLYRhkNc/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-21T16:15:51-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "yt_status": "publicado",
+  "fb_post_id": "1853778922511599",
+  "fb_link": "https://www.facebook.com/reel/1853778922511599",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7721836066906327041",
+  "tt_em": "2026-12-21T16:16:42-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540857875745705984/",
+  "li_id": "urn:li:ugcPost:7540857875745705984",
+  "li_em": "2026-12-21T16:17:00-03:00",
+  "yt_link": "https://youtube.com/shorts/tzY4XAiqwfU",
+  "yt_id": "tzY4XAiqwfU",
+  "yt_em": "2026-12-21T16:17:02-03:00"
  },
  {
   "id": "removido-v030-c08",

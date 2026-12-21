@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 21/12 14:07. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **41** (2 por dia → ~21 dias)
+Atualizado 21/12 16:17. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **41** (2 por dia → ~21 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-21-16 O imóvel quitado vira garantia | reel | [2026-12-21](https://www.instagram.com/reel/DhONLYRhkNc/) | 📥 rascunho 2026-12-21 | ✅ [2026-12-21](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540857875745705984/) | ✅ [2026-12-21](https://youtube.com/shorts/tzY4XAiqwfU) |
 | 2026-12-21-13 Oferta tabela [500000, 650000, 800000] | imagem | [2026-12-21](https://www.instagram.com/p/DhN-jjLGJA2/) | 📥 rascunho 2026-12-21 | ✅ [2026-12-21](https://www.linkedin.com/feed/update/urn:li:share:7540825406489190401/) | —   |
 | 2026-12-21-11 Carrossel: Consórcio no leilão | carrossel | [2026-12-21](https://www.instagram.com/p/DhNxY3BD5n0/) | 📥 rascunho 2026-12-21 | ✅ [2026-12-21](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540796494904274944/) | —   |
 | historinha-marquinhas-2 Historinha das marquinhas, sem capa (MÁQ | carrossel | [2026-12-21](https://www.instagram.com/p/DhNvQMFjskL/) | — nao  | — nao  | — nao  |
@@ -39,7 +40,7 @@ Atualizado 21/12 14:07. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-14-16 Casa é caixinha de surpresa | reel | [2026-12-14](https://www.instagram.com/reel/Dg8PdydAf7U/) | 📥 rascunho 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538329516331565056/) | ✅ [2026-12-14](https://youtube.com/shorts/9dbjbJMi51c) |
 | 2026-12-14-13 Oferta detalhe [750000] | imagem | [2026-12-14](https://www.instagram.com/p/Dg8Cis0j5lm/) | 📥 rascunho 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:share:7538300897215266817/) | —   |
 | 2026-12-14-11 Estático: Pra aluguel, baixo padrão | imagem | [2026-12-14](https://www.instagram.com/p/Dg7qLLvHbGy/) | 📥 rascunho 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:share:7538247308052881408/) | —   |
-| 2026-12-14-06 Pra aluguel, baixo padrão | reel | [2026-12-14](https://www.instagram.com/reel/Dg7bBWLNLGz/) | 📥 rascunho 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538214245277048833/) | ✅ [2026-12-14](https://youtube.com/shorts/C3QNN0JjGqQ) |
+| 2026-12-14-06 Pra aluguel, baixo padrão | reel | [2026-12-14](https://www.instagram.com/reel/Dg7bBWLNLGz/) | ✅ publicado 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538214245277048833/) | ✅ [2026-12-14](https://youtube.com/shorts/C3QNN0JjGqQ) |
 | 2026-12-13-20 Carrossel: O problema do imóvel de 1 mil | carrossel | [2026-12-13](https://www.instagram.com/p/Dg6DfH5HY_5/) | —   | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538076019669299200/) | —   |
 | 2026-12-13-16 Imóvel de 1 milhão pra alugar | reel | [2026-12-13](https://www.instagram.com/reel/Dg5pwAoApgg/) | ✅ publicado 2026-12-14 | —   | ✅ [2026-12-14](https://youtube.com/shorts/puAoYN4CWLU) |
 | 2026-12-13-13 Oferta tabela [550000, 700000, 900000] | imagem | [2026-12-13](https://www.instagram.com/p/Dg5auCOjOtV/) | —   | —   | —   |
