@@ -13265,7 +13265,7 @@
    "noticias.sjcampos"
   ],
   "id": "historinha-marquinhas-2",
-  "quando": "2026-12-21T18:00:00-03:00",
+  "quando": "2026-12-21T09:00:00-03:00",
   "titulo": "Historinha das marquinhas, sem capa (MÁQUINA)",
   "arquivos": [
    "slides/historinha-marquinhas-2/01.jpg",
@@ -13288,6 +13288,6 @@
    "slides/historinha-marquinhas-2/18.jpg",
    "slides/historinha-marquinhas-2/19.jpg"
   ],
-  "status": "aguardando_ok"
+  "status": "pendente"
  }
 ]
