@@ -2600,7 +2600,14 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-07T12:31:10-03:00",
   "fb_post_id": "164943927543787_2215734735990025",
-  "fb_link": "https://www.facebook.com/164943927543787_2215734735990025"
+  "fb_link": "https://www.facebook.com/164943927543787_2215734735990025",
+  "pp_status": "publicado",
+  "pp_post_id": "18121090301111112",
+  "pp_link": "https://www.instagram.com/p/DhN-vb5GK9E/",
+  "pp_em": "2026-12-21T14:09:18-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122233888658875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122233888658875869"
  },
  {
   "id": "2026-12-05-t2130",
@@ -7531,8 +7538,22 @@
    "slides/2026-12-21-13/01.jpg"
   ],
   "legenda": "Você que quer um imóvel acima de R$ 500 mil: separei 3 opções 👇\n\n🔸 R$ 500 mil: de R$ 2.822,73 por R$ 1.800,00/mês até contemplar\n🔸 R$ 650 mil: de R$ 3.669,55 por R$ 2.340,00/mês até contemplar\n🔸 R$ 800 mil: de R$ 4.516,37 por R$ 2.880,00/mês até contemplar\n\nCom lance embutido de 20%, você libera o crédito sem tirar dinheiro do bolso.\nPra morar, alugar, arrematar em leilão, reformar ou construir.\n\n📌 Sem entrada e sem taxa de adesão\n📌 Custo efetivo de 1,76% ao ano\n📌 Prazo de 220 meses\n\nComece agora e aumente o valor depois.\n👉 Me chama no WhatsApp: (12) 99707-8150 ou comenta \"IMÓVEL\" que eu te mando a simulação.\n\n#consorcio #consorcioimobiliario #ademicon #imovel #investimentoimobiliario #rendapassiva #alavancagempatrimonial #saojosedoscampos",
-  "status": "pendente",
-  "origem": "oferta"
+  "status": "publicado",
+  "origem": "oferta",
+  "post_id": "18104050034098811",
+  "link": "https://www.instagram.com/p/DhN-jjLGJA2/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-21T14:07:36-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "fb_post_id": "164943927543787_2232448910985274",
+  "fb_link": "https://www.facebook.com/164943927543787_2232448910985274",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7721805048262510599",
+  "tt_em": "2026-12-21T14:07:57-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7540825406489190401/",
+  "li_id": "urn:li:share:7540825406489190401",
+  "li_em": "2026-12-21T14:07:59-03:00"
  },
  {
   "id": "removido-ouro-2026-12-21-t1400",
