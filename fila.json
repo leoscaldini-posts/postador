@@ -765,7 +765,12 @@
   "fb_link": "https://www.facebook.com/164943927543787_2212122263017939",
   "pp_tentativas": 1,
   "pp_erro": "{\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Não foi possível obter a mídia deste URI: https://sacrifice-brian-supervisor-barnes.trycloudflare.com/01.jpg.Verifique a seção de limitações no nosso documento de desenvolvimento para mais informações: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating\",\"error_user_titl",
-  "pp_status": "erro"
+  "pp_status": "erro",
+  "tt_historico": "2026-12-21",
+  "tt_status": "rascunho",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7721749144209901574",
+  "tt_em": "2026-12-21T10:30:48-03:00"
  },
  {
   "id": "2026-12-06-t1530",
@@ -13230,7 +13235,7 @@
    "slides/historinha-marquinhas/20.jpg"
   ],
   "legenda": "Na semana do Natal de 2006, o Seu Osvaldo deu 30 dias pra Dona Cida sair da casa.\n\nNo dia da mudança, o pintor passou tinta branca no batente da cozinha. Por cima das marquinhas de lápis que ela fazia todo ano, medindo o filho.\n\nO menino tinha 10 anos. Viu tudo.\n\nVinte anos depois, ele voltou naquela casa. Sem entrada, sem herança, sem ajuda de ninguém. Com uma carta de crédito que pagou quatro anos sem atrasar uma parcela.\n\nNa véspera de Natal, levou a mãe até lá e raspou a tinta do batente.\n\nAs marquinhas ainda estavam lá.\n\nTem família que passa a vida inteira pagando a casa dos outros. E tem filho que decide que isso acaba nele.\n\nSe você é da minoria que leu até aqui: comente MÁQUINA que eu te mando no direct 1h30 de aula gratuita sobre como construir patrimônio com carta de crédito.\n\nHistória ilustrativa.",
-  "status": "pendente",
+  "status": "publicado",
   "cta": false,
   "so_instagram": true,
   "pp_status": "nao",
@@ -13240,6 +13245,9 @@
   "fb_status": "nao",
   "colaboradores": [
    "noticias.sjcampos"
-  ]
+  ],
+  "post_id": "18140010515505539",
+  "link": "https://www.instagram.com/p/DhNltSajDaE/",
+  "publicado_em": "2026-12-21T10:30:32-03:00"
  }
 ]
