@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 22/12 13:14. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **39** (2 por dia → ~20 dias)
+Atualizado 22/12 13:22. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **39** (2 por dia → ~20 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| historinha-irmaos Historinha dos irmãos e os R$ 100 mil, s | carrossel | [2026-12-22](https://www.instagram.com/p/DhQeNwbJdtl/) | — nao  | — nao  | — nao  |
 | 2026-12-22-13 Oferta detalhe [950000] | imagem | [2026-12-22](https://www.instagram.com/p/DhQdQ7EDTPx/) | 📥 rascunho 2026-12-22 | ✅ [2026-12-22](https://www.linkedin.com/feed/update/urn:li:share:7541174422079066112/) | —   |
 | 2026-12-22-06 O único problema da construção | reel | [2026-12-22](https://www.instagram.com/reel/DhP5tJvuaux/) | 📥 rascunho 2026-12-22 | ✅ [2026-12-22](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541096479873036288/) | ✅ [2026-12-22](https://youtube.com/shorts/RlgpLFEKCBU) |
 | 2026-12-21-20 Carrossel: Imóvel quitado vira garantia | carrossel | [2026-12-21](https://www.instagram.com/p/DhOmmc1GgB5/) | 📥 rascunho 2026-12-21 | ✅ [2026-12-21](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540913519546925056/) | —   |
