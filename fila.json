@@ -3100,7 +3100,10 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-08T11:01:07-03:00",
   "fb_post_id": "164943927543787_2216863129210519",
-  "fb_link": "https://www.facebook.com/164943927543787_2216863129210519"
+  "fb_link": "https://www.facebook.com/164943927543787_2216863129210519",
+  "pp_tentativas": 1,
+  "pp_erro": "{\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Não foi possível obter a mídia deste URI: https://houses-grande-hour-mountain.trycloudflare.com/01.jpg.Verifique a seção de limitações no nosso documento de desenvolvimento para mais informações: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating\",\"error_user_title\":\"Fa",
+  "pp_status": "erro"
  },
  {
   "id": "2026-12-06-t2130",
@@ -7845,9 +7848,11 @@
    "slides/v2/2026-12-22-11/01.jpg"
   ],
   "legenda": "Você que quer construir R$ 1 milhão em imóveis pra alugar...\n\nConstruir dá muito bom, só demora mais pra alugar. Salva esse.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "erro",
   "origem": "aula5-compra-locacao-11.json",
-  "tese": "aluguel_normal"
+  "tese": "aluguel_normal",
+  "tentativas": 1,
+  "ultimo_erro": "{\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Não foi possível obter a mídia deste URI: https://ethnic-priced-ntsc-champions.trycloudflare.com/01.jpg.Verifique a seção de limitações no nosso documento de desenvolvimento para mais informações: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating\",\"error_user_title\":\"F"
  },
  {
   "id": "removido-ouro-2026-12-22-t1230",

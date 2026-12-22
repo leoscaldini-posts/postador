@@ -1,6 +1,6 @@
 # Registro por rede
 
-Atualizado 22/12 10:26. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **39** (2 por dia → ~20 dias)
+Atualizado 22/12 12:09. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **39** (2 por dia → ~20 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
@@ -38,7 +38,7 @@ Atualizado 22/12 10:26. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-15-16 Cidade turística de trabalho | reel | [2026-12-15](https://www.instagram.com/reel/Dg-0w0nxZA3/) | 📥 rascunho 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538693063049625600/) | ✅ [2026-12-15](https://youtube.com/shorts/hCHO3ZwJmoE) |
 | 2026-12-15-11 Estático: 1 casa ou 2 apartamentos | imagem | [2026-12-15](https://www.instagram.com/p/Dg-NmRIl2rN/) | 📥 rascunho 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:share:7538606699293794304/) | —   |
 | 2026-12-15-06 1 casa ou 2 apartamentos | reel | [2026-12-15](https://www.instagram.com/reel/Dg9-VqCoUqJ/) | 📥 rascunho 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538573385518350336/) | ✅ [2026-12-15](https://youtube.com/shorts/ATJ9qJUzuzQ) |
-| 2026-12-14-20 Estático: Casa ou apartamento | imagem | [2026-12-14](https://www.instagram.com/p/Dg8qCjLl-Az/) | 📥 rascunho 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:share:7538387739436679168/) | —   |
+| 2026-12-14-20 Estático: Casa ou apartamento | imagem | [2026-12-14](https://www.instagram.com/p/Dg8qCjLl-Az/) | ✅ publicado 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:share:7538387739436679168/) | —   |
 | 2026-12-14-16 Casa é caixinha de surpresa | reel | [2026-12-14](https://www.instagram.com/reel/Dg8PdydAf7U/) | ✅ publicado 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538329516331565056/) | ✅ [2026-12-14](https://youtube.com/shorts/9dbjbJMi51c) |
 | 2026-12-14-13 Oferta detalhe [750000] | imagem | [2026-12-14](https://www.instagram.com/p/Dg8Cis0j5lm/) | ✅ publicado 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:share:7538300897215266817/) | —   |
 | 2026-12-14-11 Estático: Pra aluguel, baixo padrão | imagem | [2026-12-14](https://www.instagram.com/p/Dg7qLLvHbGy/) | ✅ publicado 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:share:7538247308052881408/) | —   |
