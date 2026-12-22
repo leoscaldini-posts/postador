@@ -1,6 +1,6 @@
 # Registro por rede
 
-Atualizado 21/12 19:58. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **41** (2 por dia → ~21 dias)
+Atualizado 21/12 22:30. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **40** (2 por dia → ~20 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
@@ -83,7 +83,7 @@ Atualizado 21/12 19:58. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-05-11 Estático: O imóvel que se paga | imagem | [2026-12-05](https://www.instagram.com/p/DgkcgdmminX/) | —   | —   | —   |
 | 2026-12-05-06 O imóvel que se paga | reel | [2026-12-05](https://www.instagram.com/reel/Dgj6HfPuOmV/) | —   | —   | —   |
 | 2026-12-04-20 Carrossel: 922 mil x 2 milhões | carrossel | [2026-12-04](https://www.instagram.com/p/Dgi1iUgDWBi/) | —   | —   | —   |
-| 2026-12-04-16 922 mil x 2 milhões | reel | [2026-12-04](https://www.instagram.com/reel/DgiaHhcPWpN/) | —   | —   | —   |
+| 2026-12-04-16 922 mil x 2 milhões | reel | [2026-12-04](https://www.instagram.com/reel/DgiaHhcPWpN/) | 📥 rascunho 2026-12-21 | —   | —   |
 | 2026-12-04-13 Oferta detalhe [500000] | imagem | [2026-12-04](https://www.instagram.com/p/DgiB-UQEURj/) | ✅ publicado 2026-12-21 | —   | —   |
 | 2026-12-04-11 Carrossel: 3 imóveis em vez de 1 | carrossel | [2026-12-04](https://www.instagram.com/p/Dgh4AjzGJ5I/) | ✅ publicado 2026-12-20 | —   | —   |
 | 2026-12-04-06 3 imóveis em vez de 1 | reel | [2026-12-04](https://www.instagram.com/reel/DghVVBzyBW2/) | ✅ publicado 2026-12-20 | —   | —   |
