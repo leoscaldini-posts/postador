@@ -156,6 +156,27 @@ def cria_com_collab(params, item):
     return api(f"{IG}/media", params)['id']
 
 
+def img_container(h, a, campos, item=None):
+    """Cria o container da imagem pelo túnel; se o Instagram não conseguir baixar (túnel instável),
+    tenta de novo e, por fim, usa o arquivo direto do repositório público no GitHub."""
+    urls = [h.link(a), h.link(a)]
+    rel = os.path.relpath(a, BASE)
+    if not rel.startswith('..'):
+        urls.append('https://raw.githubusercontent.com/leoscaldini-posts/postador/main/' + urllib.parse.quote(rel))
+    erro = None
+    for n, u in enumerate(urls):
+        try:
+            p = dict(campos, image_url=u)
+            return cria_com_collab(p, item) if item is not None else api(f"{IG}/media", p)['id']
+        except Exception as e:
+            erro = e
+            if '2207052' not in str(e):
+                raise
+            log(f"imagem não baixou ({u.split('/')[2]}), tentando outro link")
+            time.sleep(8)
+    raise erro
+
+
 def publica(item, sem_cta=False):
     tipo, legenda = ('reel' if item['tipo'] == 'reel_teste' else item['tipo']), item.get('legenda', '')  # reel de teste sai como reel normal (o Instagram limita os testes pela API)
     cta = CFG.get('cta', {})
@@ -191,13 +212,13 @@ def publica(item, sem_cta=False):
         pasta = os.path.commonpath([os.path.dirname(a) for a in arqs])
         with Hospedagem(pasta) as h:
             if tipo == 'imagem':
-                cid = cria_com_collab({'image_url': h.link(arqs[0]), 'caption': legenda}, item)
+                cid = img_container(h, arqs[0], {'caption': legenda}, item)
                 espera_pronto(cid)
             else:  # carrossel
                 filhos = []
                 for a in arqs:
                     if a in imagens:
-                        fid = api(f"{IG}/media", {'image_url': h.link(a), 'is_carousel_item': 'true'})['id']
+                        fid = img_container(h, a, {'is_carousel_item': 'true'})
                     else:
                         fid = sobe_video(a, {'media_type': 'VIDEO', 'is_carousel_item': 'true'})
                     filhos.append(fid)
