@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 22/12 14:08. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **39** (2 por dia → ~20 dias)
+Atualizado 22/12 16:19. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **39** (2 por dia → ~20 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-22-16 Vendendo bala na avenida | reel | [2026-12-22](https://www.instagram.com/reel/DhQyPIRSxo8/) | 📥 rascunho 2026-12-22 | ✅ [2026-12-22](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541220777287921665/) | ✅ [2026-12-22](https://youtube.com/shorts/_vPAF6M8UT8) |
 | historinha-irmaos Historinha dos irmãos e os R$ 100 mil, s | carrossel | [2026-12-22](https://www.instagram.com/p/DhQeNwbJdtl/) | — nao  | — nao  | — nao  |
 | 2026-12-22-13 Oferta detalhe [950000] | imagem | [2026-12-22](https://www.instagram.com/p/DhQdQ7EDTPx/) | 📥 rascunho 2026-12-22 | ✅ [2026-12-22](https://www.linkedin.com/feed/update/urn:li:share:7541174422079066112/) | —   |
 | 2026-12-22-06 O único problema da construção | reel | [2026-12-22](https://www.instagram.com/reel/DhP5tJvuaux/) | 📥 rascunho 2026-12-22 | ✅ [2026-12-22](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541096479873036288/) | ✅ [2026-12-22](https://youtube.com/shorts/RlgpLFEKCBU) |
