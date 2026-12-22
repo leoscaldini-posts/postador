@@ -2933,7 +2933,14 @@
    "termina_em": "2026-12-09T06:02:12-03:00"
   },
   "fb_post_id": "2250666402496729",
-  "fb_link": "https://www.facebook.com/reel/2250666402496729"
+  "fb_link": "https://www.facebook.com/reel/2250666402496729",
+  "pp_status": "publicado",
+  "pp_post_id": "17946717438400082",
+  "pp_link": "https://www.instagram.com/reel/DhP55VIOtls/",
+  "pp_em": "2026-12-22T08:05:44-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "1948152533221393",
+  "pp_fb_link": "https://www.facebook.com/reel/1948152533221393"
  },
  {
   "id": "removido-v065-c01",
@@ -7750,9 +7757,27 @@
    "videos/v2/aula5-compra-locacao/11-O-unico-problema-da-construcao.mp4"
   ],
   "legenda": "Você que quer construir R$ 1 milhão em imóveis pra alugar...\n\nO único problema de construir pra alugar.\n\nComprando no normal ou arrematando no leilão, dá pra alugar mês que vem. Construindo, você só aluga daqui a 6, 8, 12 meses, porque durante a obra não tem ninguém lá e você vai só pagando. Mas se fizer do jeito certo, dá muito bom.\n\nVocê construiria pra alugar? Comenta aqui.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula5-compra-locacao-11.json",
-  "tese": "aluguel_normal"
+  "tese": "aluguel_normal",
+  "post_id": "18135468643801106",
+  "link": "https://www.instagram.com/reel/DhP5tJvuaux/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-22T08:04:04-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "yt_status": "publicado",
+  "fb_post_id": "1030082016838726",
+  "fb_link": "https://www.facebook.com/reel/1030082016838726",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7722082457936267316",
+  "tt_em": "2026-12-22T08:04:49-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541096479873036288/",
+  "li_id": "urn:li:ugcPost:7541096479873036288",
+  "li_em": "2026-12-22T08:05:07-03:00",
+  "yt_link": "https://youtube.com/shorts/RlgpLFEKCBU",
+  "yt_id": "RlgpLFEKCBU",
+  "yt_em": "2026-12-22T08:05:10-03:00"
  },
  {
   "id": "removido-v095-c08",

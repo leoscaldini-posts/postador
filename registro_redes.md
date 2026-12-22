@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 22/12 00:11. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **40** (2 por dia → ~20 dias)
+Atualizado 22/12 08:05. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **40** (2 por dia → ~20 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-22-06 O único problema da construção | reel | [2026-12-22](https://www.instagram.com/reel/DhP5tJvuaux/) | 📥 rascunho 2026-12-22 | ✅ [2026-12-22](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541096479873036288/) | ✅ [2026-12-22](https://youtube.com/shorts/RlgpLFEKCBU) |
 | 2026-12-21-20 Carrossel: Imóvel quitado vira garantia | carrossel | [2026-12-21](https://www.instagram.com/p/DhOmmc1GgB5/) | 📥 rascunho 2026-12-21 | ✅ [2026-12-21](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540913519546925056/) | —   |
 | 2026-12-21-16 O imóvel quitado vira garantia | reel | [2026-12-21](https://www.instagram.com/reel/DhONLYRhkNc/) | 📥 rascunho 2026-12-21 | ✅ [2026-12-21](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540857875745705984/) | ✅ [2026-12-21](https://youtube.com/shorts/tzY4XAiqwfU) |
 | 2026-12-21-13 Oferta tabela [500000, 650000, 800000] | imagem | [2026-12-21](https://www.instagram.com/p/DhN-jjLGJA2/) | 📥 rascunho 2026-12-21 | ✅ [2026-12-21](https://www.linkedin.com/feed/update/urn:li:share:7540825406489190401/) | —   |
@@ -83,7 +84,7 @@ Atualizado 22/12 00:11. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-05-11 Estático: O imóvel que se paga | imagem | [2026-12-05](https://www.instagram.com/p/DgkcgdmminX/) | —   | —   | —   |
 | 2026-12-05-06 O imóvel que se paga | reel | [2026-12-05](https://www.instagram.com/reel/Dgj6HfPuOmV/) | —   | —   | —   |
 | 2026-12-04-20 Carrossel: 922 mil x 2 milhões | carrossel | [2026-12-04](https://www.instagram.com/p/Dgi1iUgDWBi/) | —   | —   | —   |
-| 2026-12-04-16 922 mil x 2 milhões | reel | [2026-12-04](https://www.instagram.com/reel/DgiaHhcPWpN/) | 📥 rascunho 2026-12-21 | —   | —   |
+| 2026-12-04-16 922 mil x 2 milhões | reel | [2026-12-04](https://www.instagram.com/reel/DgiaHhcPWpN/) | ✅ publicado 2026-12-21 | —   | —   |
 | 2026-12-04-13 Oferta detalhe [500000] | imagem | [2026-12-04](https://www.instagram.com/p/DgiB-UQEURj/) | ✅ publicado 2026-12-21 | —   | —   |
 | 2026-12-04-11 Carrossel: 3 imóveis em vez de 1 | carrossel | [2026-12-04](https://www.instagram.com/p/Dgh4AjzGJ5I/) | ✅ publicado 2026-12-20 | —   | —   |
 | 2026-12-04-06 3 imóveis em vez de 1 | reel | [2026-12-04](https://www.instagram.com/reel/DghVVBzyBW2/) | ✅ publicado 2026-12-20 | —   | —   |
