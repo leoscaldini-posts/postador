@@ -13455,8 +13455,7 @@
    "slides/historinha-irmaos/14.jpg",
    "slides/historinha-irmaos/15.jpg"
   ],
-  "status": "erro",
-  "tentativas": 1,
-  "ultimo_erro": "{\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Não foi possível obter a mídia deste URI: https://row-kinda-demo-stages.trycloudflare.com/01.jpg.Verifique a seção de limitações no nosso documento de desenvolvimento para mais informações: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating\",\"error_user_title\":\"Falha ao"
+  "status": "pendente",
+  "tentativas": 1
  }
 ]
