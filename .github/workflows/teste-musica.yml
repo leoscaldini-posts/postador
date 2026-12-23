@@ -30,3 +30,9 @@ jobs:
           IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN }}
           PYTHONUNBUFFERED: "1"
         run: python3 -I teste_musica.py videos/v2/aula5-compra-locacao/14-Imovel-pagando-12-por-cento.mp4
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: teste-fb
+          path: saida/
+          retention-days: 3
