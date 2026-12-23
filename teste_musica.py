@@ -37,6 +37,11 @@ def busca(user, q=None, v='v23.0'):
     return itens
 
 
+print('== Respostas cruas ==')
+for c in [{'audio_type':'music','user_id':IG},{'audio_type':'original_sound','user_id':IG},{'audio_type':'original_sound','user_id':IG,'search_query':'consorcio'},{'audio_type':'music','user_id':IG,'search_query':'Anitta'}]:
+    for v in ('v23.0','v24.0'):
+        print(v, c, '->', json.dumps(api('ig_audio', c, v=v), ensure_ascii=False)[:700])
+print('debug token:', json.dumps(api('me', {'fields':'id,name'}), ensure_ascii=False)[:300])
 print('== Músicas em alta (@leoscaldini) ==')
 alta = busca(IG) or busca(IG, v='v21.0')
 for q in ['motivacional', 'inspiring', 'corporate', 'piano', 'lofi', 'business']:
@@ -51,7 +56,7 @@ print(json.dumps(r, ensure_ascii=False)[:800])
 
 arq = sys.argv[1] if len(sys.argv) > 1 else ''
 escolha = (busca(IG, 'inspiring') or alta)
-if arq and escolha:
+if arq and escolha and False:
     aid = escolha[0].get('audio_id') or escolha[0].get('id')
     print(f'== Container de teste com música {aid} (sem publicar) ==')
     extra = {'media_type': 'REELS', 'share_to_feed': 'true', 'caption': 'teste (não publicado)',
