@@ -67,5 +67,22 @@
     "linkedin_client_id": "772c9tkst7vvs0",
     "linkedin_redirect": "https://leoscaldini-posts.github.io/midia/tiktok.html",
     "linkedin_contato": "Quer a simulação para o seu caso? Me chama no WhatsApp (12) 99707-8150."
+  },
+  "musica": {
+    "ativo": false,
+    "facebook": true,
+    "volume_ig": 20,
+    "volume_fb": 0.12,
+    "sem_repetir": 40,
+    "buscas": [
+      "motivacional",
+      "success",
+      "instrumental",
+      "piano",
+      "lofi",
+      "epic",
+      "inspiring",
+      "business"
+    ]
   }
 }
