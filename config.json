@@ -72,7 +72,6 @@
     "ativo": true,
     "facebook": true,
     "volume_ig": 10,
-    "volume_fb": 0.08,
     "sem_repetir": 40,
     "buscas": [
       "motivacional",
@@ -83,6 +82,7 @@
       "epic",
       "inspiring",
       "business"
-    ]
+    ],
+    "nivel_fb": -34
   }
 }

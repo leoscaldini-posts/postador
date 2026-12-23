@@ -204,10 +204,19 @@ def publica(item, sem_cta=False):
         mus = musica.escolhe(api, CFG, IG, item, chave_mus, log)
         if mus:
             extra['audio_configuration'] = musica.config_ig(CFG, mus)
-        if tipo == 'reel_teste':
-            # o upload direto (resumable) ignora o trial_params; por link o Instagram respeita
-            with Hospedagem(os.path.dirname(arqs[0])) as h:
-                cid = api(f"{IG}/media", dict(extra, video_url=h.link(arqs[0])))['id']
+        if tipo == 'reel_teste' or 'audio_configuration' in extra:
+            # o upload direto (resumable) ignora o trial_params e a música; por link o Instagram respeita
+            try:
+                with Hospedagem(os.path.dirname(arqs[0])) as h:
+                    cid = api(f"{IG}/media", dict(extra, video_url=h.link(arqs[0])))['id']
+                    espera_pronto(cid)
+            except Exception as e:
+                if 'audio_configuration' not in extra or tipo == 'reel_teste':
+                    raise
+                log(f"musica: Instagram recusou o reel com música ({str(e)[:200]}); publicando sem música")
+                extra.pop('audio_configuration')
+                item.pop(chave_mus, None)
+                cid = sobe_video(arqs[0], extra)
                 espera_pronto(cid)
         else:
             try:
@@ -245,6 +254,12 @@ def publica(item, sem_cta=False):
         return 'seco', 'container pronto, nao publicado'
     pub = api(f"{IG}/media_publish", {'creation_id': cid})
     info = api(pub['id'], {'fields': 'permalink'}, 'GET')
+    if tipo in ('reel', 'reel_teste') and 'audio_configuration' in extra:
+        try:
+            tipo_audio = api(pub['id'], {'fields': 'media_audio_type'}, 'GET').get('media_audio_type')
+            log(f"musica {item['id']}: Instagram registrou o áudio como {tipo_audio}")
+        except Exception:
+            pass
     return pub['id'], info.get('permalink')
 
 

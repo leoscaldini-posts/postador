@@ -11,14 +11,14 @@ Configuração em config.json, bloco "musica" (desligado por padrão):
   facebook        mistura a música também no vídeo do Facebook
   buscas          termos usados para achar as faixas (instrumentais, nada de hit)
   volume_ig       volume da música no Instagram (1 a 100); voz fica em 100
-  volume_fb       volume da música misturada no Facebook (0 a 1)
+  nivel_fb        nível da música no Facebook (LUFS; -34 fica ~22 dB abaixo da voz)
   sem_repetir     quantos reels seguidos sem repetir a mesma música
 Grava no item: musica (perfil @leoscaldini) e pp_musica (Patrimônio Paralelo).
 """
 import json, os, random, subprocess, urllib.request, urllib.parse
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-PADRAO = {'ativo': False, 'facebook': True, 'volume_ig': 10, 'volume_fb': 0.08, 'sem_repetir': 40,
+PADRAO = {'ativo': False, 'facebook': True, 'volume_ig': 10, 'nivel_fb': -34, 'sem_repetir': 40,
           'buscas': ['motivacional', 'success', 'instrumental', 'piano', 'lofi', 'epic', 'inspiring', 'business']}
 
 
@@ -93,8 +93,8 @@ def mistura_fb(api, cfg, ig_user, escolhida, video, log=print):
         urllib.request.urlretrieve(url, trilha)
         saida = f"/tmp/fb-musica-{os.path.basename(video)}"
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', video, '-stream_loop', '-1', '-i', trilha,
-                        '-filter_complex', f"[0:a]asplit=2[voz][chave];[1:a]volume={float(c['volume_fb'])},afade=t=in:d=1[m0];"
-                                           "[m0][chave]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=500[m];"
+                        '-filter_complex', f"[0:a]asplit=2[voz][chave];[1:a]loudnorm=I={float(c['nivel_fb'])}:TP=-9:LRA=11,aresample=48000,afade=t=in:d=1[m0];"
+                                           "[m0][chave]sidechaincompress=threshold=0.05:ratio=3:attack=30:release=600[m];"
                                            "[voz][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]",
                         '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-ar', '48000',
                         '-shortest', saida], check=True, timeout=300)
