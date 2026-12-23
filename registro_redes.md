@@ -1,6 +1,6 @@
 # Registro por rede
 
-Atualizado 23/12 08:05. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **38** (2 por dia → ~19 dias)
+Atualizado 23/12 10:26. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **37** (2 por dia → ~19 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
@@ -86,7 +86,7 @@ Atualizado 23/12 08:05. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-05-20 Carrossel: Por que não financiar | carrossel | [2026-12-05](https://www.instagram.com/p/DglZ8c1DF-K/) | —   | —   | —   |
 | 2026-12-05-16 Por que não financiar | reel | [2026-12-05](https://www.instagram.com/reel/Dgk-yatRkly/) | —   | —   | —   |
 | 2026-12-05-13 Oferta tabela [500000, 750000, 1000000] | imagem | [2026-12-05](https://www.instagram.com/p/DgkmwpvmAGd/) | —   | —   | —   |
-| 2026-12-05-11 Estático: O imóvel que se paga | imagem | [2026-12-05](https://www.instagram.com/p/DgkcgdmminX/) | —   | —   | —   |
+| 2026-12-05-11 Estático: O imóvel que se paga | imagem | [2026-12-05](https://www.instagram.com/p/DgkcgdmminX/) | 📥 rascunho 2026-12-23 | —   | —   |
 | 2026-12-05-06 O imóvel que se paga | reel | [2026-12-05](https://www.instagram.com/reel/Dgj6HfPuOmV/) | 📥 rascunho 2026-12-22 | —   | —   |
 | 2026-12-04-20 Carrossel: 922 mil x 2 milhões | carrossel | [2026-12-04](https://www.instagram.com/p/Dgi1iUgDWBi/) | ✅ publicado 2026-12-22 | —   | —   |
 | 2026-12-04-16 922 mil x 2 milhões | reel | [2026-12-04](https://www.instagram.com/reel/DgiaHhcPWpN/) | ✅ publicado 2026-12-21 | —   | —   |
