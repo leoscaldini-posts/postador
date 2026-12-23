@@ -393,8 +393,9 @@ def publica_fb(item, seco=False):
     if tipo == 'reel':
         video = arqs[0]
         pp = PAGE == CFG.get('pp', {}).get('pagina')
-        mus = item.get('pp_musica' if pp else 'musica')
-        misturado = musica.mistura_fb(api, CFG, CFG['pp']['ig_user_id'] if pp else CFG['ig_user_id'], mus, video, log)
+        ig_mus = CFG['pp']['ig_user_id'] if pp else CFG['ig_user_id']
+        mus = item.get('pp_musica' if pp else 'musica') or musica.escolhe(api, CFG, ig_mus, item, 'pp_musica' if pp else 'musica', log)
+        misturado = musica.mistura_fb(api, CFG, ig_mus, mus, video, log)
         if misturado:
             video = misturado
             log(f"musica FB {item['id']}: {mus.get('titulo')} misturada no vídeo")

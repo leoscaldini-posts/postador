@@ -69,10 +69,10 @@
     "linkedin_contato": "Quer a simulação para o seu caso? Me chama no WhatsApp (12) 99707-8150."
   },
   "musica": {
-    "ativo": false,
+    "ativo": true,
     "facebook": true,
-    "volume_ig": 20,
-    "volume_fb": 0.12,
+    "volume_ig": 10,
+    "volume_fb": 0.08,
     "sem_repetir": 40,
     "buscas": [
       "motivacional",

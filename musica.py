@@ -4,7 +4,7 @@ Instagram: música da própria biblioteca do Instagram, pela API oficial de áud
 (audio_configuration no container do reel). O Instagram mostra o nome da música no reel.
 Facebook: a API de reels do Facebook não aceita música da biblioteca. Então o postador baixa a
 mesma música (só faixas livres de direitos da coleção da Meta, que vêm com download_url),
-mistura baixinho por baixo da voz e sobe o vídeo já com a trilha.
+mistura bem baixinho por baixo da voz (e abaixa mais ainda enquanto ele fala) e sobe o vídeo já com a trilha.
 
 Configuração em config.json, bloco "musica" (desligado por padrão):
   ativo           liga/desliga tudo
@@ -18,7 +18,7 @@ Grava no item: musica (perfil @leoscaldini) e pp_musica (Patrimônio Paralelo).
 import json, os, random, subprocess, urllib.request, urllib.parse
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-PADRAO = {'ativo': False, 'facebook': True, 'volume_ig': 20, 'volume_fb': 0.12, 'sem_repetir': 40,
+PADRAO = {'ativo': False, 'facebook': True, 'volume_ig': 10, 'volume_fb': 0.08, 'sem_repetir': 40,
           'buscas': ['motivacional', 'success', 'instrumental', 'piano', 'lofi', 'epic', 'inspiring', 'business']}
 
 
@@ -93,8 +93,9 @@ def mistura_fb(api, cfg, ig_user, escolhida, video, log=print):
         urllib.request.urlretrieve(url, trilha)
         saida = f"/tmp/fb-musica-{os.path.basename(video)}"
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', video, '-stream_loop', '-1', '-i', trilha,
-                        '-filter_complex', f"[1:a]volume={float(c['volume_fb'])},afade=t=in:d=1[m];"
-                                           "[0:a][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]",
+                        '-filter_complex', f"[0:a]asplit=2[voz][chave];[1:a]volume={float(c['volume_fb'])},afade=t=in:d=1[m0];"
+                                           "[m0][chave]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=500[m];"
+                                           "[voz][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]",
                         '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-ar', '48000',
                         '-shortest', saida], check=True, timeout=300)
         return saida
