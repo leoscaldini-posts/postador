@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 22/12 19:54. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **39** (2 por dia → ~20 dias)
+Atualizado 22/12 22:32. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **38** (2 por dia → ~19 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-22-20 Carrossel: Posicione onde já tem fluxo | carrossel | [2026-12-22](https://www.instagram.com/p/DhRc-znjTcQ/) | 📥 rascunho 2026-12-22 | ✅ [2026-12-22](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541314568606609408/) | —   |
 | 2026-12-22-16 Vendendo bala na avenida | reel | [2026-12-22](https://www.instagram.com/reel/DhQyPIRSxo8/) | 📥 rascunho 2026-12-22 | ✅ [2026-12-22](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541220777287921665/) | ✅ [2026-12-22](https://youtube.com/shorts/_vPAF6M8UT8) |
 | historinha-irmaos Historinha dos irmãos e os R$ 100 mil, s | carrossel | [2026-12-22](https://www.instagram.com/p/DhQeNwbJdtl/) | — nao  | — nao  | — nao  |
 | 2026-12-22-13 Oferta detalhe [950000] | imagem | [2026-12-22](https://www.instagram.com/p/DhQdQ7EDTPx/) | 📥 rascunho 2026-12-22 | ✅ [2026-12-22](https://www.linkedin.com/feed/update/urn:li:share:7541174422079066112/) | —   |
@@ -39,7 +40,7 @@ Atualizado 22/12 19:54. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-16-16 Kitnet rende 3% | reel | [2026-12-16](https://www.instagram.com/reel/DhBUD0HuUc6/) | ✅ publicado 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539043370053038080/) | ✅ [2026-12-16](https://youtube.com/shorts/i9Ic3oxqVSs) |
 | 2026-12-16-06 Airbnb em Caçapava? | reel | [2026-12-16](https://www.instagram.com/reel/DhAdgffzzrB/) | 📥 rascunho 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538923418927304705/) | ✅ [2026-12-16](https://youtube.com/shorts/YCqQjesR70Y) |
 | 2026-12-15-16 Cidade turística de trabalho | reel | [2026-12-15](https://www.instagram.com/reel/Dg-0w0nxZA3/) | 📥 rascunho 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538693063049625600/) | ✅ [2026-12-15](https://youtube.com/shorts/hCHO3ZwJmoE) |
-| 2026-12-15-11 Estático: 1 casa ou 2 apartamentos | imagem | [2026-12-15](https://www.instagram.com/p/Dg-NmRIl2rN/) | 📥 rascunho 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:share:7538606699293794304/) | —   |
+| 2026-12-15-11 Estático: 1 casa ou 2 apartamentos | imagem | [2026-12-15](https://www.instagram.com/p/Dg-NmRIl2rN/) | ✅ publicado 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:share:7538606699293794304/) | —   |
 | 2026-12-15-06 1 casa ou 2 apartamentos | reel | [2026-12-15](https://www.instagram.com/reel/Dg9-VqCoUqJ/) | ✅ publicado 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538573385518350336/) | ✅ [2026-12-15](https://youtube.com/shorts/ATJ9qJUzuzQ) |
 | 2026-12-14-20 Estático: Casa ou apartamento | imagem | [2026-12-14](https://www.instagram.com/p/Dg8qCjLl-Az/) | ✅ publicado 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:share:7538387739436679168/) | —   |
 | 2026-12-14-16 Casa é caixinha de surpresa | reel | [2026-12-14](https://www.instagram.com/reel/Dg8PdydAf7U/) | ✅ publicado 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538329516331565056/) | ✅ [2026-12-14](https://youtube.com/shorts/9dbjbJMi51c) |
@@ -85,7 +86,7 @@ Atualizado 22/12 19:54. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-05-16 Por que não financiar | reel | [2026-12-05](https://www.instagram.com/reel/Dgk-yatRkly/) | —   | —   | —   |
 | 2026-12-05-13 Oferta tabela [500000, 750000, 1000000] | imagem | [2026-12-05](https://www.instagram.com/p/DgkmwpvmAGd/) | —   | —   | —   |
 | 2026-12-05-11 Estático: O imóvel que se paga | imagem | [2026-12-05](https://www.instagram.com/p/DgkcgdmminX/) | —   | —   | —   |
-| 2026-12-05-06 O imóvel que se paga | reel | [2026-12-05](https://www.instagram.com/reel/Dgj6HfPuOmV/) | —   | —   | —   |
+| 2026-12-05-06 O imóvel que se paga | reel | [2026-12-05](https://www.instagram.com/reel/Dgj6HfPuOmV/) | 📥 rascunho 2026-12-22 | —   | —   |
 | 2026-12-04-20 Carrossel: 922 mil x 2 milhões | carrossel | [2026-12-04](https://www.instagram.com/p/Dgi1iUgDWBi/) | ✅ publicado 2026-12-22 | —   | —   |
 | 2026-12-04-16 922 mil x 2 milhões | reel | [2026-12-04](https://www.instagram.com/reel/DgiaHhcPWpN/) | ✅ publicado 2026-12-21 | —   | —   |
 | 2026-12-04-13 Oferta detalhe [500000] | imagem | [2026-12-04](https://www.instagram.com/p/DgiB-UQEURj/) | ✅ publicado 2026-12-21 | —   | —   |

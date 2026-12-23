@@ -1178,7 +1178,12 @@
   "pp_em": "2026-12-19T07:54:25-03:00",
   "pp_fb_status": "publicado",
   "pp_fb_post_id": "1488451066819619",
-  "pp_fb_link": "https://www.facebook.com/reel/1488451066819619"
+  "pp_fb_link": "https://www.facebook.com/reel/1488451066819619",
+  "tt_historico": "2026-12-22",
+  "tt_status": "rascunho",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7722305991564969985",
+  "tt_em": "2026-12-22T22:32:03-03:00"
  },
  {
   "id": "2026-12-07-t1530",
@@ -3451,7 +3456,14 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-08T20:03:53-03:00",
   "fb_post_id": "164943927543787_2217334995829999",
-  "fb_link": "https://www.facebook.com/164943927543787_2217334995829999"
+  "fb_link": "https://www.facebook.com/164943927543787_2217334995829999",
+  "pp_status": "publicado",
+  "pp_post_id": "17910270060349787",
+  "pp_link": "https://www.instagram.com/p/DhRdJrYDSRP/",
+  "pp_em": "2026-12-22T22:32:44-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122234061962875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122234061962875869"
  },
  {
   "id": "removido-v079-c01",
@@ -7999,9 +8011,23 @@
    "slides/v2/2026-12-22-20/05.jpg"
   ],
   "legenda": "Você que quer receber R$ 3 mil de aluguel todo mês...\n\nA demanda por aluguel já existe. Salva e manda pra quem quer investir.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula5-compra-locacao-12.json",
-  "tese": "aluguel_normal"
+  "tese": "aluguel_normal",
+  "post_id": "18080379149781291",
+  "link": "https://www.instagram.com/p/DhRc-znjTcQ/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-22T22:31:14-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "fb_post_id": "164943927543787_2234178447478987",
+  "fb_link": "https://www.facebook.com/164943927543787_2234178447478987",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7722305908990101556",
+  "tt_em": "2026-12-22T22:31:40-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541314568606609408/",
+  "li_id": "urn:li:ugcPost:7541314568606609408",
+  "li_em": "2026-12-22T22:31:44-03:00"
  },
  {
   "id": "removido-v030-c09",
