@@ -1,0 +1,32 @@
+name: Teste musica (nao publica)
+
+on:
+  push:
+    branches: [teste-musica]
+
+concurrency:
+  group: teste-musica
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/videos/
+            /videos/v2/aula5-compra-locacao/14-Imovel-pagando-12-por-cento.mp4
+      - name: Testar
+        env:
+          IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN }}
+          PYTHONUNBUFFERED: "1"
+        run: python3 -I teste_musica.py videos/v2/aula5-compra-locacao/14-Imovel-pagando-12-por-cento.mp4
