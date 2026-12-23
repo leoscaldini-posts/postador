@@ -30,21 +30,16 @@ def busca(user, q=None, v='v23.0'):
     if 'ERRO' in r:
         print(f'  ERRO ({v}, {q}): {r["ERRO"]}')
         return []
-    itens = r.get('data', [])
+    itens = r.get('audio') or r.get('data') or []
     print(f'  {len(itens)} músicas ({v}, busca={q!r})')
-    for i in itens[:8]:
-        print(f"   - {i.get('title')} | {i.get('display_artist')} | {int(i.get('duration_in_ms') or 0)//1000}s | id {i.get('audio_id') or i.get('id')}")
+    for i in itens[:10]:
+        print(f"   - {i.get('title')} | {i.get('display_artist')} | {int(i.get('duration_in_ms') or 0)//1000}s | anuncio {i.get('is_ads_eligible')} | id {i.get('audio_id') or i.get('id')}")
     return itens
 
 
-print('== Respostas cruas ==')
-for c in [{'audio_type':'music','user_id':IG},{'audio_type':'original_sound','user_id':IG},{'audio_type':'original_sound','user_id':IG,'search_query':'consorcio'},{'audio_type':'music','user_id':IG,'search_query':'Anitta'}]:
-    for v in ('v23.0','v24.0'):
-        print(v, c, '->', json.dumps(api('ig_audio', c, v=v), ensure_ascii=False)[:700])
-print('debug token:', json.dumps(api('me', {'fields':'id,name'}), ensure_ascii=False)[:300])
 print('== Músicas em alta (@leoscaldini) ==')
 alta = busca(IG) or busca(IG, v='v21.0')
-for q in ['motivacional', 'inspiring', 'corporate', 'piano', 'lofi', 'business']:
+for q in ['instrumental', 'piano', 'motivacional', 'lofi', 'epic', 'beat', 'success']:
     busca(IG, q)
 if PP:
     print('== Patrimônio Paralelo ==')
@@ -55,12 +50,12 @@ r = api(f'{IG}/media', {'fields': 'id,media_product_type,media_audio_type,timest
 print(json.dumps(r, ensure_ascii=False)[:800])
 
 arq = sys.argv[1] if len(sys.argv) > 1 else ''
-escolha = (busca(IG, 'inspiring') or alta)
-if arq and escolha and False:
+escolha = (busca(IG, 'instrumental') or alta)
+if arq and escolha:
     aid = escolha[0].get('audio_id') or escolha[0].get('id')
     print(f'== Container de teste com música {aid} (sem publicar) ==')
     extra = {'media_type': 'REELS', 'share_to_feed': 'true', 'caption': 'teste (não publicado)',
-             'audio_configuration': json.dumps({'audio_id': str(aid), 'audio_volume': 15, 'video_volume': 100}),
+             'audio_configuration': json.dumps({'audio_id': str(aid), 'audio_volume': 20, 'video_volume': 100}),
              'upload_type': 'resumable'}
     r = api(f'{IG}/media', extra, 'POST')
     print('criar:', json.dumps(r)[:600])
