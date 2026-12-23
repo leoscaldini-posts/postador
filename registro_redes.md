@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 23/12 12:15. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **37** (2 por dia → ~19 dias)
+Atualizado 23/12 16:19. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **37** (2 por dia → ~19 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-23-13 Oferta numero [800000] | imagem | [2026-12-23](https://www.instagram.com/p/DhTXNaaDUoG/) | 📥 rascunho 2026-12-23 | ✅ [2026-12-23](https://www.linkedin.com/feed/update/urn:li:share:7541583295797669888/) | —   |
 | 2026-12-23-11 Estático: Normal x temporada | imagem | [2026-12-23](https://www.instagram.com/p/DhS7C95jS1G/) | 📥 rascunho 2026-12-23 | ✅ [2026-12-23](https://www.linkedin.com/feed/update/urn:li:share:7541521783464579073/) | —   |
 | 2026-12-23-06 Temporada rende o dobro | reel | [2026-12-23](https://www.instagram.com/reel/DhSeieWgiLk/) | 📥 rascunho 2026-12-23 | ✅ [2026-12-23](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541458911980118016/) | ✅ [2026-12-23](https://youtube.com/shorts/iSNdkXqItw4) |
 | 2026-12-22-20 Carrossel: Posicione onde já tem fluxo | carrossel | [2026-12-22](https://www.instagram.com/p/DhRc-znjTcQ/) | 📥 rascunho 2026-12-22 | ✅ [2026-12-22](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541314568606609408/) | —   |
