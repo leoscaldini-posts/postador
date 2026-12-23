@@ -3592,7 +3592,14 @@
   "ads": {
    "status": "criado",
    "obs": "impulsionado várias vezes no incidente"
-  }
+  },
+  "pp_status": "publicado",
+  "pp_post_id": "18123531572089715",
+  "pp_link": "https://www.instagram.com/reel/DhSetePBvaM/",
+  "pp_em": "2026-12-23T08:05:50-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "1409664977739955",
+  "pp_fb_link": "https://www.facebook.com/reel/1409664977739955"
  },
  {
   "id": "removido-v081-c01",
@@ -8064,9 +8071,27 @@
    "videos/v2/aula5-compra-locacao/13-Temporada-rende-o-dobro.mp4"
   ],
   "legenda": "Você que tem um imóvel de R$ 500 mil alugado por R$ 2.500...\n\nAluguel por temporada rende o dobro.\n\nUm imóvel de R$ 500 mil numa locação normal rende R$ 2.500. Na temporada, rende R$ 5 mil. E é o dobro líquido, e você nem precisa fazer o trabalho: terceiriza.\n\nVocê já pensou em alugar por temporada? Comenta aqui.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula5-compra-locacao-13.json",
-  "tese": "aluguel_temporada"
+  "tese": "aluguel_temporada",
+  "post_id": "18134108536863661",
+  "link": "https://www.instagram.com/reel/DhSeieWgiLk/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-23T08:04:21-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "yt_status": "publicado",
+  "fb_post_id": "2072854250064908",
+  "fb_link": "https://www.facebook.com/reel/2072854250064908",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7722453633291552775",
+  "tt_em": "2026-12-23T08:05:01-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541458911980118016/",
+  "li_id": "urn:li:ugcPost:7541458911980118016",
+  "li_em": "2026-12-23T08:05:18-03:00",
+  "yt_link": "https://youtube.com/shorts/iSNdkXqItw4",
+  "yt_id": "iSNdkXqItw4",
+  "yt_em": "2026-12-23T08:05:20-03:00"
  },
  {
   "id": "removido-v054-c09",
