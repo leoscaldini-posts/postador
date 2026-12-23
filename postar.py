@@ -9,6 +9,7 @@ publica UM item vencido da fila (fila.json), o mais antigo primeiro.
   postar.py --teste ID publica agora o item ID (ignora o horário)
 """
 import json, os, sys, time, uuid, subprocess, urllib.request, urllib.parse, datetime, re, http.server, threading, socket
+import musica
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(BASE, 'config.json')))
@@ -199,14 +200,27 @@ def publica(item, sem_cta=False):
             extra['thumb_offset'] = str(item['capa_ms'])
         if item.get('colaboradores'):  # convite de collab (a pessoa aceita no app dela)
             extra['collaborators'] = json.dumps(item['colaboradores'])
+        chave_mus = 'pp_musica' if IG == CFG.get('pp', {}).get('ig_user_id') else 'musica'
+        mus = musica.escolhe(api, CFG, IG, item, chave_mus, log)
+        if mus:
+            extra['audio_configuration'] = musica.config_ig(CFG, mus)
         if tipo == 'reel_teste':
             # o upload direto (resumable) ignora o trial_params; por link o Instagram respeita
             with Hospedagem(os.path.dirname(arqs[0])) as h:
                 cid = api(f"{IG}/media", dict(extra, video_url=h.link(arqs[0])))['id']
                 espera_pronto(cid)
         else:
-            cid = sobe_video(arqs[0], extra)
-            espera_pronto(cid)
+            try:
+                cid = sobe_video(arqs[0], extra)
+                espera_pronto(cid)
+            except Exception as e:
+                if 'audio_configuration' not in extra:
+                    raise
+                log(f"musica: Instagram recusou o reel com música ({str(e)[:200]}); publicando sem música")
+                extra.pop('audio_configuration')
+                item.pop(chave_mus, None)
+                cid = sobe_video(arqs[0], extra)
+                espera_pronto(cid)
     else:
         imagens = [a for a in arqs if not a.lower().endswith(('.mp4', '.mov'))]
         pasta = os.path.commonpath([os.path.dirname(a) for a in arqs])
@@ -377,9 +391,16 @@ def publica_fb(item, seco=False):
         legenda = com_rodape(legenda)
     arqs = baixa(item['arquivos'])
     if tipo == 'reel':
+        video = arqs[0]
+        pp = PAGE == CFG.get('pp', {}).get('pagina')
+        mus = item.get('pp_musica' if pp else 'musica')
+        misturado = musica.mistura_fb(api, CFG, CFG['pp']['ig_user_id'] if pp else CFG['ig_user_id'], mus, video, log)
+        if misturado:
+            video = misturado
+            log(f"musica FB {item['id']}: {mus.get('titulo')} misturada no vídeo")
         ini = api(f"{PAGE}/video_reels", {'upload_phase': 'start'})
         vid = ini['video_id']
-        dados = open(arqs[0], 'rb').read()
+        dados = open(video, 'rb').read()
         req = urllib.request.Request(f"https://rupload.facebook.com/video-upload/v21.0/{vid}", data=dados, headers={
             'Authorization': f'OAuth {TOKEN}', 'offset': '0', 'file_size': str(len(dados))})
         try:
