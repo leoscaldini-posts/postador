@@ -207,9 +207,22 @@ def publica(item, sem_cta=False):
         if tipo == 'reel_teste' or 'audio_configuration' in extra:
             # o upload direto (resumable) ignora o trial_params e a música; por link o Instagram respeita
             try:
-                with Hospedagem(os.path.dirname(arqs[0])) as h:
-                    cid = api(f"{IG}/media", dict(extra, video_url=h.link(arqs[0])))['id']
+                rel = os.path.relpath(arqs[0], BASE)
+                link_pub = None
+                if 'audio_configuration' in extra and not rel.startswith('..'):
+                    # o túnel falhou com música (erro 2207077); o link público do GitHub funcionou
+                    link_pub = 'https://raw.githubusercontent.com/leoscaldini-posts/postador/main/' + urllib.parse.quote(rel)
+                    try:
+                        urllib.request.urlopen(urllib.request.Request(link_pub, method='HEAD'), timeout=60)
+                    except Exception:
+                        link_pub = None
+                if link_pub:
+                    cid = api(f"{IG}/media", dict(extra, video_url=link_pub))['id']
                     espera_pronto(cid)
+                else:
+                    with Hospedagem(os.path.dirname(arqs[0])) as h:
+                        cid = api(f"{IG}/media", dict(extra, video_url=h.link(arqs[0])))['id']
+                        espera_pronto(cid)
             except Exception as e:
                 if 'audio_configuration' not in extra or tipo == 'reel_teste':
                     raise
