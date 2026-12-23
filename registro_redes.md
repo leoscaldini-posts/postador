@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 23/12 16:19. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **37** (2 por dia → ~19 dias)
+Atualizado 23/12 16:38. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **37** (2 por dia → ~19 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-23-16 Imóvel pagando só 12,5% | reel | [2026-12-23](https://www.instagram.com/reel/DhTZRKVgp-T/) | 📥 rascunho 2026-12-23 | ✅ [2026-12-23](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541588105448034305/) | ✅ [2026-12-23](https://youtube.com/shorts/hCRzGizLea8) |
 | 2026-12-23-13 Oferta numero [800000] | imagem | [2026-12-23](https://www.instagram.com/p/DhTXNaaDUoG/) | 📥 rascunho 2026-12-23 | ✅ [2026-12-23](https://www.linkedin.com/feed/update/urn:li:share:7541583295797669888/) | —   |
 | 2026-12-23-11 Estático: Normal x temporada | imagem | [2026-12-23](https://www.instagram.com/p/DhS7C95jS1G/) | 📥 rascunho 2026-12-23 | ✅ [2026-12-23](https://www.linkedin.com/feed/update/urn:li:share:7541521783464579073/) | —   |
 | 2026-12-23-06 Temporada rende o dobro | reel | [2026-12-23](https://www.instagram.com/reel/DhSeieWgiLk/) | 📥 rascunho 2026-12-23 | ✅ [2026-12-23](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541458911980118016/) | ✅ [2026-12-23](https://youtube.com/shorts/iSNdkXqItw4) |
