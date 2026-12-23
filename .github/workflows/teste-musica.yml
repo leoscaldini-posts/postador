@@ -25,6 +25,8 @@ jobs:
             /*
             !/videos/
             /videos/v2/aula5-compra-locacao/14-Imovel-pagando-12-por-cento.mp4
+      - name: Instalar ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
       - name: Testar
         env:
           IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN }}
