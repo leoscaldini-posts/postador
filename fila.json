@@ -4259,7 +4259,20 @@
    "termina_em": "2026-12-11T16:02:25-03:00"
   },
   "fb_post_id": "1847869976260871",
-  "fb_link": "https://www.facebook.com/reel/1847869976260871"
+  "fb_link": "https://www.facebook.com/reel/1847869976260871",
+  "pp_musica": {
+   "audio_id": "1579707270435903",
+   "titulo": "On & On",
+   "artista": "Giulio Cercato",
+   "busca": "motivacional"
+  },
+  "pp_status": "publicado",
+  "pp_post_id": "18023745998970788",
+  "pp_link": "https://www.instagram.com/reel/DhV7WLRKDf3/",
+  "pp_em": "2026-12-24T16:14:01-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "1522709083287762",
+  "pp_fb_link": "https://www.facebook.com/reel/1522709083287762"
  },
  {
   "id": "removido-ouro-2026-12-10-t1730",
@@ -8628,9 +8641,33 @@
    "videos/v2/aula5-compra-locacao/16-Comprar-normal-fecha-no-vermelho.mp4"
   ],
   "legenda": "Você que coloca R$ 1.450 por mês no imóvel alugado...\n\nComprar normal pra alugar normal: o mês fecha no vermelho.\n\nNa locação basicona de 30 meses, eu paguei 46% e o inquilino pagou 53%. É bom pra caramba. Só que, mês a mês, entra o aluguel, sai a parcela do consórcio, o imposto e a reserva de vacância, e eu ainda gasto R$ 1.450 por mês. Ele não tá se pagando sozinho.\n\nVocê sabia que dava pra fazer melhor? Comenta aqui.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula5-compra-locacao-16.json",
-  "tese": "aluguel_normal"
+  "tese": "aluguel_normal",
+  "musica": {
+   "audio_id": "607917953812167",
+   "titulo": "The Simple Life",
+   "artista": "Dhruv Goel",
+   "busca": "lofi"
+  },
+  "post_id": "17898945144686305",
+  "link": "https://www.instagram.com/reel/DhV7H_jhe9J/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-24T16:12:02-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "yt_status": "publicado",
+  "fb_post_id": "1857612342147653",
+  "fb_link": "https://www.facebook.com/reel/1857612342147653",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7722950349530712082",
+  "tt_em": "2026-12-24T16:12:54-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541944080591814657/",
+  "li_id": "urn:li:ugcPost:7541944080591814657",
+  "li_em": "2026-12-24T16:13:11-03:00",
+  "yt_link": "https://youtube.com/shorts/OVF8UCJ9wVU",
+  "yt_id": "OVF8UCJ9wVU",
+  "yt_em": "2026-12-24T16:13:13-03:00"
  },
  {
   "id": "removido-v054-c11",
