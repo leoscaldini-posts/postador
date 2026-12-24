@@ -1,0 +1,13 @@
+name: Teste audio carrossel
+on:
+  push:
+    branches: [teste-audio-carrossel]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "/*\n!/videos/\n!/slides/", sparse-checkout-cone-mode: false}
+      - run: python3 teste_audio_carrossel.py
+        env:
+          IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN }}
