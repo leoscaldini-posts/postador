@@ -4135,7 +4135,14 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-10T12:32:35-03:00",
   "fb_post_id": "164943927543787_2219318595631639",
-  "fb_link": "https://www.facebook.com/164943927543787_2219318595631639"
+  "fb_link": "https://www.facebook.com/164943927543787_2219318595631639",
+  "pp_status": "publicado",
+  "pp_post_id": "18085152881563301",
+  "pp_link": "https://www.instagram.com/p/DhVmKcNEWgR/",
+  "pp_em": "2026-12-24T13:08:26-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122234330660875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122234330660875869"
  },
  {
   "id": "2026-12-08-t0830",
@@ -13705,6 +13712,9 @@
    "slides/historinha-festa-ou-casa/12.jpg",
    "slides/historinha-festa-ou-casa/13.jpg"
   ],
-  "status": "pendente"
+  "status": "publicado",
+  "post_id": "18060514928814802",
+  "link": "https://www.instagram.com/p/DhVmIfUkRgy/",
+  "publicado_em": "2026-12-24T13:08:06-03:00"
  }
 ]

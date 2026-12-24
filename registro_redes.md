@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 24/12 12:14. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **35** (2 por dia → ~18 dias)
+Atualizado 24/12 13:08. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **35** (2 por dia → ~18 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| historinha-festa-ou-casa Historinha festa ou casa, sem capa (MÁQU | carrossel | [2026-12-24](https://www.instagram.com/p/DhVmIfUkRgy/) | — nao  | — nao  | — nao  |
 | 2026-12-24-11 Carrossel: Caçapava ou Ubatuba | carrossel | [2026-12-24](https://www.instagram.com/p/DhVflLBDTi3/) | 📥 rascunho 2026-12-24 | ✅ [2026-12-24](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541884078262943744/) | —   |
 | 2026-12-24-06 Caçapava ou Ubatuba | reel | [2026-12-24](https://www.instagram.com/reel/DhVEbr3AbtW/) | 📥 rascunho 2026-12-24 | ✅ [2026-12-24](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541823748975382528/) | ✅ [2026-12-24](https://youtube.com/shorts/Ipi8_zHx4Hc) |
 | 2026-12-23-20 Estático: O inquilino paga 87,5% | imagem | [2026-12-23](https://www.instagram.com/p/DhTwNyXDXzW/) | 📥 rascunho 2026-12-23 | ✅ [2026-12-23](https://www.linkedin.com/feed/update/urn:li:share:7541638308469272578/) | —   |
@@ -92,8 +93,8 @@ Atualizado 24/12 12:14. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-05-20 Carrossel: Por que não financiar | carrossel | [2026-12-05](https://www.instagram.com/p/DglZ8c1DF-K/) | —   | —   | —   |
 | 2026-12-05-16 Por que não financiar | reel | [2026-12-05](https://www.instagram.com/reel/Dgk-yatRkly/) | 📥 rascunho 2026-12-24 | —   | —   |
 | 2026-12-05-13 Oferta tabela [500000, 750000, 1000000] | imagem | [2026-12-05](https://www.instagram.com/p/DgkmwpvmAGd/) | 📥 rascunho 2026-12-23 | —   | —   |
-| 2026-12-05-11 Estático: O imóvel que se paga | imagem | [2026-12-05](https://www.instagram.com/p/DgkcgdmminX/) | 📥 rascunho 2026-12-23 | —   | —   |
-| 2026-12-05-06 O imóvel que se paga | reel | [2026-12-05](https://www.instagram.com/reel/Dgj6HfPuOmV/) | 📥 rascunho 2026-12-22 | —   | —   |
+| 2026-12-05-11 Estático: O imóvel que se paga | imagem | [2026-12-05](https://www.instagram.com/p/DgkcgdmminX/) | ✅ publicado 2026-12-23 | —   | —   |
+| 2026-12-05-06 O imóvel que se paga | reel | [2026-12-05](https://www.instagram.com/reel/Dgj6HfPuOmV/) | ✅ publicado 2026-12-22 | —   | —   |
 | 2026-12-04-20 Carrossel: 922 mil x 2 milhões | carrossel | [2026-12-04](https://www.instagram.com/p/Dgi1iUgDWBi/) | ✅ publicado 2026-12-22 | —   | —   |
 | 2026-12-04-16 922 mil x 2 milhões | reel | [2026-12-04](https://www.instagram.com/reel/DgiaHhcPWpN/) | ✅ publicado 2026-12-21 | —   | —   |
 | 2026-12-04-13 Oferta detalhe [500000] | imagem | [2026-12-04](https://www.instagram.com/p/DgiB-UQEURj/) | ✅ publicado 2026-12-21 | —   | —   |
