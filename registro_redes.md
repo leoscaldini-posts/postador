@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 24/12 17:58. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **35** (2 por dia → ~18 dias)
+Atualizado 24/12 20:01. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **35** (2 por dia → ~18 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-24-20 Carrossel: Comprar normal fecha no verme | carrossel | [2026-12-24](https://www.instagram.com/p/DhWVX3ODRHz/) | 📥 rascunho 2026-12-24 | ✅ [2026-12-24](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542001658537578496/) | —   |
 | 2026-12-24-16 Comprar normal fecha no vermelho | reel | [2026-12-24](https://www.instagram.com/reel/DhV7H_jhe9J/) | 📥 rascunho 2026-12-24 | ✅ [2026-12-24](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541944080591814657/) | ✅ [2026-12-24](https://youtube.com/shorts/OVF8UCJ9wVU) |
 | 2026-12-24-13 Oferta detalhe [1000000] | imagem | [2026-12-24](https://www.instagram.com/p/DhVs4LBnzw-/) | 📥 rascunho 2026-12-24 | ✅ [2026-12-24](https://www.linkedin.com/feed/update/urn:li:share:7541912559055192065/) | —   |
 | historinha-festa-ou-casa Historinha festa ou casa, sem capa (MÁQU | carrossel | [2026-12-24](https://www.instagram.com/p/DhVmIfUkRgy/) | — nao  | — nao  | — nao  |
@@ -49,7 +50,7 @@ Atualizado 24/12 17:58. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-16-animado Financiamento x consórcio: a conta que n | reel | [2026-12-16](https://www.instagram.com/reel/DhBtNRRyefp/) | ✅ publicado 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539098661260165120/) | ✅ [2026-12-16](https://youtube.com/shorts/YIwUd7CMidY) |
 | 2026-12-16-16 Kitnet rende 3% | reel | [2026-12-16](https://www.instagram.com/reel/DhBUD0HuUc6/) | ✅ publicado 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539043370053038080/) | ✅ [2026-12-16](https://youtube.com/shorts/i9Ic3oxqVSs) |
 | 2026-12-16-06 Airbnb em Caçapava? | reel | [2026-12-16](https://www.instagram.com/reel/DhAdgffzzrB/) | 📥 rascunho 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538923418927304705/) | ✅ [2026-12-16](https://youtube.com/shorts/YCqQjesR70Y) |
-| 2026-12-15-16 Cidade turística de trabalho | reel | [2026-12-15](https://www.instagram.com/reel/Dg-0w0nxZA3/) | 📥 rascunho 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538693063049625600/) | ✅ [2026-12-15](https://youtube.com/shorts/hCHO3ZwJmoE) |
+| 2026-12-15-16 Cidade turística de trabalho | reel | [2026-12-15](https://www.instagram.com/reel/Dg-0w0nxZA3/) | ✅ publicado 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538693063049625600/) | ✅ [2026-12-15](https://youtube.com/shorts/hCHO3ZwJmoE) |
 | 2026-12-15-11 Estático: 1 casa ou 2 apartamentos | imagem | [2026-12-15](https://www.instagram.com/p/Dg-NmRIl2rN/) | ✅ publicado 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:share:7538606699293794304/) | —   |
 | 2026-12-15-06 1 casa ou 2 apartamentos | reel | [2026-12-15](https://www.instagram.com/reel/Dg9-VqCoUqJ/) | ✅ publicado 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538573385518350336/) | ✅ [2026-12-15](https://youtube.com/shorts/ATJ9qJUzuzQ) |
 | 2026-12-14-20 Estático: Casa ou apartamento | imagem | [2026-12-14](https://www.instagram.com/p/Dg8qCjLl-Az/) | ✅ publicado 2026-12-14 | ✅ [2026-12-14](https://www.linkedin.com/feed/update/urn:li:share:7538387739436679168/) | —   |
