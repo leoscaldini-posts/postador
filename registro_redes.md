@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 24/12 13:08. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **35** (2 por dia → ~18 dias)
+Atualizado 24/12 14:07. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **35** (2 por dia → ~18 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-24-13 Oferta detalhe [1000000] | imagem | [2026-12-24](https://www.instagram.com/p/DhVs4LBnzw-/) | 📥 rascunho 2026-12-24 | ✅ [2026-12-24](https://www.linkedin.com/feed/update/urn:li:share:7541912559055192065/) | —   |
 | historinha-festa-ou-casa Historinha festa ou casa, sem capa (MÁQU | carrossel | [2026-12-24](https://www.instagram.com/p/DhVmIfUkRgy/) | — nao  | — nao  | — nao  |
 | 2026-12-24-11 Carrossel: Caçapava ou Ubatuba | carrossel | [2026-12-24](https://www.instagram.com/p/DhVflLBDTi3/) | 📥 rascunho 2026-12-24 | ✅ [2026-12-24](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541884078262943744/) | —   |
 | 2026-12-24-06 Caçapava ou Ubatuba | reel | [2026-12-24](https://www.instagram.com/reel/DhVEbr3AbtW/) | 📥 rascunho 2026-12-24 | ✅ [2026-12-24](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541823748975382528/) | ✅ [2026-12-24](https://youtube.com/shorts/Ipi8_zHx4Hc) |
