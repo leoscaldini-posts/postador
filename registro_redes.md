@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 24/12 10:26. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **35** (2 por dia → ~18 dias)
+Atualizado 24/12 12:14. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **35** (2 por dia → ~18 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-24-11 Carrossel: Caçapava ou Ubatuba | carrossel | [2026-12-24](https://www.instagram.com/p/DhVflLBDTi3/) | 📥 rascunho 2026-12-24 | ✅ [2026-12-24](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541884078262943744/) | —   |
 | 2026-12-24-06 Caçapava ou Ubatuba | reel | [2026-12-24](https://www.instagram.com/reel/DhVEbr3AbtW/) | 📥 rascunho 2026-12-24 | ✅ [2026-12-24](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541823748975382528/) | ✅ [2026-12-24](https://youtube.com/shorts/Ipi8_zHx4Hc) |
 | 2026-12-23-20 Estático: O inquilino paga 87,5% | imagem | [2026-12-23](https://www.instagram.com/p/DhTwNyXDXzW/) | 📥 rascunho 2026-12-23 | ✅ [2026-12-23](https://www.linkedin.com/feed/update/urn:li:share:7541638308469272578/) | —   |
 | 2026-12-23-16 Imóvel pagando só 12,5% | reel | [2026-12-23](https://www.instagram.com/reel/DhTZRKVgp-T/) | 📥 rascunho 2026-12-23 | ✅ [2026-12-23](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541588105448034305/) | ✅ [2026-12-23](https://youtube.com/shorts/hCRzGizLea8) |

@@ -4097,7 +4097,14 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-10T11:02:24-03:00",
   "fb_post_id": "164943927543787_2219233335640165",
-  "fb_link": "https://www.facebook.com/164943927543787_2219233335640165"
+  "fb_link": "https://www.facebook.com/164943927543787_2219233335640165",
+  "pp_status": "publicado",
+  "pp_post_id": "18109514348389624",
+  "pp_link": "https://www.instagram.com/p/DhVgJAJDRkg/",
+  "pp_em": "2026-12-24T12:15:48-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122234324660875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122234324660875869"
  },
  {
   "id": "removido-ouro-2026-12-10-t1230",
@@ -8496,9 +8503,23 @@
    "slides/v2/2026-12-24-11/05.jpg"
   ],
   "legenda": "Você que quer R$ 15 mil por mês de renda com kitnet...\n\nMesma kitnet, duas cidades, duas sobras. Salva esse.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula5-compra-locacao-15.json",
-  "tese": "aluguel_temporada"
+  "tese": "aluguel_temporada",
+  "post_id": "17966714835311873",
+  "link": "https://www.instagram.com/p/DhVflLBDTi3/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-24T12:10:56-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "fb_post_id": "164943927543787_2235918580638307",
+  "fb_link": "https://www.facebook.com/164943927543787_2235918580638307",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7722888236032395285",
+  "tt_em": "2026-12-24T12:14:42-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541884078262943744/",
+  "li_id": "urn:li:ugcPost:7541884078262943744",
+  "li_em": "2026-12-24T12:14:46-03:00"
  },
  {
   "id": "removido-ouro-2026-12-24-t1230",
