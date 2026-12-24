@@ -1,6 +1,6 @@
 # Registro por rede
 
-Atualizado 24/12 08:15. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **36** (2 por dia → ~18 dias)
+Atualizado 24/12 10:26. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **35** (2 por dia → ~18 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
@@ -89,7 +89,7 @@ Atualizado 24/12 08:15. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-06-11 Carrossel: R$ 1,2 milhão no lixo | carrossel | [2026-12-06](https://www.instagram.com/p/DgnBX_cGtov/) | —   | —   | —   |
 | 2026-12-06-06 R$ 1,2 milhão no lixo | reel | [2026-12-06](https://www.instagram.com/reel/Dgme6AwsQ6M/) | —   | —   | —   |
 | 2026-12-05-20 Carrossel: Por que não financiar | carrossel | [2026-12-05](https://www.instagram.com/p/DglZ8c1DF-K/) | —   | —   | —   |
-| 2026-12-05-16 Por que não financiar | reel | [2026-12-05](https://www.instagram.com/reel/Dgk-yatRkly/) | —   | —   | —   |
+| 2026-12-05-16 Por que não financiar | reel | [2026-12-05](https://www.instagram.com/reel/Dgk-yatRkly/) | 📥 rascunho 2026-12-24 | —   | —   |
 | 2026-12-05-13 Oferta tabela [500000, 750000, 1000000] | imagem | [2026-12-05](https://www.instagram.com/p/DgkmwpvmAGd/) | 📥 rascunho 2026-12-23 | —   | —   |
 | 2026-12-05-11 Estático: O imóvel que se paga | imagem | [2026-12-05](https://www.instagram.com/p/DgkcgdmminX/) | 📥 rascunho 2026-12-23 | —   | —   |
 | 2026-12-05-06 O imóvel que se paga | reel | [2026-12-05](https://www.instagram.com/reel/Dgj6HfPuOmV/) | 📥 rascunho 2026-12-22 | —   | —   |
