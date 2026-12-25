@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 25/12 10:18. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **33** (2 por dia → ~17 dias)
+Atualizado 25/12 12:03. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **33** (2 por dia → ~17 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-25-11 Estático: Arrematar e alugar normal | imagem | [2026-12-25](https://www.instagram.com/p/DhYDSdUGohV/) | 📥 rascunho 2026-12-25 | ✅ [2026-12-25](https://www.linkedin.com/feed/update/urn:li:share:7542243657907834880/) | —   |
 | historinha-passageiro-natal Historinha passageiro do Natal, sem capa | carrossel | [2026-12-25](https://www.instagram.com/p/DhX3gHkGFMv/) | — nao  | — nao  | — nao  |
 | 2026-12-25-06 Arrematar e alugar normal | reel | [2026-12-25](https://www.instagram.com/reel/DhXoCUAt5lK/) | 📥 rascunho 2026-12-25 | ✅ [2026-12-25](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542183605003911168/) | ✅ [2026-12-25](https://youtube.com/shorts/KqjJoJOxkKM) |
 | 2026-12-24-20 Carrossel: Comprar normal fecha no verme | carrossel | [2026-12-24](https://www.instagram.com/p/DhWVX3ODRHz/) | 📥 rascunho 2026-12-24 | ✅ [2026-12-24](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542001658537578496/) | —   |

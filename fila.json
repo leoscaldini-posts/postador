@@ -4591,7 +4591,14 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-11T10:58:06-03:00",
   "fb_post_id": "164943927543787_2220444015519097",
-  "fb_link": "https://www.facebook.com/164943927543787_2220444015519097"
+  "fb_link": "https://www.facebook.com/164943927543787_2220444015519097",
+  "pp_status": "publicado",
+  "pp_post_id": "18124179275091092",
+  "pp_link": "https://www.instagram.com/p/DhYDlDbmhvT/",
+  "pp_em": "2026-12-25T12:03:57-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122234457770875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122234457770875869"
  },
  {
   "id": "removido-v018-c02",
@@ -8832,9 +8839,23 @@
    "slides/v2/2026-12-25-11/01.jpg"
   ],
   "legenda": "Você que quer arrematar e alugar aportando só R$ 600 por mês...\n\nNo leilão, o inquilino paga 75% do imóvel. Salva esse.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula5-compra-locacao-17.json",
-  "tese": "leilao"
+  "tese": "leilao",
+  "post_id": "17899280394621611",
+  "link": "https://www.instagram.com/p/DhYDSdUGohV/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-25T12:01:26-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "fb_post_id": "164943927543787_2237081867188645",
+  "fb_link": "https://www.facebook.com/164943927543787_2237081867188645",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7723256903761446918",
+  "tt_em": "2026-12-25T12:03:34-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7542243657907834880/",
+  "li_id": "urn:li:share:7542243657907834880",
+  "li_em": "2026-12-25T12:03:36-03:00"
  },
  {
   "id": "2026-12-25-13",
