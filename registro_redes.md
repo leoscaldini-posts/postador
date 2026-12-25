@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 25/12 08:05. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **34** (2 por dia → ~17 dias)
+Atualizado 25/12 10:18. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **33** (2 por dia → ~17 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| historinha-passageiro-natal Historinha passageiro do Natal, sem capa | carrossel | [2026-12-25](https://www.instagram.com/p/DhX3gHkGFMv/) | — nao  | — nao  | — nao  |
 | 2026-12-25-06 Arrematar e alugar normal | reel | [2026-12-25](https://www.instagram.com/reel/DhXoCUAt5lK/) | 📥 rascunho 2026-12-25 | ✅ [2026-12-25](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542183605003911168/) | ✅ [2026-12-25](https://youtube.com/shorts/KqjJoJOxkKM) |
 | 2026-12-24-20 Carrossel: Comprar normal fecha no verme | carrossel | [2026-12-24](https://www.instagram.com/p/DhWVX3ODRHz/) | 📥 rascunho 2026-12-24 | ✅ [2026-12-24](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542001658537578496/) | —   |
 | 2026-12-24-16 Comprar normal fecha no vermelho | reel | [2026-12-24](https://www.instagram.com/reel/DhV7H_jhe9J/) | 📥 rascunho 2026-12-24 | ✅ [2026-12-24](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541944080591814657/) | ✅ [2026-12-24](https://youtube.com/shorts/OVF8UCJ9wVU) |
@@ -93,7 +94,7 @@ Atualizado 25/12 08:05. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-06-16 O financiado não se paga | reel | [2026-12-06](https://www.instagram.com/reel/DgnjkbpPPqc/) | —   | —   | —   |
 | 2026-12-06-13 Oferta detalhe [550000] | imagem | [2026-12-06](https://www.instagram.com/p/DgnLt3cDDwg/) | —   | —   | —   |
 | 2026-12-06-11 Carrossel: R$ 1,2 milhão no lixo | carrossel | [2026-12-06](https://www.instagram.com/p/DgnBX_cGtov/) | —   | —   | —   |
-| 2026-12-06-06 R$ 1,2 milhão no lixo | reel | [2026-12-06](https://www.instagram.com/reel/Dgme6AwsQ6M/) | —   | —   | —   |
+| 2026-12-06-06 R$ 1,2 milhão no lixo | reel | [2026-12-06](https://www.instagram.com/reel/Dgme6AwsQ6M/) | 📥 rascunho 2026-12-25 | —   | —   |
 | 2026-12-05-20 Carrossel: Por que não financiar | carrossel | [2026-12-05](https://www.instagram.com/p/DglZ8c1DF-K/) | 📥 rascunho 2026-12-24 | —   | —   |
 | 2026-12-05-16 Por que não financiar | reel | [2026-12-05](https://www.instagram.com/reel/Dgk-yatRkly/) | ✅ publicado 2026-12-24 | —   | —   |
 | 2026-12-05-13 Oferta tabela [500000, 750000, 1000000] | imagem | [2026-12-05](https://www.instagram.com/p/DgkmwpvmAGd/) | ✅ publicado 2026-12-23 | —   | —   |
