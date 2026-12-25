@@ -4466,7 +4466,20 @@
    "termina_em": "2026-12-12T06:02:04-03:00"
   },
   "fb_post_id": "1102500242835798",
-  "fb_link": "https://www.facebook.com/reel/1102500242835798"
+  "fb_link": "https://www.facebook.com/reel/1102500242835798",
+  "pp_musica": {
+   "audio_id": "1105679376462286",
+   "titulo": "Work",
+   "artista": "Chela Rivas",
+   "busca": "business"
+  },
+  "pp_status": "publicado",
+  "pp_post_id": "17964229932014663",
+  "pp_link": "https://www.instagram.com/reel/DhXoVq3NLQY/",
+  "pp_em": "2026-12-25T08:06:16-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "1240293921995481",
+  "pp_fb_link": "https://www.facebook.com/reel/1240293921995481"
  },
  {
   "id": "2026-12-10-t0700",
@@ -8764,9 +8777,33 @@
    "videos/v2/aula5-compra-locacao/17-Arrematar-e-alugar-normal.mp4"
   ],
   "legenda": "Você que quer arrematar e alugar aportando só R$ 600 por mês...\n\nArrematou no leilão e alugou normal? Olha a conta.\n\nNum contrato de 30 meses, eu pago 24,7% do imóvel e o inquilino paga 75%. Ainda aporto cerca de R$ 600 por mês, R$ 595 pra ser exato. Deixa de ser bom investimento? Não, é excelente. Mas se dá pra potencializar, não é melhor?\n\nComenta \"quero\" se você quer ver como potencializar.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula5-compra-locacao-17.json",
-  "tese": "leilao"
+  "tese": "leilao",
+  "musica": {
+   "audio_id": "2477944699150252",
+   "titulo": "Peaceful Piano",
+   "artista": "Dr. Pheel",
+   "busca": "piano"
+  },
+  "post_id": "18115934153188344",
+  "link": "https://www.instagram.com/reel/DhXoCUAt5lK/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-25T08:03:55-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "yt_status": "publicado",
+  "fb_post_id": "1499439204934706",
+  "fb_link": "https://www.facebook.com/reel/1499439204934706",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7723195083331504148",
+  "tt_em": "2026-12-25T08:04:40-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7542183605003911168/",
+  "li_id": "urn:li:ugcPost:7542183605003911168",
+  "li_em": "2026-12-25T08:04:58-03:00",
+  "yt_link": "https://youtube.com/shorts/KqjJoJOxkKM",
+  "yt_id": "KqjJoJOxkKM",
+  "yt_em": "2026-12-25T08:05:00-03:00"
  },
  {
   "id": "removido-ouro-2026-12-25-t0830",
