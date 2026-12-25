@@ -1,6 +1,6 @@
 # Registro por rede
 
-Atualizado 24/12 20:01. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **35** (2 por dia → ~18 dias)
+Atualizado 24/12 22:29. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **34** (2 por dia → ~17 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
@@ -46,10 +46,10 @@ Atualizado 24/12 20:01. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-17-20 Carrossel: O imóvel que se paga sozinho | carrossel | [2026-12-17](https://www.instagram.com/p/DhEkgUhiWIr/) | 📥 rascunho 2026-12-17 | ✅ [2026-12-17](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539501527971880960/) | —   |
 | 2026-12-17-16 O imóvel que se paga sozinho | reel | [2026-12-17](https://www.instagram.com/reel/DhD5OynTpKG/) | 📥 rascunho 2026-12-17 | ✅ [2026-12-17](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539406609953746944/) | ✅ [2026-12-17](https://youtube.com/shorts/pkwSxgFhmZg) |
 | 2026-12-17-06 Kitnet dá trabalho? | reel | [2026-12-17](https://www.instagram.com/reel/DhDBXv5SdgY/) | 📥 rascunho 2026-12-17 | ✅ [2026-12-17](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539283733967757312/) | ✅ [2026-12-17](https://youtube.com/shorts/dONRpcd2vgM) |
-| 2026-12-16-20 Estático: Kitnet normal x temporada | imagem | [2026-12-16](https://www.instagram.com/p/DhB_nqHGn4D/) | 📥 rascunho 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:share:7539138890998321152/) | —   |
+| 2026-12-16-20 Estático: Kitnet normal x temporada | imagem | [2026-12-16](https://www.instagram.com/p/DhB_nqHGn4D/) | ✅ publicado 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:share:7539138890998321152/) | —   |
 | 2026-12-16-animado Financiamento x consórcio: a conta que n | reel | [2026-12-16](https://www.instagram.com/reel/DhBtNRRyefp/) | ✅ publicado 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539098661260165120/) | ✅ [2026-12-16](https://youtube.com/shorts/YIwUd7CMidY) |
 | 2026-12-16-16 Kitnet rende 3% | reel | [2026-12-16](https://www.instagram.com/reel/DhBUD0HuUc6/) | ✅ publicado 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539043370053038080/) | ✅ [2026-12-16](https://youtube.com/shorts/i9Ic3oxqVSs) |
-| 2026-12-16-06 Airbnb em Caçapava? | reel | [2026-12-16](https://www.instagram.com/reel/DhAdgffzzrB/) | 📥 rascunho 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538923418927304705/) | ✅ [2026-12-16](https://youtube.com/shorts/YCqQjesR70Y) |
+| 2026-12-16-06 Airbnb em Caçapava? | reel | [2026-12-16](https://www.instagram.com/reel/DhAdgffzzrB/) | ✅ publicado 2026-12-16 | ✅ [2026-12-16](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538923418927304705/) | ✅ [2026-12-16](https://youtube.com/shorts/YCqQjesR70Y) |
 | 2026-12-15-16 Cidade turística de trabalho | reel | [2026-12-15](https://www.instagram.com/reel/Dg-0w0nxZA3/) | ✅ publicado 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538693063049625600/) | ✅ [2026-12-15](https://youtube.com/shorts/hCHO3ZwJmoE) |
 | 2026-12-15-11 Estático: 1 casa ou 2 apartamentos | imagem | [2026-12-15](https://www.instagram.com/p/Dg-NmRIl2rN/) | ✅ publicado 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:share:7538606699293794304/) | —   |
 | 2026-12-15-06 1 casa ou 2 apartamentos | reel | [2026-12-15](https://www.instagram.com/reel/Dg9-VqCoUqJ/) | ✅ publicado 2026-12-15 | ✅ [2026-12-15](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538573385518350336/) | ✅ [2026-12-15](https://youtube.com/shorts/ATJ9qJUzuzQ) |
@@ -93,7 +93,7 @@ Atualizado 24/12 20:01. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-06-13 Oferta detalhe [550000] | imagem | [2026-12-06](https://www.instagram.com/p/DgnLt3cDDwg/) | —   | —   | —   |
 | 2026-12-06-11 Carrossel: R$ 1,2 milhão no lixo | carrossel | [2026-12-06](https://www.instagram.com/p/DgnBX_cGtov/) | —   | —   | —   |
 | 2026-12-06-06 R$ 1,2 milhão no lixo | reel | [2026-12-06](https://www.instagram.com/reel/Dgme6AwsQ6M/) | —   | —   | —   |
-| 2026-12-05-20 Carrossel: Por que não financiar | carrossel | [2026-12-05](https://www.instagram.com/p/DglZ8c1DF-K/) | —   | —   | —   |
+| 2026-12-05-20 Carrossel: Por que não financiar | carrossel | [2026-12-05](https://www.instagram.com/p/DglZ8c1DF-K/) | 📥 rascunho 2026-12-24 | —   | —   |
 | 2026-12-05-16 Por que não financiar | reel | [2026-12-05](https://www.instagram.com/reel/Dgk-yatRkly/) | ✅ publicado 2026-12-24 | —   | —   |
 | 2026-12-05-13 Oferta tabela [500000, 750000, 1000000] | imagem | [2026-12-05](https://www.instagram.com/p/DgkmwpvmAGd/) | ✅ publicado 2026-12-23 | —   | —   |
 | 2026-12-05-11 Estático: O imóvel que se paga | imagem | [2026-12-05](https://www.instagram.com/p/DgkcgdmminX/) | ✅ publicado 2026-12-23 | —   | —   |

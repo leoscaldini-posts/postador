@@ -1667,7 +1667,12 @@
   "pp_em": "2026-12-19T22:23:04-03:00",
   "pp_fb_status": "publicado",
   "pp_fb_post_id": "677009262158621_122233667186875869",
-  "pp_fb_link": "https://www.facebook.com/677009262158621_122233667186875869"
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122233667186875869",
+  "tt_historico": "2026-12-24",
+  "tt_status": "rascunho",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7723047026660870151",
+  "tt_em": "2026-12-24T22:29:39-03:00"
  },
  {
   "id": "removido-ouro-2026-12-05-t2130",
@@ -4367,7 +4372,14 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-10T20:02:00-03:00",
   "fb_post_id": "164943927543787_2219739685589530",
-  "fb_link": "https://www.facebook.com/164943927543787_2219739685589530"
+  "fb_link": "https://www.facebook.com/164943927543787_2219739685589530",
+  "pp_status": "publicado",
+  "pp_post_id": "18018523077003416",
+  "pp_link": "https://www.instagram.com/p/DhWmd2bCQJf/",
+  "pp_em": "2026-12-24T22:30:20-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122234382200875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122234382200875869"
  },
  {
   "id": "removido-ouro-2026-12-10-t2130",
