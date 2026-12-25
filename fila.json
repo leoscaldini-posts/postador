@@ -4642,7 +4642,14 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-11T12:31:45-03:00",
   "fb_post_id": "164943927543787_2220553538841478",
-  "fb_link": "https://www.facebook.com/164943927543787_2220553538841478"
+  "fb_link": "https://www.facebook.com/164943927543787_2220553538841478",
+  "pp_status": "publicado",
+  "pp_post_id": "18085851164719796",
+  "pp_link": "https://www.instagram.com/p/DhYQ4tQGhve/",
+  "pp_em": "2026-12-25T14:00:09-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122234468732875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122234468732875869"
  },
  {
   "id": "2026-12-09-t0700",
@@ -8866,8 +8873,22 @@
    "slides/2026-12-25-13/01.jpg"
   ],
   "legenda": "Você que paga aluguel há anos: compara quanto fica a parcela 👇\n\n🔸 R$ 700 mil: de R$ 3.951,82 por R$ 2.520,00/mês até contemplar\n🔸 R$ 850 mil: de R$ 4.798,64 por R$ 3.060,00/mês até contemplar\n🔸 R$ 1 milhão: de R$ 5.645,46 por R$ 3.600,00/mês até contemplar\n\nCom lance embutido de 20%, você libera o crédito sem tirar dinheiro do bolso.\nPra morar, alugar, arrematar em leilão, reformar ou construir.\n\n📌 Sem entrada e sem taxa de adesão\n📌 Custo efetivo de 1,76% ao ano\n📌 Prazo de 220 meses\n\nComece agora e aumente o valor depois.\n👉 Me chama no WhatsApp: (12) 99707-8150 ou comenta \"IMÓVEL\" que eu te mando a simulação.\n\n#consorcio #consorcioimobiliario #ademicon #imovel #investimentoimobiliario #rendapassiva #alavancagempatrimonial #saojosedoscampos",
-  "status": "pendente",
-  "origem": "oferta"
+  "status": "publicado",
+  "origem": "oferta",
+  "post_id": "18028557662718512",
+  "link": "https://www.instagram.com/p/DhYQzv0GnzG/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-25T13:59:33-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "fb_post_id": "164943927543787_2237189237177908",
+  "fb_link": "https://www.facebook.com/164943927543787_2237189237177908",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7723286972417132551",
+  "tt_em": "2026-12-25T13:59:54-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7542272930458546176/",
+  "li_id": "urn:li:share:7542272930458546176",
+  "li_em": "2026-12-25T13:59:55-03:00"
  },
  {
   "id": "2026-12-25-16",
