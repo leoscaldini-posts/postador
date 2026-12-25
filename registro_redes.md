@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 25/12 13:59. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **33** (2 por dia → ~17 dias)
+Atualizado 25/12 16:09. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **33** (2 por dia → ~17 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-25-16 Faz na sua cidade | reel | [2026-12-25](https://www.instagram.com/reel/DhYfiSEqPDr/) | 📥 rascunho 2026-12-25 | ✅ [2026-12-25](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542305526668419072/) | ✅ [2026-12-25](https://youtube.com/shorts/fc29NPACYU4) |
 | 2026-12-25-13 Oferta tabela [700000, 850000, 1000000] | imagem | [2026-12-25](https://www.instagram.com/p/DhYQzv0GnzG/) | 📥 rascunho 2026-12-25 | ✅ [2026-12-25](https://www.linkedin.com/feed/update/urn:li:share:7542272930458546176/) | —   |
 | 2026-12-25-11 Estático: Arrematar e alugar normal | imagem | [2026-12-25](https://www.instagram.com/p/DhYDSdUGohV/) | 📥 rascunho 2026-12-25 | ✅ [2026-12-25](https://www.linkedin.com/feed/update/urn:li:share:7542243657907834880/) | —   |
 | historinha-passageiro-natal Historinha passageiro do Natal, sem capa | carrossel | [2026-12-25](https://www.instagram.com/p/DhX3gHkGFMv/) | — nao  | — nao  | — nao  |
