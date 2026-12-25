@@ -13822,7 +13822,7 @@
   "yt_status": "nao",
   "fb_status": "nao",
   "id": "historinha-professor",
-  "quando": "2026-12-26T09:55:00-03:00",
+  "quando": "2026-12-28T09:55:00-03:00",
   "titulo": "Historinha professor de matemática, sem capa (MÁQUINA)",
   "arquivos": [
    "slides/historinha-professor/01.jpg",
@@ -13840,7 +13840,7 @@
    "slides/historinha-professor/13.jpg"
   ],
   "legenda": "Em 2006, o professor Hélio ensinava juros compostos numa escola pública. Um menino da primeira fileira, o Davi, perguntou como a mãe dele saía dos juros. O professor ficou um ano depois da aula ensinando ele, de graça.\n\nUm dia, o Davi fechou o caderno e perguntou: \"E o senhor, professor? Já fez essa conta pro senhor?\"\n\nEle não tinha feito. Tinha 50 anos e pagava aluguel. Naquela noite, fez a conta da aposentadoria e ela não fechava.\n\nO colega dele disse para deixar isso para quando se aposentasse. O Hélio entrou numa carta de crédito enquanto ainda tinha salário: parcela de um lado, dinheiro guardado para o lance do outro. Anos depois, ainda dando aula, pegou a chave da casa dele.\n\nVinte anos depois, aposentado, recebeu o Davi no portão da própria casa. O colega se aposentou. O aluguel dele, não.\n\nAposentadoria não é hora de começar a conta. É hora de colher.\n\nSe você é da minoria que leu até aqui: comente MÁQUINA que eu te mando no direct 1h30 de aula gratuita sobre como construir patrimônio com carta de crédito.\n\nHistória ilustrativa.",
-  "status": "pendente"
+  "status": "aguardando_ok"
  },
  {
   "tipo": "carrossel",
@@ -13852,7 +13852,7 @@
   "yt_status": "nao",
   "fb_status": "nao",
   "id": "historinha-barbeiro",
-  "quando": "2026-12-27T09:55:00-03:00",
+  "quando": "2026-12-26T09:55:00-03:00",
   "titulo": "Historinha barbeiro e o ponto, sem capa (MÁQUINA)",
   "arquivos": [
    "slides/historinha-barbeiro/01.jpg",
@@ -13882,7 +13882,7 @@
   "yt_status": "nao",
   "fb_status": "nao",
   "id": "historinha-consorcio-furada",
-  "quando": "2026-12-28T09:55:00-03:00",
+  "quando": "2026-12-27T09:55:00-03:00",
   "titulo": "Historinha consórcio é furada, sem capa (MÁQUINA)",
   "arquivos": [
    "slides/historinha-consorcio-furada/01.jpg",
