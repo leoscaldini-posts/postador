@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 26/12 10:14. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **31** (2 por dia → ~16 dias)
+Atualizado 26/12 11:55. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **31** (2 por dia → ~16 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-26-11 Carrossel: A bola da vez é kitnet | carrossel | [2026-12-26](https://www.instagram.com/p/DhanXk4jlRh/) | 📥 rascunho 2026-12-26 | ✅ [2026-12-26](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542604035556765696/) | —   |
 | historinha-barbeiro Historinha barbeiro e o ponto, sem capa  | carrossel | [2026-12-26](https://www.instagram.com/p/Dhab3F4jdaR/) | — nao  | — nao  | — nao  |
 | 2026-12-26-06 A bola da vez é kitnet | reel | [2026-12-26](https://www.instagram.com/reel/DhaLuKLo0Qn/) | 📥 rascunho 2026-12-26 | ✅ [2026-12-26](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542543478052970496/) | ✅ [2026-12-26](https://youtube.com/shorts/nGSux0rL40k) |
 | 2026-12-25-20 Estático: Faz na sua cidade | imagem | [2026-12-25](https://www.instagram.com/p/DhY5i4AlO5f/) | 📥 rascunho 2026-12-25 | ✅ [2026-12-25](https://www.linkedin.com/feed/update/urn:li:share:7542362505512288256/) | —   |
