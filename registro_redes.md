@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 26/12 00:03. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **32** (2 por dia → ~16 dias)
+Atualizado 26/12 07:55. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **32** (2 por dia → ~16 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-26-06 A bola da vez é kitnet | reel | [2026-12-26](https://www.instagram.com/reel/DhaLuKLo0Qn/) | 📥 rascunho 2026-12-26 | ✅ [2026-12-26](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542543478052970496/) | ✅ [2026-12-26](https://youtube.com/shorts/nGSux0rL40k) |
 | 2026-12-25-20 Estático: Faz na sua cidade | imagem | [2026-12-25](https://www.instagram.com/p/DhY5i4AlO5f/) | 📥 rascunho 2026-12-25 | ✅ [2026-12-25](https://www.linkedin.com/feed/update/urn:li:share:7542362505512288256/) | —   |
 | 2026-12-25-16 Faz na sua cidade | reel | [2026-12-25](https://www.instagram.com/reel/DhYfiSEqPDr/) | 📥 rascunho 2026-12-25 | ✅ [2026-12-25](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542305526668419072/) | ✅ [2026-12-25](https://youtube.com/shorts/fc29NPACYU4) |
 | 2026-12-25-13 Oferta tabela [700000, 850000, 1000000] | imagem | [2026-12-25](https://www.instagram.com/p/DhYQzv0GnzG/) | 📥 rascunho 2026-12-25 | ✅ [2026-12-25](https://www.linkedin.com/feed/update/urn:li:share:7542272930458546176/) | —   |
