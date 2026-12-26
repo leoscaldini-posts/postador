@@ -24,6 +24,9 @@ def normaliza(txt):
 def quer(txt, camp=None):
     camp = CTA if camp is None else camp
     t = normaliza(txt)
+    if camp.get('max_palavras'):  # palavra comum: só vale palavra inteira, em comentário curto
+        ps = t.split()
+        return len(ps) <= camp['max_palavras'] and any(normaliza(p) in ps for p in camp.get('palavras', []))
     return any(normaliza(p) in t or normaliza(p).replace(' ', '') in t.replace(' ', '') for p in camp.get('palavras', ['eu quero']))
 
 
