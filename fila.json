@@ -10420,10 +10420,37 @@
    "videos/v2/aula6-escada/06-Fora-da-roda-dos-ratos.mp4"
   ],
   "legenda": "Você que quer um patrimônio de R$ 1,6 milhão em imóvel...\n\nCom um patrimônio milionário você não fica preso na roda dos ratos.\n\nSe daqui a 18 anos a renda do imóvel não for a que você quer, você escolhe: vende e aplica na renda fixa, num fundo imobiliário, ou vende e vai morar em outro país. O ponto é ter dinheiro na mão pra decidir.\n\nO que você faria com essa liberdade? Comenta aqui.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "aula6-escada-06.json",
   "tese": "aluguel_normal",
-  "quando_original": "2026-12-29T16:00:00-03:00"
+  "quando_original": "2026-12-29T16:00:00-03:00",
+  "motivo": "trocado pelo episódio 3 da Moedete (vídeo e carrossel) em 29/12"
+ },
+ {
+  "status": "pendente",
+  "cta": false,
+  "so_instagram": true,
+  "impulsionar": false,
+  "ads": {
+   "status": "nao"
+  },
+  "pp_status": "nao",
+  "tt_status": "nao",
+  "li_status": "nao",
+  "yt_status": "nao",
+  "fb_status": "nao",
+  "id": "novelinha-moedete-ep3",
+  "tipo": "reel",
+  "quando": "2026-12-29T16:00:00-03:00",
+  "titulo": "Novelinha da Moedete, episódio 3 (PATRIMÔNIO), música do próprio filme, só Instagram",
+  "arquivos": [
+   "videos/novelinha-moedete/episodio-3.mp4"
+  ],
+  "legenda": "Chamaram a Moedete de agiota. 😳\n\nO construtor enrolou os dois, mas só um perdeu dinheiro. Ela comprou o terreno com consórcio e fez kitnets para alugar.\n\nComenta PATRIMÔNIO que eu te mando o link de como a Moedete fez.\n\nHistória ilustrativa, feita com IA.",
+  "sem_musica": true,
+  "sem_rodape": true,
+  "capa_url": "https://raw.githubusercontent.com/leoscaldini-posts/postador/main/videos/novelinha-moedete/episodio-3-capa.jpg",
+  "obs": "Léo aprovou 26/12 ('Aprovo com música', 'Pode ser na terça'). A música já está no vídeo; sem_musica evita pôr outra."
  },
  {
   "id": "removido-v022-c18",
@@ -10450,10 +10477,51 @@
    "slides/v2/2026-12-29-20/04.jpg"
   ],
   "legenda": "Você que quer um patrimônio de R$ 1,6 milhão em imóvel...\n\nPatrimônio é poder de escolha. Comenta qual dessas opções você escolheria.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "aula6-escada-06.json",
   "tese": "aluguel_normal",
-  "quando_original": "2026-12-29T20:00:00-03:00"
+  "quando_original": "2026-12-29T19:50:00-03:00",
+  "motivo": "trocado pelo episódio 3 da Moedete (vídeo e carrossel) em 29/12"
+ },
+ {
+  "status": "pendente",
+  "cta": false,
+  "so_instagram": true,
+  "impulsionar": false,
+  "ads": {
+   "status": "nao"
+  },
+  "pp_status": "nao",
+  "tt_status": "nao",
+  "li_status": "nao",
+  "yt_status": "nao",
+  "fb_status": "nao",
+  "id": "novelinha-moedete-ep3-carrossel",
+  "tipo": "carrossel",
+  "quando": "2026-12-29T19:50:00-03:00",
+  "titulo": "Carrossel da novelinha da Moedete, episódio 3 (PATRIMÔNIO), só Instagram",
+  "arquivos": [
+   "slides/novelinha-moedete-ep3/01.jpg",
+   "slides/novelinha-moedete-ep3/02.jpg",
+   "slides/novelinha-moedete-ep3/03.jpg",
+   "slides/novelinha-moedete-ep3/04.jpg",
+   "slides/novelinha-moedete-ep3/05.jpg",
+   "slides/novelinha-moedete-ep3/06.jpg",
+   "slides/novelinha-moedete-ep3/07.jpg",
+   "slides/novelinha-moedete-ep3/08.jpg",
+   "slides/novelinha-moedete-ep3/09.jpg",
+   "slides/novelinha-moedete-ep3/10.jpg",
+   "slides/novelinha-moedete-ep3/11.jpg",
+   "slides/novelinha-moedete-ep3/12.jpg",
+   "slides/novelinha-moedete-ep3/13.jpg",
+   "slides/novelinha-moedete-ep3/14.jpg",
+   "slides/novelinha-moedete-ep3/15.jpg",
+   "slides/novelinha-moedete-ep3/16.jpg",
+   "slides/novelinha-moedete-ep3/17.jpg",
+   "slides/novelinha-moedete-ep3/18.jpg",
+   "slides/novelinha-moedete-ep3/19.jpg"
+  ],
+  "legenda": "Ela é agiota? 😳 Todo mundo achava que sim.\n\nA Moedete comprou o terreno com consórcio e fez kitnets para alugar.\n\nComenta PATRIMÔNIO que eu te mando o link de como ela fez.\n\nHistória ilustrativa, feita com IA."
  },
  {
   "id": "removido-v024-c19",
