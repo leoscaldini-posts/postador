@@ -5000,7 +5000,20 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-12T14:29:38-03:00",
   "fb_post_id": "1188498347070687",
-  "fb_link": "https://www.facebook.com/reel/1188498347070687"
+  "fb_link": "https://www.facebook.com/reel/1188498347070687",
+  "pp_musica": {
+   "audio_id": "488863715030780",
+   "titulo": "The Architect",
+   "artista": "Matt Shustack",
+   "busca": "inspiring"
+  },
+  "pp_status": "publicado",
+  "pp_post_id": "18133627520487424",
+  "pp_link": "https://www.instagram.com/reel/DhbELyuCSxA/",
+  "pp_em": "2026-12-26T16:07:23-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "1527958295923343",
+  "pp_fb_link": "https://www.facebook.com/reel/1527958295923343"
  },
  {
   "id": "2026-12-10-t1530",
@@ -9204,9 +9217,33 @@
    "videos/v2/aula5-compra-locacao/21-Contemplou-em-10-anos.mp4"
   ],
   "legenda": "Você que paga R$ 2 mil de parcela e tem medo de contemplar em 10 anos...\n\nE se a contemplação vier só em 10 anos?\n\nNo aluguel normal de imóvel comum, a parcela pesa e o mês fecha negativo. Na temporada ou kitnet, o imóvel se paga em 87,5% e eu pago 12,5%. Se contemplar em 10 anos, você paga o dobro: 25%, e o inquilino 75%. Deixou de ser bom? Não, você tá multiplicando seu patrimônio.\n\nSalva e manda pra quem tem essa dúvida.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula5-compra-locacao-21.json",
-  "tese": "aluguel_temporada"
+  "tese": "aluguel_temporada",
+  "musica": {
+   "audio_id": "198902316154823",
+   "titulo": "Hymn For Peace",
+   "artista": "Brent Bourgeois",
+   "busca": "piano"
+  },
+  "post_id": "18362601952171317",
+  "link": "https://www.instagram.com/reel/DhbD_XghMr7/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-26T16:05:35-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "yt_status": "publicado",
+  "fb_post_id": "1893816671743403",
+  "fb_link": "https://www.facebook.com/reel/1893816671743403",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7723690916673947654",
+  "tt_em": "2026-12-26T16:06:22-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7542667208712392704/",
+  "li_id": "urn:li:ugcPost:7542667208712392704",
+  "li_em": "2026-12-26T16:06:38-03:00",
+  "yt_link": "https://youtube.com/shorts/BmjmvpVhNsc",
+  "yt_id": "BmjmvpVhNsc",
+  "yt_em": "2026-12-26T16:06:40-03:00"
  },
  {
   "id": "removido-v018-c14",
