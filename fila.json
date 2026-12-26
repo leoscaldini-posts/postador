@@ -10452,7 +10452,9 @@
   "sem_musica": true,
   "sem_rodape": true,
   "capa_url": "https://raw.githubusercontent.com/leoscaldini-posts/postador/main/videos/novelinha-moedete/episodio-3-capa.jpg",
-  "obs": "Léo aprovou 26/12 ('Aprovo com música', 'Pode ser na terça'). A música já está no vídeo; sem_musica evita pôr outra."
+  "obs": "Léo aprovou 26/12 ('Aprovo com música', 'Pode ser na terça'). A música já está no vídeo; sem_musica evita pôr outra.",
+  "tentativas": 1,
+  "ultimo_erro": "upload do video: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
  },
  {
   "id": "removido-v022-c18",
