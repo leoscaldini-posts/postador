@@ -1946,3 +1946,7 @@
 2026-12-26 16:07:23 ok PP 2026-12-12-06 -> https://www.instagram.com/reel/DhbELyuCSxA/
 2026-12-26 16:07:24 musica FB 2026-12-12-06: The Architect misturada no vídeo
 2026-12-26 16:07:31 ok PP FB 2026-12-12-06 -> https://www.facebook.com/reel/1527958295923343
+2026-12-26 16:07:58 publicando novelinha-moedete-ep2 (reel)
+2026-12-26 16:08:36 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 30 s
+2026-12-26 16:09:39 falhou (upload do video: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}); tentando de novo em 60 s
+2026-12-26 16:11:11 SECO ok novelinha-moedete-ep2: container pronto, nao publicado
