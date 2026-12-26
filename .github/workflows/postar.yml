@@ -7,6 +7,8 @@ on:
     # Os horários exatos (posts 6/11/16/20h e os 10 testes) vêm do cron-job.org.
     # Isto aqui é só repescagem a cada ~2h (posts que falharam, comentários EU QUERO), sem gastar minutos à toa.
     - cron: '20 0,2,10,12,14,16,18,20,22 * * *'
+    # rodada extra ~10h40 de Brasília (o GitHub atrasa): pega post marcado para 10h30 sem empurrar o das 11h
+    - cron: '40 13 * * *'
   workflow_dispatch:
     inputs:
       seco:

@@ -183,7 +183,7 @@ def publica(item, sem_cta=False):
     cta = CFG.get('cta', {})
     if cta.get('ativo') and cta.get('legenda') and item.get('cta', True) and not sem_cta:
         legenda = legenda.rstrip() + '\n\n' + cta['legenda']  # chamada só no Instagram (o Facebook fica sem)
-    if tipo in ('reel', 'reel_teste'):
+    if tipo in ('reel', 'reel_teste') and not item.get('sem_rodape'):  # sem_rodape: legenda exatamente como aprovada
         legenda = com_rodape(legenda)
     arqs = baixa(item['arquivos'])
     for a in arqs:
@@ -198,10 +198,12 @@ def publica(item, sem_cta=False):
             extra.pop('share_to_feed')  # com share_to_feed=true o reel saiu normal no perfil
         if item.get('capa_ms') is not None:
             extra['thumb_offset'] = str(item['capa_ms'])
+        if item.get('capa_url'):  # capa própria do reel (imagem pública)
+            extra['cover_url'] = item['capa_url']
         if item.get('colaboradores'):  # convite de collab (a pessoa aceita no app dela)
             extra['collaborators'] = json.dumps(item['colaboradores'])
         chave_mus = 'pp_musica' if IG == CFG.get('pp', {}).get('ig_user_id') else 'musica'
-        mus = musica.escolhe(api, CFG, IG, item, chave_mus, log)
+        mus = None if item.get('sem_musica') else musica.escolhe(api, CFG, IG, item, chave_mus, log)
         if mus:
             extra['audio_configuration'] = musica.config_ig(CFG, mus)
         if tipo == 'reel_teste' or 'audio_configuration' in extra:
@@ -415,7 +417,7 @@ def multipart(url, campos, arquivo=None):
 
 def publica_fb(item, seco=False):
     tipo, legenda = item['tipo'], item.get('legenda', '')
-    if tipo in ('reel', 'reel_teste'):
+    if tipo in ('reel', 'reel_teste') and not item.get('sem_rodape'):  # sem_rodape: legenda exatamente como aprovada
         legenda = com_rodape(legenda)
     arqs = baixa(item['arquivos'])
     if tipo == 'reel':
