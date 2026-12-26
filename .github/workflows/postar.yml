@@ -9,6 +9,8 @@ on:
     - cron: '20 0,2,10,12,14,16,18,20,22 * * *'
     # rodada extra ~10h40 de Brasília (o GitHub atrasa): pega post marcado para 10h30 sem empurrar o das 11h
     - cron: '40 13 * * *'
+    # repescagem da noite (~19h55 de Brasília, sai ~20h30 com o atraso do GitHub): garante o carrossel das 20h
+    - cron: '55 22 * * *'
   workflow_dispatch:
     inputs:
       seco:
