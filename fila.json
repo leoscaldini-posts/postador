@@ -9911,7 +9911,8 @@
   "yt_status": "nao",
   "fb_status": "nao",
   "primeiro_comentario": "Marca aquele amigo que tem um caso sério com a Parcelinda.",
-  "obs": "Léo aprovou 26/12 ('Aprovo o episódio 2', 'Amanhã 10h30'). quando 10:35 = só entra em rodada a partir de 10:30. primeiro_comentario ainda não é postado pelo postador."
+  "obs": "Léo aprovou 26/12 ('Aprovo o episódio 2', 'Amanhã 10h30'). quando 10:35 = só entra em rodada a partir de 10:30. primeiro_comentario ainda não é postado pelo postador.",
+  "por_link": true
  },
  {
   "id": "removido-ouro-2026-12-27-t1730",
@@ -9967,7 +9968,7 @@
  },
  {
   "tipo": "carrossel",
-  "status": "reserva",
+  "status": "pendente",
   "cta": false,
   "so_instagram": true,
   "impulsionar": false,
@@ -9983,29 +9984,27 @@
   "quando": "2026-12-27T19:50:00-03:00",
   "titulo": "Carrossel da novelinha da Moedete, episódio 2 (PATRIMÔNIO), só Instagram",
   "arquivos": [
-   "slides/novelinha-moedete-ep2/01.jpg",
-   "slides/novelinha-moedete-ep2/02.jpg",
-   "slides/novelinha-moedete-ep2/03.jpg",
-   "slides/novelinha-moedete-ep2/04.jpg",
-   "slides/novelinha-moedete-ep2/05.jpg",
-   "slides/novelinha-moedete-ep2/06.jpg",
-   "slides/novelinha-moedete-ep2/07.jpg",
-   "slides/novelinha-moedete-ep2/08.jpg",
-   "slides/novelinha-moedete-ep2/09.jpg",
-   "slides/novelinha-moedete-ep2/10.jpg",
-   "slides/novelinha-moedete-ep2/11.jpg",
-   "slides/novelinha-moedete-ep2/12.jpg",
-   "slides/novelinha-moedete-ep2/13.jpg",
-   "slides/novelinha-moedete-ep2/14.jpg",
-   "slides/novelinha-moedete-ep2/15.jpg",
-   "slides/novelinha-moedete-ep2/16.jpg",
-   "slides/novelinha-moedete-ep2/17.jpg",
-   "slides/novelinha-moedete-ep2/18.jpg",
-   "slides/novelinha-moedete-ep2/19.jpg"
+   "slides/novelinha-moedete-ep2-aberto/01.jpg",
+   "slides/novelinha-moedete-ep2-aberto/02.jpg",
+   "slides/novelinha-moedete-ep2-aberto/03.jpg",
+   "slides/novelinha-moedete-ep2-aberto/04.jpg",
+   "slides/novelinha-moedete-ep2-aberto/05.jpg",
+   "slides/novelinha-moedete-ep2-aberto/06.jpg",
+   "slides/novelinha-moedete-ep2-aberto/07.jpg",
+   "slides/novelinha-moedete-ep2-aberto/08.jpg",
+   "slides/novelinha-moedete-ep2-aberto/09.jpg",
+   "slides/novelinha-moedete-ep2-aberto/10.jpg",
+   "slides/novelinha-moedete-ep2-aberto/11.jpg",
+   "slides/novelinha-moedete-ep2-aberto/12.jpg",
+   "slides/novelinha-moedete-ep2-aberto/13.jpg",
+   "slides/novelinha-moedete-ep2-aberto/14.jpg",
+   "slides/novelinha-moedete-ep2-aberto/15.jpg",
+   "slides/novelinha-moedete-ep2-aberto/16.jpg",
+   "slides/novelinha-moedete-ep2-aberto/17.jpg",
+   "slides/novelinha-moedete-ep2-aberto/18.jpg",
+   "slides/novelinha-moedete-ep2-aberto/19.jpg"
   ],
-  "legenda": "Ele foi demitido faz seis meses e continuou saindo de terno. 😳\n\nA parcela dele acaba em fatura. A dela, de consórcio, acaba em apartamento alugado.\n\nComenta PATRIMÔNIO que eu te mando o link de como a Moedete fez.\n\nHistória ilustrativa, feita com IA.",
-  "quando_original": "2026-12-27T19:50:00-03:00",
-  "motivo": "Léo pediu imagens menos fechadas no rosto (26/12); versão nova vem do coordenador"
+  "legenda": "Ele foi demitido faz seis meses e continuou saindo de terno. 😳\n\nA parcela dele acaba em fatura. A dela, de consórcio, acaba em apartamento alugado.\n\nComenta PATRIMÔNIO que eu te mando o link de como a Moedete fez.\n\nHistória ilustrativa, feita com IA."
  },
  {
   "id": "removido-ouro-2026-12-27-t2130",
@@ -10453,8 +10452,7 @@
   "sem_rodape": true,
   "capa_url": "https://raw.githubusercontent.com/leoscaldini-posts/postador/main/videos/novelinha-moedete/episodio-3-capa.jpg",
   "obs": "Léo aprovou 26/12 ('Aprovo com música', 'Pode ser na terça'). A música já está no vídeo; sem_musica evita pôr outra.",
-  "tentativas": 1,
-  "ultimo_erro": "upload do video: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  "por_link": true
  },
  {
   "id": "removido-v022-c18",
@@ -10488,7 +10486,7 @@
   "motivo": "trocado pelo episódio 3 da Moedete (vídeo e carrossel) em 29/12"
  },
  {
-  "status": "reserva",
+  "status": "pendente",
   "cta": false,
   "so_instagram": true,
   "impulsionar": false,
@@ -10505,29 +10503,28 @@
   "quando": "2026-12-29T19:50:00-03:00",
   "titulo": "Carrossel da novelinha da Moedete, episódio 3 (PATRIMÔNIO), só Instagram",
   "arquivos": [
-   "slides/novelinha-moedete-ep3/01.jpg",
-   "slides/novelinha-moedete-ep3/02.jpg",
-   "slides/novelinha-moedete-ep3/03.jpg",
-   "slides/novelinha-moedete-ep3/04.jpg",
-   "slides/novelinha-moedete-ep3/05.jpg",
-   "slides/novelinha-moedete-ep3/06.jpg",
-   "slides/novelinha-moedete-ep3/07.jpg",
-   "slides/novelinha-moedete-ep3/08.jpg",
-   "slides/novelinha-moedete-ep3/09.jpg",
-   "slides/novelinha-moedete-ep3/10.jpg",
-   "slides/novelinha-moedete-ep3/11.jpg",
-   "slides/novelinha-moedete-ep3/12.jpg",
-   "slides/novelinha-moedete-ep3/13.jpg",
-   "slides/novelinha-moedete-ep3/14.jpg",
-   "slides/novelinha-moedete-ep3/15.jpg",
-   "slides/novelinha-moedete-ep3/16.jpg",
-   "slides/novelinha-moedete-ep3/17.jpg",
-   "slides/novelinha-moedete-ep3/18.jpg",
-   "slides/novelinha-moedete-ep3/19.jpg"
+   "slides/novelinha-moedete-ep3-aberto/01.jpg",
+   "slides/novelinha-moedete-ep3-aberto/02.jpg",
+   "slides/novelinha-moedete-ep3-aberto/03.jpg",
+   "slides/novelinha-moedete-ep3-aberto/04.jpg",
+   "slides/novelinha-moedete-ep3-aberto/05.jpg",
+   "slides/novelinha-moedete-ep3-aberto/06.jpg",
+   "slides/novelinha-moedete-ep3-aberto/07.jpg",
+   "slides/novelinha-moedete-ep3-aberto/08.jpg",
+   "slides/novelinha-moedete-ep3-aberto/09.jpg",
+   "slides/novelinha-moedete-ep3-aberto/10.jpg",
+   "slides/novelinha-moedete-ep3-aberto/11.jpg",
+   "slides/novelinha-moedete-ep3-aberto/12.jpg",
+   "slides/novelinha-moedete-ep3-aberto/13.jpg",
+   "slides/novelinha-moedete-ep3-aberto/14.jpg",
+   "slides/novelinha-moedete-ep3-aberto/15.jpg",
+   "slides/novelinha-moedete-ep3-aberto/16.jpg",
+   "slides/novelinha-moedete-ep3-aberto/17.jpg",
+   "slides/novelinha-moedete-ep3-aberto/18.jpg",
+   "slides/novelinha-moedete-ep3-aberto/19.jpg",
+   "slides/novelinha-moedete-ep3-aberto/20.jpg"
   ],
-  "legenda": "Ela é agiota? 😳 Todo mundo achava que sim.\n\nA Moedete comprou o terreno com consórcio e fez kitnets para alugar.\n\nComenta PATRIMÔNIO que eu te mando o link de como ela fez.\n\nHistória ilustrativa, feita com IA.",
-  "quando_original": "2026-12-29T19:50:00-03:00",
-  "motivo": "Léo pediu imagens menos fechadas no rosto (26/12); versão nova vem do coordenador"
+  "legenda": "Ela é agiota? 😳 Todo mundo achava que sim.\n\nA Moedete comprou o terreno com consórcio e fez kitnets para alugar.\n\nComenta PATRIMÔNIO que eu te mando o link de como ela fez.\n\nHistória ilustrativa, feita com IA."
  },
  {
   "id": "removido-v024-c19",

@@ -206,12 +206,12 @@ def publica(item, sem_cta=False):
         mus = None if item.get('sem_musica') else musica.escolhe(api, CFG, IG, item, chave_mus, log)
         if mus:
             extra['audio_configuration'] = musica.config_ig(CFG, mus)
-        if tipo == 'reel_teste' or 'audio_configuration' in extra:
+        if tipo == 'reel_teste' or 'audio_configuration' in extra or item.get('por_link'):  # por_link: vídeo grande vai pelo link público (o upload direto falhou)
             # o upload direto (resumable) ignora o trial_params e a música; por link o Instagram respeita
             try:
                 rel = os.path.relpath(arqs[0], BASE)
                 link_pub = None
-                if 'audio_configuration' in extra and not rel.startswith('..'):
+                if ('audio_configuration' in extra or item.get('por_link')) and not rel.startswith('..'):
                     # o túnel falhou com música (erro 2207077); o link público do GitHub funcionou
                     link_pub = 'https://raw.githubusercontent.com/leoscaldini-posts/postador/main/' + urllib.parse.quote(rel)
                     try:
