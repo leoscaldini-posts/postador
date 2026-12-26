@@ -9967,7 +9967,7 @@
  },
  {
   "tipo": "carrossel",
-  "status": "pendente",
+  "status": "reserva",
   "cta": false,
   "so_instagram": true,
   "impulsionar": false,
@@ -10003,7 +10003,9 @@
    "slides/novelinha-moedete-ep2/18.jpg",
    "slides/novelinha-moedete-ep2/19.jpg"
   ],
-  "legenda": "Ele foi demitido faz seis meses e continuou saindo de terno. 😳\n\nA parcela dele acaba em fatura. A dela, de consórcio, acaba em apartamento alugado.\n\nComenta PATRIMÔNIO que eu te mando o link de como a Moedete fez.\n\nHistória ilustrativa, feita com IA."
+  "legenda": "Ele foi demitido faz seis meses e continuou saindo de terno. 😳\n\nA parcela dele acaba em fatura. A dela, de consórcio, acaba em apartamento alugado.\n\nComenta PATRIMÔNIO que eu te mando o link de como a Moedete fez.\n\nHistória ilustrativa, feita com IA.",
+  "quando_original": "2026-12-27T19:50:00-03:00",
+  "motivo": "Léo pediu imagens menos fechadas no rosto (26/12); versão nova vem do coordenador"
  },
  {
   "id": "removido-ouro-2026-12-27-t2130",
@@ -10484,7 +10486,7 @@
   "motivo": "trocado pelo episódio 3 da Moedete (vídeo e carrossel) em 29/12"
  },
  {
-  "status": "pendente",
+  "status": "reserva",
   "cta": false,
   "so_instagram": true,
   "impulsionar": false,
@@ -10521,7 +10523,9 @@
    "slides/novelinha-moedete-ep3/18.jpg",
    "slides/novelinha-moedete-ep3/19.jpg"
   ],
-  "legenda": "Ela é agiota? 😳 Todo mundo achava que sim.\n\nA Moedete comprou o terreno com consórcio e fez kitnets para alugar.\n\nComenta PATRIMÔNIO que eu te mando o link de como ela fez.\n\nHistória ilustrativa, feita com IA."
+  "legenda": "Ela é agiota? 😳 Todo mundo achava que sim.\n\nA Moedete comprou o terreno com consórcio e fez kitnets para alugar.\n\nComenta PATRIMÔNIO que eu te mando o link de como ela fez.\n\nHistória ilustrativa, feita com IA.",
+  "quando_original": "2026-12-29T19:50:00-03:00",
+  "motivo": "Léo pediu imagens menos fechadas no rosto (26/12); versão nova vem do coordenador"
  },
  {
   "id": "removido-v024-c19",
