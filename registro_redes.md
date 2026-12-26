@@ -1,6 +1,6 @@
 # Registro por rede
 
-Atualizado 25/12 19:55. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **33** (2 por dia → ~17 dias)
+Atualizado 25/12 22:27. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **32** (2 por dia → ~16 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
@@ -97,7 +97,7 @@ Atualizado 25/12 19:55. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-06-20 Estático: O financiado não se paga | imagem | [2026-12-06](https://www.instagram.com/p/Dgn-1aDjdrg/) | —   | —   | —   |
 | 2026-12-06-16 O financiado não se paga | reel | [2026-12-06](https://www.instagram.com/reel/DgnjkbpPPqc/) | —   | —   | —   |
 | 2026-12-06-13 Oferta detalhe [550000] | imagem | [2026-12-06](https://www.instagram.com/p/DgnLt3cDDwg/) | —   | —   | —   |
-| 2026-12-06-11 Carrossel: R$ 1,2 milhão no lixo | carrossel | [2026-12-06](https://www.instagram.com/p/DgnBX_cGtov/) | —   | —   | —   |
+| 2026-12-06-11 Carrossel: R$ 1,2 milhão no lixo | carrossel | [2026-12-06](https://www.instagram.com/p/DgnBX_cGtov/) | 📥 rascunho 2026-12-25 | —   | —   |
 | 2026-12-06-06 R$ 1,2 milhão no lixo | reel | [2026-12-06](https://www.instagram.com/reel/Dgme6AwsQ6M/) | 📥 rascunho 2026-12-25 | —   | —   |
 | 2026-12-05-20 Carrossel: Por que não financiar | carrossel | [2026-12-05](https://www.instagram.com/p/DglZ8c1DF-K/) | 📥 rascunho 2026-12-24 | —   | —   |
 | 2026-12-05-16 Por que não financiar | reel | [2026-12-05](https://www.instagram.com/reel/Dgk-yatRkly/) | ✅ publicado 2026-12-24 | —   | —   |
