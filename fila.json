@@ -5171,7 +5171,14 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-12T18:33:10-03:00",
   "fb_post_id": "164943927543787_2222075098689322",
-  "fb_link": "https://www.facebook.com/164943927543787_2222075098689322"
+  "fb_link": "https://www.facebook.com/164943927543787_2222075098689322",
+  "pp_status": "publicado",
+  "pp_post_id": "18093185318303022",
+  "pp_link": "https://www.instagram.com/p/DhbehgZGAsu/",
+  "pp_em": "2026-12-26T19:57:09-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122234625620875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122234625620875869"
  },
  {
   "id": "removido-v027-c02",
@@ -9645,7 +9652,7 @@
  },
  {
   "tipo": "carrossel",
-  "status": "pendente",
+  "status": "publicado",
   "cta": false,
   "so_instagram": true,
   "impulsionar": false,
@@ -9681,7 +9688,10 @@
    "slides/novelinha-moedete-ep1/18.jpg",
    "slides/novelinha-moedete-ep1/19.jpg"
   ],
-  "legenda": "Toda terça a Moedete sumia. O marido foi atrás e descobriu 4 chaves. 😳\n\nEle chamou o consórcio de furada na frente da família inteira. Hoje ela cobra aluguel até da mãe dele.\n\nComenta PATRIMÔNIO que eu te mando o link de como a Moedete fez.\n\nAmanhã tem o episódio 2.\n\nHistória ilustrativa, feita com IA."
+  "legenda": "Toda terça a Moedete sumia. O marido foi atrás e descobriu 4 chaves. 😳\n\nEle chamou o consórcio de furada na frente da família inteira. Hoje ela cobra aluguel até da mãe dele.\n\nComenta PATRIMÔNIO que eu te mando o link de como a Moedete fez.\n\nAmanhã tem o episódio 2.\n\nHistória ilustrativa, feita com IA.",
+  "post_id": "18105291983419256",
+  "link": "https://www.instagram.com/p/DhbeYBXGO3I/",
+  "publicado_em": "2026-12-26T19:55:50-03:00"
  },
  {
   "id": "2026-12-26-20",

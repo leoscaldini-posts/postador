@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 26/12 17:54. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **31** (2 por dia → ~16 dias)
+Atualizado 26/12 19:55. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **31** (2 por dia → ~16 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| novelinha-moedete-ep1-carrossel Carrossel da novelinha da Moedete, episó | carrossel | [2026-12-26](https://www.instagram.com/p/DhbeYBXGO3I/) | — nao  | — nao  | — nao  |
 | 2026-12-26-16 Contemplou em 10 anos | reel | [2026-12-26](https://www.instagram.com/reel/DhbD_XghMr7/) | 📥 rascunho 2026-12-26 | ✅ [2026-12-26](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542667208712392704/) | ✅ [2026-12-26](https://youtube.com/shorts/BmjmvpVhNsc) |
 | 2026-12-26-13 Oferta detalhe [500000] | imagem | [2026-12-26](https://www.instagram.com/p/Dha1NP8HH8i/) | 📥 rascunho 2026-12-26 | ✅ [2026-12-26](https://www.linkedin.com/feed/update/urn:li:share:7542634433531506688/) | —   |
 | 2026-12-26-11 Carrossel: A bola da vez é kitnet | carrossel | [2026-12-26](https://www.instagram.com/p/DhanXk4jlRh/) | 📥 rascunho 2026-12-26 | ✅ [2026-12-26](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542604035556765696/) | —   |
@@ -102,7 +103,7 @@ Atualizado 26/12 17:54. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-06-20 Estático: O financiado não se paga | imagem | [2026-12-06](https://www.instagram.com/p/Dgn-1aDjdrg/) | —   | —   | —   |
 | 2026-12-06-16 O financiado não se paga | reel | [2026-12-06](https://www.instagram.com/reel/DgnjkbpPPqc/) | —   | —   | —   |
 | 2026-12-06-13 Oferta detalhe [550000] | imagem | [2026-12-06](https://www.instagram.com/p/DgnLt3cDDwg/) | 📥 rascunho 2026-12-26 | —   | —   |
-| 2026-12-06-11 Carrossel: R$ 1,2 milhão no lixo | carrossel | [2026-12-06](https://www.instagram.com/p/DgnBX_cGtov/) | 📥 rascunho 2026-12-25 | —   | —   |
+| 2026-12-06-11 Carrossel: R$ 1,2 milhão no lixo | carrossel | [2026-12-06](https://www.instagram.com/p/DgnBX_cGtov/) | ✅ publicado 2026-12-25 | —   | —   |
 | 2026-12-06-06 R$ 1,2 milhão no lixo | reel | [2026-12-06](https://www.instagram.com/reel/Dgme6AwsQ6M/) | ✅ publicado 2026-12-25 | —   | —   |
 | 2026-12-05-20 Carrossel: Por que não financiar | carrossel | [2026-12-05](https://www.instagram.com/p/DglZ8c1DF-K/) | ✅ publicado 2026-12-24 | —   | —   |
 | 2026-12-05-16 Por que não financiar | reel | [2026-12-05](https://www.instagram.com/reel/Dgk-yatRkly/) | ✅ publicado 2026-12-24 | —   | —   |
