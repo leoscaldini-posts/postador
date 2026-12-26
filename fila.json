@@ -9644,6 +9644,46 @@
   "motivo": "regra de ouro: 'vou te ensinar a ganhar dinheiro nesse mercado', parcela de R$ 500 (tom de captação/curso)"
  },
  {
+  "tipo": "carrossel",
+  "status": "pendente",
+  "cta": false,
+  "so_instagram": true,
+  "impulsionar": false,
+  "ads": {
+   "status": "nao"
+  },
+  "pp_status": "nao",
+  "tt_status": "nao",
+  "li_status": "nao",
+  "yt_status": "nao",
+  "fb_status": "nao",
+  "id": "novelinha-moedete-ep1-carrossel",
+  "quando": "2026-12-26T19:50:00-03:00",
+  "titulo": "Carrossel da novelinha da Moedete, episódio 1 (PATRIMÔNIO), só Instagram",
+  "arquivos": [
+   "slides/novelinha-moedete-ep1/01.jpg",
+   "slides/novelinha-moedete-ep1/02.jpg",
+   "slides/novelinha-moedete-ep1/03.jpg",
+   "slides/novelinha-moedete-ep1/04.jpg",
+   "slides/novelinha-moedete-ep1/05.jpg",
+   "slides/novelinha-moedete-ep1/06.jpg",
+   "slides/novelinha-moedete-ep1/07.jpg",
+   "slides/novelinha-moedete-ep1/08.jpg",
+   "slides/novelinha-moedete-ep1/09.jpg",
+   "slides/novelinha-moedete-ep1/10.jpg",
+   "slides/novelinha-moedete-ep1/11.jpg",
+   "slides/novelinha-moedete-ep1/12.jpg",
+   "slides/novelinha-moedete-ep1/13.jpg",
+   "slides/novelinha-moedete-ep1/14.jpg",
+   "slides/novelinha-moedete-ep1/15.jpg",
+   "slides/novelinha-moedete-ep1/16.jpg",
+   "slides/novelinha-moedete-ep1/17.jpg",
+   "slides/novelinha-moedete-ep1/18.jpg",
+   "slides/novelinha-moedete-ep1/19.jpg"
+  ],
+  "legenda": "Toda terça a Moedete sumia. O marido foi atrás e descobriu 4 chaves. 😳\n\nEle chamou o consórcio de furada na frente da família inteira. Hoje ela cobra aluguel até da mãe dele.\n\nComenta PATRIMÔNIO que eu te mando o link de como a Moedete fez.\n\nAmanhã tem o episódio 2.\n\nHistória ilustrativa, feita com IA."
+ },
+ {
   "id": "2026-12-26-20",
   "quando": "2026-12-26T20:00:00-03:00",
   "tipo": "imagem",
@@ -9652,9 +9692,11 @@
    "slides/v2/2026-12-26-20/01.jpg"
   ],
   "legenda": "Você que paga R$ 2 mil de parcela e tem medo de contemplar em 10 anos...\n\nMesmo demorando, o inquilino ainda paga a maior parte. Salva esse.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "aula5-compra-locacao-21.json",
-  "tese": "aluguel_temporada"
+  "tese": "aluguel_temporada",
+  "quando_original": "2026-12-26T20:00:00-03:00",
+  "motivo": "trocado pelo carrossel do episódio 1 da Moedete (26/12)"
  },
  {
   "id": "removido-ouro-2026-12-26-t2130",
@@ -9780,33 +9822,6 @@
   "motivo": "imóvel implícito ~300 mil: '60 mil de entrada', '550 mil... imóvel e meio'"
  },
  {
-  "id": "novelinha-moedete-ep2",
-  "quando": "2026-12-27T10:35:00-03:00",
-  "tipo": "reel",
-  "titulo": "Novelinha da Moedete, episódio 2 (PATRIMÔNIO), sem música, só Instagram",
-  "arquivos": [
-   "videos/novelinha-moedete/episodio-2.mp4"
-  ],
-  "legenda": "Ela achou que era amante. Era pior. 😳\nUma parcela acaba em fatura. A outra acaba em apartamento alugado.\nVocê perdoava o Carteirão?\nComenta PATRIMÔNIO que eu te mando o link de como a Moedete fez.\nHistória ilustrativa, feita com IA.",
-  "status": "pendente",
-  "cta": false,
-  "so_instagram": true,
-  "sem_musica": true,
-  "sem_rodape": true,
-  "capa_url": "https://raw.githubusercontent.com/leoscaldini-posts/postador/main/videos/novelinha-moedete/episodio-2-capa.jpg",
-  "impulsionar": false,
-  "ads": {
-   "status": "nao"
-  },
-  "pp_status": "nao",
-  "tt_status": "nao",
-  "li_status": "nao",
-  "yt_status": "nao",
-  "fb_status": "nao",
-  "primeiro_comentario": "Marca aquele amigo que tem um caso sério com a Parcelinda.",
-  "obs": "Léo aprovou 26/12 ('Aprovo o episódio 2', 'Amanhã 10h30'). quando 10:35 = só entra em rodada a partir de 10:30. primeiro_comentario ainda não é postado pelo postador."
- },
- {
   "id": "2026-12-27-11",
   "quando": "2026-12-27T11:00:00-03:00",
   "tipo": "imagem",
@@ -9862,6 +9877,33 @@
   "motivo": "regra de ouro: CTA 'clicar em Saiba Mais' (proibido)"
  },
  {
+  "id": "novelinha-moedete-ep2",
+  "quando": "2026-12-27T16:00:00-03:00",
+  "tipo": "reel",
+  "titulo": "Novelinha da Moedete, episódio 2 (PATRIMÔNIO), sem música, só Instagram",
+  "arquivos": [
+   "videos/novelinha-moedete/episodio-2.mp4"
+  ],
+  "legenda": "Ela achou que era amante. Era pior. 😳\nUma parcela acaba em fatura. A outra acaba em apartamento alugado.\nVocê perdoava o Carteirão?\nComenta PATRIMÔNIO que eu te mando o link de como a Moedete fez.\nHistória ilustrativa, feita com IA.",
+  "status": "pendente",
+  "cta": false,
+  "so_instagram": true,
+  "sem_musica": true,
+  "sem_rodape": true,
+  "capa_url": "https://raw.githubusercontent.com/leoscaldini-posts/postador/main/videos/novelinha-moedete/episodio-2-capa.jpg",
+  "impulsionar": false,
+  "ads": {
+   "status": "nao"
+  },
+  "pp_status": "nao",
+  "tt_status": "nao",
+  "li_status": "nao",
+  "yt_status": "nao",
+  "fb_status": "nao",
+  "primeiro_comentario": "Marca aquele amigo que tem um caso sério com a Parcelinda.",
+  "obs": "Léo aprovou 26/12 ('Aprovo o episódio 2', 'Amanhã 10h30'). quando 10:35 = só entra em rodada a partir de 10:30. primeiro_comentario ainda não é postado pelo postador."
+ },
+ {
   "id": "removido-ouro-2026-12-27-t1730",
   "quando": "2026-12-27T17:30:00-03:00",
   "tipo": "reel_teste",
@@ -9912,6 +9954,46 @@
   "legenda": "Comprar um imóvel de 1 milhão e pagar 3?\n\nPagar juros abusivos é carregar um fardo. Com a Selic em 15%, ele explica que não tem como o financiamento ser barato: é praticamente comprar um imóvel de 1 milhão e pagar 2,5 ou 3.\n\nSe você não quer carregar esse peso nem correr o risco de perder o imóvel pro leilão, o caminho que ele defende é o consórcio.\n\nVocê já fez a conta do quanto paga de juros no financiamento?\n\n#consorcio #financiamento #selic #imoveis #patrimonio",
   "status": "removido",
   "motivo": "regra de ouro: CTA 'clica aqui e fala comigo'"
+ },
+ {
+  "tipo": "carrossel",
+  "status": "pendente",
+  "cta": false,
+  "so_instagram": true,
+  "impulsionar": false,
+  "ads": {
+   "status": "nao"
+  },
+  "pp_status": "nao",
+  "tt_status": "nao",
+  "li_status": "nao",
+  "yt_status": "nao",
+  "fb_status": "nao",
+  "id": "novelinha-moedete-ep2-carrossel",
+  "quando": "2026-12-27T19:50:00-03:00",
+  "titulo": "Carrossel da novelinha da Moedete, episódio 2 (PATRIMÔNIO), só Instagram",
+  "arquivos": [
+   "slides/novelinha-moedete-ep2/01.jpg",
+   "slides/novelinha-moedete-ep2/02.jpg",
+   "slides/novelinha-moedete-ep2/03.jpg",
+   "slides/novelinha-moedete-ep2/04.jpg",
+   "slides/novelinha-moedete-ep2/05.jpg",
+   "slides/novelinha-moedete-ep2/06.jpg",
+   "slides/novelinha-moedete-ep2/07.jpg",
+   "slides/novelinha-moedete-ep2/08.jpg",
+   "slides/novelinha-moedete-ep2/09.jpg",
+   "slides/novelinha-moedete-ep2/10.jpg",
+   "slides/novelinha-moedete-ep2/11.jpg",
+   "slides/novelinha-moedete-ep2/12.jpg",
+   "slides/novelinha-moedete-ep2/13.jpg",
+   "slides/novelinha-moedete-ep2/14.jpg",
+   "slides/novelinha-moedete-ep2/15.jpg",
+   "slides/novelinha-moedete-ep2/16.jpg",
+   "slides/novelinha-moedete-ep2/17.jpg",
+   "slides/novelinha-moedete-ep2/18.jpg",
+   "slides/novelinha-moedete-ep2/19.jpg"
+  ],
+  "legenda": "Ele foi demitido faz seis meses e continuou saindo de terno. 😳\n\nA parcela dele acaba em fatura. A dela, de consórcio, acaba em apartamento alugado.\n\nComenta PATRIMÔNIO que eu te mando o link de como a Moedete fez.\n\nHistória ilustrativa, feita com IA."
  },
  {
   "id": "removido-ouro-2026-12-27-t2130",
