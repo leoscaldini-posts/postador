@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 26/12 07:55. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **32** (2 por dia → ~16 dias)
+Atualizado 26/12 10:14. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **31** (2 por dia → ~16 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| historinha-barbeiro Historinha barbeiro e o ponto, sem capa  | carrossel | [2026-12-26](https://www.instagram.com/p/Dhab3F4jdaR/) | — nao  | — nao  | — nao  |
 | 2026-12-26-06 A bola da vez é kitnet | reel | [2026-12-26](https://www.instagram.com/reel/DhaLuKLo0Qn/) | 📥 rascunho 2026-12-26 | ✅ [2026-12-26](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542543478052970496/) | ✅ [2026-12-26](https://youtube.com/shorts/nGSux0rL40k) |
 | 2026-12-25-20 Estático: Faz na sua cidade | imagem | [2026-12-25](https://www.instagram.com/p/DhY5i4AlO5f/) | 📥 rascunho 2026-12-25 | ✅ [2026-12-25](https://www.linkedin.com/feed/update/urn:li:share:7542362505512288256/) | —   |
 | 2026-12-25-16 Faz na sua cidade | reel | [2026-12-25](https://www.instagram.com/reel/DhYfiSEqPDr/) | 📥 rascunho 2026-12-25 | ✅ [2026-12-25](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542305526668419072/) | ✅ [2026-12-25](https://youtube.com/shorts/fc29NPACYU4) |
@@ -97,10 +98,10 @@ Atualizado 26/12 07:55. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-07-06 O real vai continuar perdendo | reel | [2026-12-07](https://www.instagram.com/reel/DgpDuFaBEsH/) | —   | —   | —   |
 | 2026-12-06-20 Estático: O financiado não se paga | imagem | [2026-12-06](https://www.instagram.com/p/Dgn-1aDjdrg/) | —   | —   | —   |
 | 2026-12-06-16 O financiado não se paga | reel | [2026-12-06](https://www.instagram.com/reel/DgnjkbpPPqc/) | —   | —   | —   |
-| 2026-12-06-13 Oferta detalhe [550000] | imagem | [2026-12-06](https://www.instagram.com/p/DgnLt3cDDwg/) | —   | —   | —   |
+| 2026-12-06-13 Oferta detalhe [550000] | imagem | [2026-12-06](https://www.instagram.com/p/DgnLt3cDDwg/) | 📥 rascunho 2026-12-26 | —   | —   |
 | 2026-12-06-11 Carrossel: R$ 1,2 milhão no lixo | carrossel | [2026-12-06](https://www.instagram.com/p/DgnBX_cGtov/) | 📥 rascunho 2026-12-25 | —   | —   |
-| 2026-12-06-06 R$ 1,2 milhão no lixo | reel | [2026-12-06](https://www.instagram.com/reel/Dgme6AwsQ6M/) | 📥 rascunho 2026-12-25 | —   | —   |
-| 2026-12-05-20 Carrossel: Por que não financiar | carrossel | [2026-12-05](https://www.instagram.com/p/DglZ8c1DF-K/) | 📥 rascunho 2026-12-24 | —   | —   |
+| 2026-12-06-06 R$ 1,2 milhão no lixo | reel | [2026-12-06](https://www.instagram.com/reel/Dgme6AwsQ6M/) | ✅ publicado 2026-12-25 | —   | —   |
+| 2026-12-05-20 Carrossel: Por que não financiar | carrossel | [2026-12-05](https://www.instagram.com/p/DglZ8c1DF-K/) | ✅ publicado 2026-12-24 | —   | —   |
 | 2026-12-05-16 Por que não financiar | reel | [2026-12-05](https://www.instagram.com/reel/Dgk-yatRkly/) | ✅ publicado 2026-12-24 | —   | —   |
 | 2026-12-05-13 Oferta tabela [500000, 750000, 1000000] | imagem | [2026-12-05](https://www.instagram.com/p/DgkmwpvmAGd/) | ✅ publicado 2026-12-23 | —   | —   |
 | 2026-12-05-11 Estático: O imóvel que se paga | imagem | [2026-12-05](https://www.instagram.com/p/DgkcgdmminX/) | ✅ publicado 2026-12-23 | —   | —   |
