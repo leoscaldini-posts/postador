@@ -9979,9 +9979,9 @@
    "status": "nao"
   },
   "pp_status": "nao",
-  "tt_status": "nao",
-  "li_status": "nao",
-  "yt_status": "nao",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "yt_status": "publicado",
   "fb_status": "nao",
   "primeiro_comentario": "Marca aquele amigo que tem um caso sério com a Parcelinda.",
   "obs": "Léo aprovou 26/12 ('Aprovo o episódio 2', 'Amanhã 10h30'). quando 10:35 = só entra em rodada a partir de 10:30. primeiro_comentario ainda não é postado pelo postador.",
@@ -9990,7 +9990,16 @@
   "link": "https://www.instagram.com/reel/DhdpCjHhoWN/",
   "publicado_em": "2026-12-27T16:08:06-03:00",
   "legenda_redes": "Ela achou que era amante. Era pior.\n\nUma parcela acaba em fatura. A outra acaba em apartamento alugado. Você perdoava o Carteirão?\n\nAula gratuita de como a Moedete fez: https://form.excalacompany.com.br/aula-maquina\n\nHistória ilustrativa, feita com IA.",
-  "titulo_yt": "Novelinha da Moedete, episódio 2"
+  "titulo_yt": "Novelinha da Moedete, episódio 2",
+  "yt_link": "https://youtube.com/shorts/gheFwImnB4w",
+  "yt_id": "gheFwImnB4w",
+  "yt_em": "2026-12-27T19:12:23-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7543076436069277696/",
+  "li_id": "urn:li:ugcPost:7543076436069277696",
+  "li_em": "2026-12-27T19:12:46-03:00",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7724109644112873493",
+  "tt_em": "2026-12-27T19:13:52-03:00"
  },
  {
   "id": "removido-ouro-2026-12-27-t1730",
