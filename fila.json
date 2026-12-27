@@ -5521,7 +5521,14 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-13T14:29:44-03:00",
   "fb_post_id": "164943927543787_2223065038590328",
-  "fb_link": "https://www.facebook.com/164943927543787_2223065038590328"
+  "fb_link": "https://www.facebook.com/164943927543787_2223065038590328",
+  "pp_status": "publicado",
+  "pp_post_id": "18080484518787525",
+  "pp_link": "https://www.instagram.com/p/DhdpKHrDa44/",
+  "pp_em": "2026-12-27T16:08:27-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122234751974875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122234751974875869"
  },
  {
   "id": "removido-v098-c02",
@@ -9948,7 +9955,7 @@
    "videos/novelinha-moedete/episodio-2.mp4"
   ],
   "legenda": "Ela achou que era amante. Era pior. 😳\nUma parcela acaba em fatura. A outra acaba em apartamento alugado.\nVocê perdoava o Carteirão?\nComenta PATRIMÔNIO que eu te mando o link de como a Moedete fez.\nHistória ilustrativa, feita com IA.",
-  "status": "pendente",
+  "status": "publicado",
   "cta": false,
   "so_instagram": true,
   "sem_musica": true,
@@ -9965,7 +9972,10 @@
   "fb_status": "nao",
   "primeiro_comentario": "Marca aquele amigo que tem um caso sério com a Parcelinda.",
   "obs": "Léo aprovou 26/12 ('Aprovo o episódio 2', 'Amanhã 10h30'). quando 10:35 = só entra em rodada a partir de 10:30. primeiro_comentario ainda não é postado pelo postador.",
-  "por_link": true
+  "por_link": true,
+  "post_id": "18140968535495378",
+  "link": "https://www.instagram.com/reel/DhdpCjHhoWN/",
+  "publicado_em": "2026-12-27T16:08:06-03:00"
  },
  {
   "id": "removido-ouro-2026-12-27-t1730",
