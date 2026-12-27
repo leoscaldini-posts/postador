@@ -5594,7 +5594,20 @@
   "yt_status": "publicado",
   "yt_link": "https://youtube.com/shorts/puAoYN4CWLU",
   "yt_id": "puAoYN4CWLU",
-  "yt_em": "2026-12-14T00:27:49-03:00"
+  "yt_em": "2026-12-14T00:27:49-03:00",
+  "pp_musica": {
+   "audio_id": "1146019905501527",
+   "titulo": "Dif",
+   "artista": "Mike Block (Producer)",
+   "busca": "instrumental"
+  },
+  "pp_status": "publicado",
+  "pp_post_id": "18125725072958719",
+  "pp_link": "https://www.instagram.com/reel/Dhd1aDRoZyn/",
+  "pp_em": "2026-12-27T17:56:15-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "2266171674322605",
+  "pp_fb_link": "https://www.facebook.com/reel/2266171674322605"
  },
  {
   "id": "removido-v101-c02",
