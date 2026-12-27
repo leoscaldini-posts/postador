@@ -10793,6 +10793,36 @@
   "motivo": "'carta de 400 mil', 'só libera 300 mil'"
  },
  {
+  "tipo": "carrossel",
+  "cta": false,
+  "so_instagram": true,
+  "pp_status": "nao",
+  "tt_status": "nao",
+  "li_status": "nao",
+  "yt_status": "nao",
+  "fb_status": "nao",
+  "id": "historinha-reveillon",
+  "quando": "2026-12-31T09:55:00-03:00",
+  "titulo": "Historinha a rodada do Réveillon, sem capa (MÁQUINA)",
+  "arquivos": [
+   "slides/historinha-reveillon/01.jpg",
+   "slides/historinha-reveillon/02.jpg",
+   "slides/historinha-reveillon/03.jpg",
+   "slides/historinha-reveillon/04.jpg",
+   "slides/historinha-reveillon/05.jpg",
+   "slides/historinha-reveillon/06.jpg",
+   "slides/historinha-reveillon/07.jpg",
+   "slides/historinha-reveillon/08.jpg",
+   "slides/historinha-reveillon/09.jpg",
+   "slides/historinha-reveillon/10.jpg",
+   "slides/historinha-reveillon/11.jpg",
+   "slides/historinha-reveillon/12.jpg",
+   "slides/historinha-reveillon/13.jpg"
+  ],
+  "legenda": "\"E esse ano o Rafa paga a rodada? Brincadeira, ele nunca paga.\"\n\nTodo Réveillon era a mesma piada. A turma ria, o Rafa pagava só a própria água e ficava no canto olhando o mar. Os amigos mostravam as fotos da viagem do ano. Pelas costas, cochichavam: \"ele deve estar devendo, nunca viaja, nunca troca de carro\".\n\nNinguém sabia o que era aquele boleto que ele pagava todo mês.\n\nEra a parcela de uma carta de crédito, paga com o salário de vendedor. Contemplado, ele comprou uma kitnet e alugou. O aluguel ajudou a pagar a próxima.\n\nRéveillon de 2026, mesma praia. \"E aí, Rafa, esse ano vai pagar a rodada?\"\n\n\"A rodada de todo mundo. A noite toda.\"\n\nEle não era pão-duro. Ele só pagava a parcela antes da rodada.\n\nE você: viaja todo ano ou investe? Qual dos dois você é?\n\nSe você é da minoria que leu até aqui: comente MÁQUINA que eu te mando no direct 1h30 de aula gratuita sobre como comprar imóveis para alugar com carta de crédito.\n\nHistória ilustrativa.",
+  "status": "aguardando_ok"
+ },
+ {
   "id": "removido-v054-c21",
   "quando": "2026-12-31T10:00:00-03:00",
   "tipo": "reel_teste",
