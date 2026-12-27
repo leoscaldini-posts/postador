@@ -765,7 +765,13 @@ def main():
         if rede == 'ttleg':  # só manda por e-mail a legenda do rascunho do TikTok
             redes.manda_legenda_tt(item)
             return
-        redes.tenta(item, rede, fila, salva)
+        for r in rede.split(','):  # aceita várias redes de uma vez: yt,li,tt
+            if item.get(f'{r}_status') in ('publicado', 'rascunho'):
+                log(f'{r} {alvo}: já {item[f"{r}_status"]}, não reposta')
+                continue
+            redes.tenta(item, r, fila, salva)
+            if r == 'tt' and item.get('tt_status') == 'rascunho':
+                redes.manda_legenda_tt(item)
         redes.registro(fila)
         return
 

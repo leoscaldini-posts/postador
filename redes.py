@@ -77,7 +77,9 @@ def tags_do_item(item, n):
 
 
 def legenda_tiktok(item):
-    """Curta: gancho + primeira ideia + 3 a 5 hashtags."""
+    """Curta: gancho + primeira ideia + 3 a 5 hashtags. Com legenda_redes no item, usa esse texto exato."""
+    if item.get('legenda_redes'):
+        return item['legenda_redes'].strip()
     corpo = _corpo(item.get('legenda', ''))
     pars = [p.strip() for p in corpo.split('\n\n') if p.strip()]
     txt = pars[0] if pars else item.get('titulo', '')
@@ -89,7 +91,11 @@ def legenda_tiktok(item):
 
 
 def legenda_linkedin(item):
-    """Tom profissional: texto inteiro, sem excesso de emoji, 3 hashtags e contato."""
+    """Tom profissional: texto inteiro, sem excesso de emoji, 3 hashtags e contato.
+    Com legenda_redes no item: esse texto exato + contato, sem hashtags."""
+    if item.get('legenda_redes'):
+        fim = RC.get('linkedin_contato', 'Quer a simulação para o seu caso? Me chama no WhatsApp (12) 99707-8150.')
+        return f"{item['legenda_redes'].strip()}\n\n{fim}"
     corpo = EMOJI.sub('', _corpo(item.get('legenda', '')))
     corpo = re.sub(r'[ \t]+\n', '\n', corpo).strip()
     fim = RC.get('linkedin_contato', 'Quer a simulação para o seu caso? Me chama no WhatsApp (12) 99707-8150.')
@@ -358,7 +364,7 @@ def yt_publica(item):
     sys.path.insert(0, os.path.join(BASE, 'youtube'))
     import envio
     arq = arquivos(item)[0]
-    titulo = re.sub(r'\s+', ' ', EMOJI.sub('', item.get('titulo') or _corpo(item.get('legenda', ''))[:80])).strip()
+    titulo = re.sub(r'\s+', ' ', EMOJI.sub('', item.get('titulo_yt') or item.get('titulo') or _corpo(item.get('legenda', ''))[:80])).strip()
     titulo = (titulo[:90].rstrip() + ' #Shorts').strip()
     desc = legenda_tiktok(item) + '\n\n#Shorts'
     v, _ = envio.sobe_video(arq, {'titulo': titulo, 'descricao': desc, 'privacidade': 'public', 'categoria': '27'})
