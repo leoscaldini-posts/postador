@@ -1,6 +1,6 @@
 # Registro por rede
 
-Atualizado 26/12 20:21. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **31** (2 por dia → ~16 dias)
+Atualizado 26/12 22:27. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **30** (2 por dia → ~15 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
@@ -101,7 +101,7 @@ Atualizado 26/12 20:21. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-07-11 Estático: O real vai continuar perdendo | imagem | [2026-12-07](https://www.instagram.com/p/DgpmOzajqG4/) | —   | —   | —   |
 | 2026-12-07-06 O real vai continuar perdendo | reel | [2026-12-07](https://www.instagram.com/reel/DgpDuFaBEsH/) | —   | —   | —   |
 | 2026-12-06-20 Estático: O financiado não se paga | imagem | [2026-12-06](https://www.instagram.com/p/Dgn-1aDjdrg/) | —   | —   | —   |
-| 2026-12-06-16 O financiado não se paga | reel | [2026-12-06](https://www.instagram.com/reel/DgnjkbpPPqc/) | —   | —   | —   |
+| 2026-12-06-16 O financiado não se paga | reel | [2026-12-06](https://www.instagram.com/reel/DgnjkbpPPqc/) | 📥 rascunho 2026-12-26 | —   | —   |
 | 2026-12-06-13 Oferta detalhe [550000] | imagem | [2026-12-06](https://www.instagram.com/p/DgnLt3cDDwg/) | 📥 rascunho 2026-12-26 | —   | —   |
 | 2026-12-06-11 Carrossel: R$ 1,2 milhão no lixo | carrossel | [2026-12-06](https://www.instagram.com/p/DgnBX_cGtov/) | ✅ publicado 2026-12-25 | —   | —   |
 | 2026-12-06-06 R$ 1,2 milhão no lixo | reel | [2026-12-06](https://www.instagram.com/reel/Dgme6AwsQ6M/) | ✅ publicado 2026-12-25 | —   | —   |

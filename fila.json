@@ -2191,7 +2191,12 @@
   "pp_em": "2026-12-20T16:08:44-03:00",
   "pp_fb_status": "publicado",
   "pp_fb_post_id": "1021853933832643",
-  "pp_fb_link": "https://www.facebook.com/reel/1021853933832643"
+  "pp_fb_link": "https://www.facebook.com/reel/1021853933832643",
+  "tt_historico": "2026-12-26",
+  "tt_status": "rascunho",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7723788840057751553",
+  "tt_em": "2026-12-26T22:27:37-03:00"
  },
  {
   "id": "2026-12-11-t0830",
@@ -5262,7 +5267,20 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-12T20:23:54-03:00",
   "fb_post_id": "1033662599105928",
-  "fb_link": "https://www.facebook.com/reel/1033662599105928"
+  "fb_link": "https://www.facebook.com/reel/1033662599105928",
+  "pp_musica": {
+   "audio_id": "6649404295148094",
+   "titulo": "Lofi Sunset",
+   "artista": "Neko Fuzz",
+   "busca": "lofi"
+  },
+  "pp_status": "publicado",
+  "pp_post_id": "18042841706889582",
+  "pp_link": "https://www.instagram.com/reel/Dhbvx9bg7v5/",
+  "pp_em": "2026-12-26T22:28:14-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "5198067630420585",
+  "pp_fb_link": "https://www.facebook.com/reel/5198067630420585"
  },
  {
   "id": "removido-ouro-2026-12-12-t1730",
