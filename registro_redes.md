@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 27/12 07:53. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **30** (2 por dia → ~15 dias)
+Atualizado 27/12 10:16. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **29** (2 por dia → ~15 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| historinha-consorcio-furada Historinha consórcio é furada, sem capa  | carrossel | [2026-12-27](https://www.instagram.com/p/DhdA25kn0_7/) | — nao  | — nao  | — nao  |
 | novelinha-moedete-ep1-carrossel Carrossel da novelinha da Moedete, episó | carrossel | [2026-12-26](https://www.instagram.com/p/DhbeYBXGO3I/) | — nao  | — nao  | — nao  |
 | 2026-12-26-16 Contemplou em 10 anos | reel | [2026-12-26](https://www.instagram.com/reel/DhbD_XghMr7/) | 📥 rascunho 2026-12-26 | ✅ [2026-12-26](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542667208712392704/) | ✅ [2026-12-26](https://youtube.com/shorts/BmjmvpVhNsc) |
 | 2026-12-26-13 Oferta detalhe [500000] | imagem | [2026-12-26](https://www.instagram.com/p/Dha1NP8HH8i/) | 📥 rascunho 2026-12-26 | ✅ [2026-12-26](https://www.linkedin.com/feed/update/urn:li:share:7542634433531506688/) | —   |
@@ -100,7 +101,7 @@ Atualizado 27/12 07:53. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-07-13 Oferta numero [1000000] | imagem | [2026-12-07](https://www.instagram.com/p/DgpwZFuJe0D/) | —   | —   | —   |
 | 2026-12-07-11 Estático: O real vai continuar perdendo | imagem | [2026-12-07](https://www.instagram.com/p/DgpmOzajqG4/) | —   | —   | —   |
 | 2026-12-07-06 O real vai continuar perdendo | reel | [2026-12-07](https://www.instagram.com/reel/DgpDuFaBEsH/) | —   | —   | —   |
-| 2026-12-06-20 Estático: O financiado não se paga | imagem | [2026-12-06](https://www.instagram.com/p/Dgn-1aDjdrg/) | —   | —   | —   |
+| 2026-12-06-20 Estático: O financiado não se paga | imagem | [2026-12-06](https://www.instagram.com/p/Dgn-1aDjdrg/) | 📥 rascunho 2026-12-27 | —   | —   |
 | 2026-12-06-16 O financiado não se paga | reel | [2026-12-06](https://www.instagram.com/reel/DgnjkbpPPqc/) | 📥 rascunho 2026-12-26 | —   | —   |
 | 2026-12-06-13 Oferta detalhe [550000] | imagem | [2026-12-06](https://www.instagram.com/p/DgnLt3cDDwg/) | ✅ publicado 2026-12-26 | —   | —   |
 | 2026-12-06-11 Carrossel: R$ 1,2 milhão no lixo | carrossel | [2026-12-06](https://www.instagram.com/p/DgnBX_cGtov/) | ✅ publicado 2026-12-25 | —   | —   |

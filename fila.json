@@ -2304,7 +2304,12 @@
   "pp_em": "2026-12-20T20:03:30-03:00",
   "pp_fb_status": "publicado",
   "pp_fb_post_id": "677009262158621_122233782854875869",
-  "pp_fb_link": "https://www.facebook.com/677009262158621_122233782854875869"
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122233782854875869",
+  "tt_historico": "2026-12-27",
+  "tt_status": "rascunho",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7723971969276643380",
+  "tt_em": "2026-12-27T10:16:37-03:00"
  },
  {
   "id": "removido-v048-c01",
@@ -5394,7 +5399,20 @@
   "fb_status": "publicado",
   "publicado_em": "2026-12-13T08:42:06-03:00",
   "fb_post_id": "1120220771051056",
-  "fb_link": "https://www.facebook.com/reel/1120220771051056"
+  "fb_link": "https://www.facebook.com/reel/1120220771051056",
+  "pp_musica": {
+   "audio_id": "1379743266787702",
+   "titulo": "Imagination",
+   "artista": "Giulio Cercato",
+   "busca": "business"
+  },
+  "pp_status": "publicado",
+  "pp_post_id": "18153225010560036",
+  "pp_link": "https://www.instagram.com/reel/DhdBCRdClUn/",
+  "pp_em": "2026-12-27T10:18:19-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "1389055806560699",
+  "pp_fb_link": "https://www.facebook.com/reel/1389055806560699"
  },
  {
   "id": "removido-ouro-2026-12-13-t0700",
@@ -9841,7 +9859,10 @@
    "slides/historinha-consorcio-furada/13.jpg"
   ],
   "legenda": "No grupo da família, o Wesley avisou que tinha entrado num consórcio de imóvel. O primo respondeu: \"consórcio é furada, vai demorar 15 anos\".\n\nNo churrasco, viraram piada.\n\nEnquanto riam, o Wesley estudava os lances das assembleias, vendeu o carro velho e juntou o lance. No segundo ano, foi contemplado.\n\nO primo chamou de sorte. No churrasco seguinte, perguntou como funcionava.\n\nNão foi sorte, foi estudo e paciência. E não é promessa de prazo: tem gente que demora mais.\n\nQuem ri de quem está construindo, normalmente está pagando aluguel.\n\nSe você é da minoria que leu até aqui: comente MÁQUINA que eu te mando no direct 1h30 de aula gratuita sobre como construir patrimônio com carta de crédito.\n\nHistória ilustrativa.",
-  "status": "pendente"
+  "status": "publicado",
+  "post_id": "18136057006837118",
+  "link": "https://www.instagram.com/p/DhdA25kn0_7/",
+  "publicado_em": "2026-12-27T10:16:20-03:00"
  },
  {
   "id": "removido-v054-c14",
