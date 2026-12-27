@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 27/12 19:13. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **29** (2 por dia → ~15 dias)
+Atualizado 27/12 19:56. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **29** (2 por dia → ~15 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| novelinha-moedete-ep2-carrossel Carrossel da novelinha da Moedete, episó | carrossel | [2026-12-27](https://www.instagram.com/p/DheDP5qiao8/) | — nao  | — nao  | — nao  |
 | novelinha-moedete-ep2 Novelinha da Moedete, episódio 2 (PATRIM | reel | [2026-12-27](https://www.instagram.com/reel/DhdpCjHhoWN/) | 📥 rascunho 2026-12-27 | ✅ [2026-12-27](https://www.linkedin.com/feed/update/urn:li:ugcPost:7543076436069277696/) | ✅ [2026-12-27](https://youtube.com/shorts/gheFwImnB4w) |
 | historinha-consorcio-furada Historinha consórcio é furada, sem capa  | carrossel | [2026-12-27](https://www.instagram.com/p/DhdA25kn0_7/) | — nao  | — nao  | — nao  |
 | novelinha-moedete-ep1-carrossel Carrossel da novelinha da Moedete, episó | carrossel | [2026-12-26](https://www.instagram.com/p/DhbeYBXGO3I/) | — nao  | — nao  | — nao  |
