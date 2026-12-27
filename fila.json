@@ -10350,6 +10350,36 @@
   "motivo": "'carta de 150 mil', 106 mil liberados"
  },
  {
+  "tipo": "carrossel",
+  "cta": false,
+  "so_instagram": true,
+  "pp_status": "nao",
+  "tt_status": "nao",
+  "li_status": "nao",
+  "yt_status": "nao",
+  "fb_status": "nao",
+  "id": "historinha-enfermeira",
+  "quando": "2026-12-29T09:55:00-03:00",
+  "titulo": "Historinha enfermeira dos plantões, sem capa (MÁQUINA)",
+  "arquivos": [
+   "slides/historinha-enfermeira/01.jpg",
+   "slides/historinha-enfermeira/02.jpg",
+   "slides/historinha-enfermeira/03.jpg",
+   "slides/historinha-enfermeira/04.jpg",
+   "slides/historinha-enfermeira/05.jpg",
+   "slides/historinha-enfermeira/06.jpg",
+   "slides/historinha-enfermeira/07.jpg",
+   "slides/historinha-enfermeira/08.jpg",
+   "slides/historinha-enfermeira/09.jpg",
+   "slides/historinha-enfermeira/10.jpg",
+   "slides/historinha-enfermeira/11.jpg",
+   "slides/historinha-enfermeira/12.jpg",
+   "slides/historinha-enfermeira/13.jpg"
+  ],
+  "legenda": "A chefe gritou no meio do corredor: \"De novo pedindo plantão, Renata? Tá devendo pra quem?\"\n\nAs colegas tinham certeza. Ninguém pega tanto plantão assim. Quando um homem de terno começou a esperar a Renata na porta do hospital, ninguém teve dúvida: era o agiota.\n\nEle era o corretor.\n\nCada plantão extra pagava a parcela de uma carta de crédito. Contemplada, ela comprou uma kitnet do lado do hospital e alugou para um residente. O aluguel ajudou a pagar a segunda. Depois a terceira.\n\nUm dia a chefe apareceu sem graça: a filha tinha passado na residência e precisava de um lugar pra alugar perto do hospital.\n\nTodo mundo achou que ela devia. Ela estava era cobrando. O aluguel.\n\nE você: plantão extra pra investir vale a pena ou é se matar de trabalhar?\n\nSe você é da minoria que leu até aqui: comente MÁQUINA que eu te mando no direct 1h30 de aula gratuita sobre como comprar imóveis para alugar com carta de crédito.\n\nHistória ilustrativa.",
+  "status": "aguardando_ok"
+ },
+ {
   "id": "2026-12-29-11",
   "quando": "2026-12-29T11:00:00-03:00",
   "tipo": "imagem",
