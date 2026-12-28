@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 28/12 17:59. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **27** (2 por dia → ~14 dias)
+Atualizado 28/12 20:00. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **27** (2 por dia → ~14 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-27-20 Carrossel: Contemplou, e agora? | carrossel | [2026-12-28](https://www.instagram.com/p/Dhgobylm-Qn/) | 📥 rascunho 2026-12-28 | ✅ [2026-12-28](https://www.linkedin.com/feed/update/urn:li:ugcPost:7543450814376394752/) | —   |
 | 2026-12-27-16 Contemplou? Não para de pagar | reel | [2026-12-28](https://www.instagram.com/reel/DhgOy8zMdMQ/) | 📥 rascunho 2026-12-28 | ✅ [2026-12-28](https://www.linkedin.com/feed/update/urn:li:ugcPost:7543394591295733760/) | ✅ [2026-12-28](https://youtube.com/shorts/pV-iCkGIa0I) |
 | historinha-professor Historinha professor de matemática, sem  | carrossel | [2026-12-28](https://www.instagram.com/p/DhfnvO7D__q/) | — nao  | — nao  | — nao  |
 | novelinha-moedete-ep2-carrossel Carrossel da novelinha da Moedete, episó | carrossel | [2026-12-27](https://www.instagram.com/p/DheDP5qiao8/) | — nao  | — nao  | — nao  |
