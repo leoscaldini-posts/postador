@@ -1,0 +1,51 @@
+name: Métricas (só leitura)
+
+on:
+  workflow_dispatch:
+    inputs:
+      desde:
+        description: 'data AAAA-MM-DD'
+        required: true
+      yt:
+        description: 'ids de Shorts do YouTube, separados por espaço'
+        required: false
+
+concurrency:
+  group: metricas
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  ler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/videos/
+      - name: Completar config
+        env:
+          ADS_CONTA: ${{ secrets.ADS_CONTA }}
+        run: |
+          python3 - <<'FIM'
+          import json, os
+          c = json.load(open('config.json'))
+          if os.environ.get('ADS_CONTA'): c.setdefault('ads', {})['conta'] = os.environ['ADS_CONTA']
+          json.dump(c, open('config.json', 'w'), ensure_ascii=False, indent=2)
+          FIM
+      - name: Ler
+        env:
+          IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN }}
+          ADS_TOKEN: ${{ secrets.ADS_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          TZ: America/Sao_Paulo
+        run: pip install -q requests >/dev/null 2>&1; python3 metricas.py ${{ inputs.desde }} ${{ inputs.yt }}
