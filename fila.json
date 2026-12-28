@@ -5898,7 +5898,14 @@
   "tt_em": "2026-12-14T14:56:27-03:00",
   "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7538300897215266817/",
   "li_id": "urn:li:share:7538300897215266817",
-  "li_em": "2026-12-14T14:56:28-03:00"
+  "li_em": "2026-12-14T14:56:28-03:00",
+  "pp_status": "publicado",
+  "pp_post_id": "18167660788509611",
+  "pp_link": "https://www.instagram.com/p/DhgPG87hcyG/",
+  "pp_em": "2026-12-28T16:18:34-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122234922164875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122234922164875869"
  },
  {
   "id": "2026-12-14-16",
@@ -10310,10 +10317,34 @@
    "videos/v2/aula6-escada/01-Contemplou-para-de-pagar.mp4"
   ],
   "legenda": "Você que paga R$ 3 mil de parcela e acabou de ser contemplado...\n\nContemplou, alugou e o inquilino paga a parcela. E agora, para de pagar?\n\nNão. O imóvel já se paga sozinho, mas aquele dinheiro que você já conseguia aportar todo mês continua saindo. Só que agora vai pra uma nova cota, pra comprar o segundo imóvel.\n\nVocê ia parar ou continuar aportando? Comenta aqui.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula6-escada-01.json",
   "tese": "aluguel_normal",
-  "quando_original": "2026-12-27T16:00:00-03:00"
+  "quando_original": "2026-12-27T16:00:00-03:00",
+  "musica": {
+   "audio_id": "1744948239772680",
+   "titulo": "Greatness",
+   "artista": "Jordan Olmos",
+   "busca": "business"
+  },
+  "post_id": "18407755276204195",
+  "link": "https://www.instagram.com/reel/DhgOy8zMdMQ/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-28T16:16:15-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "yt_status": "publicado",
+  "fb_post_id": "1598852938734922",
+  "fb_link": "https://www.facebook.com/reel/1598852938734922",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7724435727110686726",
+  "tt_em": "2026-12-28T16:16:43-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7543394591295733760/",
+  "li_id": "urn:li:ugcPost:7543394591295733760",
+  "li_em": "2026-12-28T16:17:00-03:00",
+  "yt_link": "https://youtube.com/shorts/pV-iCkGIa0I",
+  "yt_id": "pV-iCkGIa0I",
+  "yt_em": "2026-12-28T16:17:02-03:00"
  },
  {
   "id": "removido-2026-12-28-16",
