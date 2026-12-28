@@ -48,6 +48,14 @@ for m in midias:
     b = api(m['id'], fields='boost_ads_list')
     d['boost'] = b.get('boost_ads_list', {}).get('data') if 'erro' not in b else ('erro: ' + b['erro'][:120])
     out['posts'].append(d)
+for d in out['posts']:  # alcance pago de cada impulsionamento, com o token da página
+    if isinstance(d.get('boost'), list):
+        for b in d['boost']:
+            for tok in (ADS_TOKEN, TOKEN):
+                if not tok: continue
+                ins = api(f"{b['ad_id']}/insights", tok, fields='reach,impressions,spend,actions', date_preset='maximum')
+                b['insights'] = ins.get('data', ins)
+                if 'erro' not in ins: break
 conta = CFG.get('ads', {}).get('conta')
 if ADS_TOKEN and conta:
     r = api(f'{conta}/ads', ADS_TOKEN, fields='id,name,created_time,effective_status,creative{effective_instagram_media_id,source_instagram_media_id,instagram_permalink_url}', limit=200,
