@@ -2619,7 +2619,12 @@
   "pp_em": "2026-12-21T11:54:40-03:00",
   "pp_fb_status": "publicado",
   "pp_fb_post_id": "677009262158621_122233878998875869",
-  "pp_fb_link": "https://www.facebook.com/677009262158621_122233878998875869"
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122233878998875869",
+  "tt_historico": "2026-12-28",
+  "tt_status": "rascunho",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7724347684773054465",
+  "tt_em": "2026-12-28T10:34:55-03:00"
  },
  {
   "id": "2026-12-05-t1900",
@@ -5729,7 +5734,20 @@
   "li_em": "2026-12-14T09:12:09-03:00",
   "yt_link": "https://youtube.com/shorts/C3QNN0JjGqQ",
   "yt_id": "C3QNN0JjGqQ",
-  "yt_em": "2026-12-14T09:12:11-03:00"
+  "yt_em": "2026-12-14T09:12:11-03:00",
+  "pp_musica": {
+   "audio_id": "983561466214319",
+   "titulo": "Bloom Again (Instrumental)",
+   "artista": "Alex G",
+   "busca": "epic"
+  },
+  "pp_status": "publicado",
+  "pp_post_id": "18123963431281724",
+  "pp_link": "https://www.instagram.com/reel/Dhfn57tNkUo/",
+  "pp_em": "2026-12-28T10:36:26-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "1500694648827095",
+  "pp_fb_link": "https://www.facebook.com/reel/1500694648827095"
  },
  {
   "id": "removido-ouro-2026-12-14-t0700",
@@ -10203,7 +10221,10 @@
    "slides/historinha-professor/13.jpg"
   ],
   "legenda": "Em 2006, um aluno de 17 anos riu do carro do professor de matemática na frente da escola inteira.\n\nNa sala, ainda perguntou: \"Se o senhor entende tanto de dinheiro, por que não é rico?\"\n\nO professor só respondeu: \"Me faz essa pergunta de novo daqui a 20 anos.\" Naquela noite, assinou um papel e não contou para ninguém.\n\nVinte anos depois, o aluno já tinha trocado de carro seis vezes. Foi alugar um apartamento e esperou o dono chegar com a chave.\n\nChegou um carro velho que ele conhecia.\n\nUma carta de crédito virou um imóvel alugado. O aluguel ajudou a pagar o próximo. E o próximo.\n\nUm trocou de carro seis vezes. O outro comprou quatro imóveis. Quem era o pobre?\n\nSe você é da minoria que leu até aqui: comente MÁQUINA que eu te mando no direct 1h30 de aula gratuita sobre como comprar imóveis para alugar com carta de crédito.\n\nHistória ilustrativa.",
-  "status": "pendente"
+  "status": "publicado",
+  "post_id": "18018602198760746",
+  "link": "https://www.instagram.com/p/DhfnvO7D__q/",
+  "publicado_em": "2026-12-28T10:34:39-03:00"
  },
  {
   "id": "removido-v018-c16",
