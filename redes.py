@@ -363,7 +363,7 @@ def yt_publica(item):
         raise RuntimeError('YouTube Shorts só recebe vídeo')
     sys.path.insert(0, os.path.join(BASE, 'youtube'))
     import envio
-    arq = arquivos(item)[0]
+    arq = (arquivos(dict(item, arquivos=[item['arquivo_yt']])) if item.get('arquivo_yt') else arquivos(item))[0]
     titulo = re.sub(r'\s+', ' ', EMOJI.sub('', item.get('titulo_yt') or item.get('titulo') or _corpo(item.get('legenda', ''))[:80])).strip()
     titulo = (titulo[:90].rstrip() + ' #Shorts').strip()
     desc = legenda_tiktok(item) + '\n\n#Shorts'

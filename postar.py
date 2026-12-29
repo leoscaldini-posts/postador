@@ -374,6 +374,9 @@ def executa(item, fila):
         log(f"ok {item['id']} -> {link}")
         if item.get('so_instagram'):  # ex.: historinha com "comente MÁQUINA": o direct automático só existe no Instagram
             item.update(fb_status='nao')
+            for r in item.get('redes_depois', []):  # redes liberadas à parte (ex.: novelinha), saem no fim da rodada
+                if item.get(f'{r}_status') in (None, 'nao'):
+                    item[f'{r}_status'] = 'pendente'
             salva(fila)
         elif item['tipo'] != 'reel_teste':  # teste: sem impulsionar e sem Facebook
             try:

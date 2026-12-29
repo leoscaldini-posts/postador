@@ -10672,7 +10672,13 @@
   "obs": "Léo aprovou 26/12 ('Aprovo com música', 'Pode ser na terça'). A música já está no vídeo; sem_musica evita pôr outra.",
   "por_link": true,
   "legenda_redes": "Chamaram a Moedete de agiota.\n\nO construtor enrolou os dois, mas só um perdeu dinheiro. Ela comprou o terreno com consórcio e fez kitnets para alugar.\n\nAula gratuita de como a Moedete fez: https://form.excalacompany.com.br/aula-maquina\n\nHistória ilustrativa, feita com IA.",
-  "titulo_yt": "Novelinha da Moedete, episódio 3"
+  "titulo_yt": "Novelinha da Moedete, episódio 3",
+  "redes_depois": [
+   "yt",
+   "li",
+   "tt"
+  ],
+  "arquivo_yt": "videos/novelinha-moedete/episodio-3-sem-musica.mp4"
  },
  {
   "id": "removido-v022-c18",
