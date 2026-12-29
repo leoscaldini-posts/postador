@@ -1,6 +1,6 @@
 # Registro por rede
 
-Atualizado 28/12 20:29. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **27** (2 por dia → ~14 dias)
+Atualizado 28/12 23:09. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **26** (2 por dia → ~13 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
@@ -103,7 +103,7 @@ Atualizado 28/12 20:29. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-08-06 Financiar não é alavanca | reel | [2026-12-08](https://www.instagram.com/reel/DgrohM9sACF/) | —   | —   | —   |
 | 2026-12-07-20 Estático: 35 anos pagando | imagem | [2026-12-07](https://www.instagram.com/p/DgqkBMyj_hW/) | —   | —   | —   |
 | 2026-12-07-16 35 anos pagando | reel | [2026-12-07](https://www.instagram.com/reel/DgqIZJAxlDi/) | —   | —   | —   |
-| 2026-12-07-13 Oferta numero [1000000] | imagem | [2026-12-07](https://www.instagram.com/p/DgpwZFuJe0D/) | —   | —   | —   |
+| 2026-12-07-13 Oferta numero [1000000] | imagem | [2026-12-07](https://www.instagram.com/p/DgpwZFuJe0D/) | 📥 rascunho 2026-12-28 | —   | —   |
 | 2026-12-07-11 Estático: O real vai continuar perdendo | imagem | [2026-12-07](https://www.instagram.com/p/DgpmOzajqG4/) | 📥 rascunho 2026-12-28 | —   | —   |
 | 2026-12-07-06 O real vai continuar perdendo | reel | [2026-12-07](https://www.instagram.com/reel/DgpDuFaBEsH/) | 📥 rascunho 2026-12-27 | —   | —   |
 | 2026-12-06-20 Estático: O financiado não se paga | imagem | [2026-12-06](https://www.instagram.com/p/Dgn-1aDjdrg/) | 📥 rascunho 2026-12-27 | —   | —   |
