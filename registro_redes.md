@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 29/12 18:02. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **25** (2 por dia → ~13 dias)
+Atualizado 29/12 20:03. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **25** (2 por dia → ~13 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| novelinha-moedete-ep3-carrossel Carrossel da novelinha da Moedete, episó | carrossel | [2026-12-29](https://www.instagram.com/p/DhjNn_PjRYR/) | — nao  | — nao  | — nao  |
 | novelinha-moedete-ep3 Novelinha da Moedete, episódio 3 (PATRIM | reel | [2026-12-29](https://www.instagram.com/reel/Dhi0DzVOhiW/) | 📥 rascunho 2026-12-29 | ✅ [2026-12-29](https://www.linkedin.com/feed/update/urn:li:ugcPost:7543758314904428545/) | ✅ [2026-12-29](https://youtube.com/shorts/vC2tGEMa5xY) |
 | cuba-29-12 Notícia Cuba e o seu bolso (MÁQUINA), só | reel | [2026-12-29](https://www.instagram.com/reel/DhilIt_PehN/) | — nao  | — nao  | — nao  |
 | historinha-enfermeira Historinha enfermeira dos plantões, sem  | carrossel | [2026-12-29](https://www.instagram.com/p/DhiMC2rlgBY/) | — nao  | — nao  | — nao  |
