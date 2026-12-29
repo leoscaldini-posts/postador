@@ -10658,6 +10658,33 @@
   "motivo": "trocado pelo episódio 3 da Moedete (vídeo e carrossel) em 29/12"
  },
  {
+  "id": "cuba-29-12",
+  "quando": "2026-12-29T12:30:00-03:00",
+  "tipo": "reel",
+  "titulo": "Notícia Cuba e o seu bolso (MÁQUINA), só Instagram",
+  "arquivos": [
+   "videos/noticias/cuba-29-12.mp4"
+  ],
+  "legenda": "Os Estados Unidos atacaram Cuba, e essa conta pode chegar no seu bolso.\n\nO dólar já fechou em alta no mesmo dia. A Selic está em 13,75%. E quem ia financiar um imóvel paga mais caro ou fica esperando.\n\nNo consórcio não tem juros. A taxa é combinada quando você entra, e ela não muda com a Selic.\n\nComenta MÁQUINA que eu te dou acesso grátis ao curso.",
+  "status": "pendente",
+  "cta": false,
+  "so_instagram": true,
+  "sem_musica": true,
+  "sem_rodape": true,
+  "capa_url": "https://raw.githubusercontent.com/leoscaldini-posts/postador/main/videos/noticias/cuba-29-12-capa.jpg",
+  "por_link": true,
+  "impulsionar": false,
+  "ads": {
+   "status": "nao"
+  },
+  "fb_status": "nao",
+  "pp_status": "nao",
+  "tt_status": "nao",
+  "li_status": "nao",
+  "yt_status": "nao",
+  "obs": "Léo aprovou 28/12 23h45 ('Pode organizar aí para postar, tá aprovado'). Notícia: conferir antes de sair; para segurar, trocar status para reserva."
+ },
+ {
   "status": "pendente",
   "cta": false,
   "so_instagram": true,
