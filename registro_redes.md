@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 29/12 08:09. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **26** (2 por dia → ~13 dias)
+Atualizado 29/12 10:30. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **25** (2 por dia → ~13 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| historinha-enfermeira Historinha enfermeira dos plantões, sem  | carrossel | [2026-12-29](https://www.instagram.com/p/DhiMC2rlgBY/) | — nao  | — nao  | — nao  |
 | 2026-12-27-20 Carrossel: Contemplou, e agora? | carrossel | [2026-12-28](https://www.instagram.com/p/Dhgobylm-Qn/) | 📥 rascunho 2026-12-28 | ✅ [2026-12-28](https://www.linkedin.com/feed/update/urn:li:ugcPost:7543450814376394752/) | —   |
 | 2026-12-27-16 Contemplou? Não para de pagar | reel | [2026-12-28](https://www.instagram.com/reel/DhgOy8zMdMQ/) | 📥 rascunho 2026-12-28 | ✅ [2026-12-28](https://www.linkedin.com/feed/update/urn:li:ugcPost:7543394591295733760/) | ✅ [2026-12-28](https://youtube.com/shorts/pV-iCkGIa0I) |
 | historinha-professor Historinha professor de matemática, sem  | carrossel | [2026-12-28](https://www.instagram.com/p/DhfnvO7D__q/) | — nao  | — nao  | — nao  |
@@ -102,7 +103,7 @@ Atualizado 29/12 08:09. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-08-11 Estático: Financiar não é alavanca | imagem | [2026-12-08](https://www.instagram.com/p/DgsK4ZkkSvf/) | —   | —   | —   |
 | 2026-12-08-06 Financiar não é alavanca | reel | [2026-12-08](https://www.instagram.com/reel/DgrohM9sACF/) | —   | —   | —   |
 | 2026-12-07-20 Estático: 35 anos pagando | imagem | [2026-12-07](https://www.instagram.com/p/DgqkBMyj_hW/) | —   | —   | —   |
-| 2026-12-07-16 35 anos pagando | reel | [2026-12-07](https://www.instagram.com/reel/DgqIZJAxlDi/) | —   | —   | —   |
+| 2026-12-07-16 35 anos pagando | reel | [2026-12-07](https://www.instagram.com/reel/DgqIZJAxlDi/) | 📥 rascunho 2026-12-29 | —   | —   |
 | 2026-12-07-13 Oferta numero [1000000] | imagem | [2026-12-07](https://www.instagram.com/p/DgpwZFuJe0D/) | 📥 rascunho 2026-12-28 | —   | —   |
 | 2026-12-07-11 Estático: O real vai continuar perdendo | imagem | [2026-12-07](https://www.instagram.com/p/DgpmOzajqG4/) | 📥 rascunho 2026-12-28 | —   | —   |
 | 2026-12-07-06 O real vai continuar perdendo | reel | [2026-12-07](https://www.instagram.com/reel/DgpDuFaBEsH/) | 📥 rascunho 2026-12-27 | —   | —   |
