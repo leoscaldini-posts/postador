@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 29/12 12:08. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **25** (2 por dia → ~13 dias)
+Atualizado 29/12 14:10. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **25** (2 por dia → ~13 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| cuba-29-12 Notícia Cuba e o seu bolso (MÁQUINA), só | reel | [2026-12-29](https://www.instagram.com/reel/DhilIt_PehN/) | — nao  | — nao  | — nao  |
 | historinha-enfermeira Historinha enfermeira dos plantões, sem  | carrossel | [2026-12-29](https://www.instagram.com/p/DhiMC2rlgBY/) | — nao  | — nao  | — nao  |
 | 2026-12-27-20 Carrossel: Contemplou, e agora? | carrossel | [2026-12-28](https://www.instagram.com/p/Dhgobylm-Qn/) | 📥 rascunho 2026-12-28 | ✅ [2026-12-28](https://www.linkedin.com/feed/update/urn:li:ugcPost:7543450814376394752/) | —   |
 | 2026-12-27-16 Contemplou? Não para de pagar | reel | [2026-12-28](https://www.instagram.com/reel/DhgOy8zMdMQ/) | 📥 rascunho 2026-12-28 | ✅ [2026-12-28](https://www.linkedin.com/feed/update/urn:li:ugcPost:7543394591295733760/) | ✅ [2026-12-28](https://youtube.com/shorts/pV-iCkGIa0I) |
