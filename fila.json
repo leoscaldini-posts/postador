@@ -10877,10 +10877,11 @@
    "slides/v2/2026-12-30-11/05.jpg"
   ],
   "legenda": "Você que aporta R$ 3 mil por mês pra comprar imóveis...\n\nCada imóvel que se paga libera dinheiro pro próximo. Salva esse post.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "aula6-escada-07.json",
   "tese": "aluguel_normal",
-  "quando_original": "2026-12-30T11:00:00-03:00"
+  "quando_original": "2026-12-30T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2026-12-30-20",
@@ -11090,10 +11091,11 @@
    "slides/v2/2027-01-01-11/06.jpg"
   ],
   "legenda": "Você que tem uma carta de R$ 500 mil esperando o sorteio...\n\nLance fixo pago com a própria carta e mais cotas multiplicam sua chance. Salva esse post.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "aula6-escada-11.json",
   "tese": "revenda_cota",
-  "quando_original": "2027-01-01T11:00:00-03:00"
+  "quando_original": "2027-01-01T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "removido-2026-12-31-20",
@@ -11248,10 +11250,11 @@
    "slides/v2/2027-01-03-20/06.jpg"
   ],
   "legenda": "Você que quer R$ 100 mil por mês de renda com imóvel...\n\nRenda e patrimônio pra família começam com uma meta clara. Salva esse post.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "aula7-liberdade-02.json",
   "tese": "aluguel_temporada",
-  "quando_original": "2027-01-03T20:00:00-03:00"
+  "quando_original": "2027-01-03T20:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-01-20",
@@ -11367,12 +11370,13 @@
    "slides/v2/2027-01-05-20/05.jpg"
   ],
   "legenda": "Você que tem R$ 800 mil pra investir em imóvel...\n\nAntes de comprar qualquer imóvel, responde essas 4 perguntas. Salva pra usar na próxima decisão.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula2-maquina-01.json",
   "tentativas": 1,
   "ultimo_erro": "[Errno 8] Exec format error: '/tmp/cloudflared'",
   "tese": "aluguel_normal",
-  "quando_original": "2027-01-05T20:00:00-03:00"
+  "quando_original": "2027-01-05T20:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-02-20",
@@ -11500,10 +11504,11 @@
    "slides/v2/2027-01-06-11/06.jpg"
   ],
   "legenda": "Você que tem R$ 1 milhão pra comprar um imóvel...\n\nO lucro começa no dia da compra, não só no aluguel. Salva pra lembrar antes de fechar negócio.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula2-maquina-02.json",
   "tese": "leilao",
-  "quando_original": "2027-01-06T11:00:00-03:00"
+  "quando_original": "2027-01-06T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-04-06",
@@ -11670,10 +11675,11 @@
    "slides/v2/2027-01-07-11/06.jpg"
   ],
   "legenda": "Você que vai financiar um imóvel de R$ 500 mil pra morar...\n\nEntrada, prazo, taxa e o custo final de um imóvel de R$ 500 mil. Salva antes de assinar qualquer financiamento.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula2-maquina-04.json",
   "tese": "sair_aluguel",
-  "quando_original": "2027-01-07T11:00:00-03:00"
+  "quando_original": "2027-01-07T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-04-20",
@@ -11827,10 +11833,11 @@
    "slides/v2/2027-01-08-11/06.jpg"
   ],
   "legenda": "Você que paga aluguel e não tem R$ 100 mil de entrada...\n\nTrês medos comuns sobre consórcio e o que acontece de verdade. Salva e manda pra quem ainda tem essas dúvidas.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula2-maquina-06.json",
   "tese": "sair_aluguel",
-  "quando_original": "2027-01-08T11:00:00-03:00"
+  "quando_original": "2027-01-08T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "removido-v054-c46",
@@ -11953,10 +11960,11 @@
    "slides/v2/2027-01-08-20/05.jpg"
   ],
   "legenda": "Você que pode pagar R$ 10 mil de parcela por mês...\n\nO erro é medir sua capacidade pelo financiamento. Manda pra quem ganha bem e só tem um imóvel.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula2-maquina-07.json",
   "tese": "aluguel_normal",
-  "quando_original": "2027-01-08T20:00:00-03:00"
+  "quando_original": "2027-01-08T20:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-06-20",
@@ -12055,10 +12063,11 @@
    "slides/v2/2027-01-09-11/05.jpg"
   ],
   "legenda": "Você que quer um imóvel de R$ 500 mil e acha que consórcio é só taxa...\n\nMito e verdade sobre o custo do consórcio, com tudo na conta. Manda pra quem acha que consórcio é só a taxa.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula2-maquina-08.json",
   "tese": "sair_aluguel",
-  "quando_original": "2027-01-09T11:00:00-03:00"
+  "quando_original": "2027-01-09T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-07-20",
@@ -12129,10 +12138,11 @@
    "slides/v2/2027-01-10-11/05.jpg"
   ],
   "legenda": "Você que paga aluguel e não tem R$ 100 mil de entrada...\n\nTaxa sobe, seu imóvel encolhe. Entende a reação em cadeia e salva esse post.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula3-financiar-01.json",
   "tese": "sair_aluguel",
-  "quando_original": "2027-01-10T11:00:00-03:00"
+  "quando_original": "2027-01-10T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "removido-2027-01-08-20",
@@ -12234,10 +12244,11 @@
    "slides/v2/2027-01-10-20/05.jpg"
   ],
   "legenda": "Você que vai pagar R$ 5 mil de parcela num financiamento...\n\nPrimeiro a parcela, depois o custo final. As duas pesam a favor do consórcio nesse exemplo. Salva e mostra pra quem vai financiar.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula3-financiar-02.json",
   "tese": "aluguel_normal",
-  "quando_original": "2027-01-10T20:00:00-03:00"
+  "quando_original": "2027-01-10T20:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-09-20",
@@ -12335,10 +12346,11 @@
    "slides/v2/2027-01-13-11/06.jpg"
   ],
   "legenda": "Você que ganha R$ 5.600 por mês e quer um imóvel de R$ 500 mil...\n\nDa taxa pura até o custo com correção, número por número. Salva pra consultar depois.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula3-financiar-07.json",
   "tese": "sair_aluguel",
-  "quando_original": "2027-01-13T11:00:00-03:00"
+  "quando_original": "2027-01-13T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-11-06",
@@ -12426,10 +12438,11 @@
    "slides/v2/2027-01-13-20/05.jpg"
   ],
   "legenda": "Você que quer um imóvel de R$ 500 mil sem pagar juros...\n\nJuros remuneram quem emprestou. Taxa de administração paga quem administra o grupo. Salva pra explicar pra alguém.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula3-financiar-10.json",
   "tese": "sair_aluguel",
-  "quando_original": "2027-01-13T20:00:00-03:00"
+  "quando_original": "2027-01-13T20:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-11-20",
@@ -12532,10 +12545,11 @@
    "slides/v2/2027-01-14-20/05.jpg"
   ],
   "legenda": "Você que tem uma carta de R$ 500 mil e pensa em dar lance...\n\nLance não aumenta o que você paga, só muda quando você paga. Salva e manda pra quem tem medo de dar lance.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula3-financiar-14.json",
   "tese": "revenda_cota",
-  "quando_original": "2027-01-14T20:00:00-03:00"
+  "quando_original": "2027-01-14T20:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-12-20",
@@ -12593,10 +12607,11 @@
    "slides/v2/2027-01-16-11/05.jpg"
   ],
   "legenda": "Você que tem uma carta de R$ 1 milhão e pensa em dar lance...\n\nO lance alto não muda a taxa, muda o seu crédito. Salva antes de dar o próximo lance.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula3-financiar-17.json",
   "tese": "revenda_cota",
-  "quando_original": "2027-01-16T11:00:00-03:00"
+  "quando_original": "2027-01-16T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-14-06",
@@ -12669,10 +12684,11 @@
    "slides/v2/2027-01-18-11/05.jpg"
   ],
   "legenda": "Você que quer comprar um imóvel de R$ 1 milhão pra alugar...\n\nMais caro não quer dizer mais rentável. Salva antes de escolher seu próximo imóvel.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula4-imovel-04.json",
   "tese": "aluguel_normal",
-  "quando_original": "2027-01-18T11:00:00-03:00"
+  "quando_original": "2027-01-18T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-15-06",
@@ -12760,10 +12776,11 @@
    "slides/v2/2027-01-19-11/05.jpg"
   ],
   "legenda": "Você que tem R$ 600 mil pra comprar um imóvel pra alugar...\n\nPra quem aluga, surpresa custa caro. Salva e manda pra quem tá escolhendo o imóvel.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula4-imovel-06.json",
   "tese": "aluguel_normal",
-  "quando_original": "2027-01-19T11:00:00-03:00"
+  "quando_original": "2027-01-19T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-15-20",
@@ -12835,10 +12852,11 @@
    "slides/v2/2027-01-20-11/04.jpg"
   ],
   "legenda": "Você que quer um imóvel de R$ 600 mil pra alugar no Airbnb...\n\nAntes de descartar a sua cidade pro Airbnb, olha esses sinais. Salva esse.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula4-imovel-08.json",
   "tese": "aluguel_temporada",
-  "quando_original": "2027-01-20T11:00:00-03:00"
+  "quando_original": "2027-01-20T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-16-20",
@@ -12941,10 +12959,11 @@
    "slides/v2/2027-01-20-20/05.jpg"
   ],
   "legenda": "Você que quer investir R$ 500 mil em imóvel pra alugar...\n\nAntes de copiar o Airbnb que deu certo na praia, olha a demanda da sua cidade. Salva esse.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula4-imovel-09.json",
   "tese": "aluguel_normal",
-  "quando_original": "2027-01-20T20:00:00-03:00"
+  "quando_original": "2027-01-20T20:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-17-20",
@@ -13018,10 +13037,11 @@
    "slides/v2/2027-01-21-11/06.jpg"
   ],
   "legenda": "Você que quer investir R$ 1 milhão em kitnets pra alugar por temporada...\n\nLugar certo, kitnet otimizada e locação por temporada. Salva esse post.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula4-imovel-10.json",
   "tese": "aluguel_temporada",
-  "quando_original": "2027-01-21T11:00:00-03:00"
+  "quando_original": "2027-01-21T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-18-20",
@@ -13134,10 +13154,11 @@
    "slides/v2/2027-01-21-20/06.jpg"
   ],
   "legenda": "Você que quer R$ 5 mil por mês de renda com kitnet...\n\nOs mitos que fazem muita gente desistir de kitnet, e o que é verdade. Manda pra quem tem esse medo.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula4-imovel-11.json",
   "tese": "aluguel_normal",
-  "quando_original": "2027-01-21T20:00:00-03:00"
+  "quando_original": "2027-01-21T20:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "removido-2027-01-19-20",
@@ -13226,10 +13247,11 @@
    "slides/v2/2027-01-22-11/06.jpg"
   ],
   "legenda": "Você que vai comprar um imóvel de R$ 500 mil pra alugar...\n\nAs respostas diretas pra quem vai comprar pra alugar. Salva e consulta antes de fechar.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula4-imovel-12.json",
   "tese": "aluguel_normal",
-  "quando_original": "2027-01-22T11:00:00-03:00"
+  "quando_original": "2027-01-22T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "removido-2027-01-20-20",
@@ -13298,10 +13320,11 @@
    "slides/v2/2027-01-24-11/05.jpg"
   ],
   "legenda": "Você que quer arrematar um imóvel de R$ 700 mil em leilão...\n\nLeilão é a peça que mantém o crédito imobiliário funcionando. Manda pra quem tem receio de comprar em leilão.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula5-compra-locacao-05.json",
   "tese": "leilao",
-  "quando_original": "2027-01-24T11:00:00-03:00"
+  "quando_original": "2027-01-24T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "removido-2027-01-21-20",
@@ -13376,10 +13399,11 @@
    "slides/v2/2027-01-25-20/05.jpg"
   ],
   "legenda": "Você que quer arrematar um imóvel de R$ 1 milhão com consórcio...\n\nPasso a passo de uma manobra que comia o lucro. Salva e segue pra ver a continuação.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula5-compra-locacao-08.json",
   "tese": "leilao",
-  "quando_original": "2027-01-25T20:00:00-03:00"
+  "quando_original": "2027-01-25T20:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-22-20",
@@ -13482,10 +13506,11 @@
    "slides/v2/2027-01-26-11/05.jpg"
   ],
   "legenda": "Você que tem um imóvel quitado e quer arrematar outro de R$ 800 mil...\n\nO prazo de 24 horas não precisa travar o consórcio no leilão. Salva e manda pra quem já desistiu de um leilão por isso.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula5-compra-locacao-09.json",
   "tese": "leilao",
-  "quando_original": "2027-01-26T11:00:00-03:00"
+  "quando_original": "2027-01-26T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-23-20",
@@ -13558,10 +13583,11 @@
    "slides/v2/2027-01-27-11/05.jpg"
   ],
   "legenda": "Você que quer receber R$ 3 mil de aluguel todo mês...\n\nA demanda por aluguel já está aí. Salva e manda pra quem tá pensando em investir.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula5-compra-locacao-12.json",
   "tese": "aluguel_normal",
-  "quando_original": "2027-01-27T11:00:00-03:00"
+  "quando_original": "2027-01-27T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-24-20",
@@ -13649,10 +13675,11 @@
    "slides/v2/2027-01-28-11/05.jpg"
   ],
   "legenda": "Você que quer R$ 5.800 sobrando todo mês com imóvel...\n\nA divisão da conta entre você e o inquilino. Salva e manda pra quem acha que imóvel é caro.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula5-compra-locacao-14.json",
   "tese": "aluguel_normal",
-  "quando_original": "2027-01-28T11:00:00-03:00"
+  "quando_original": "2027-01-28T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-26-13",
@@ -13710,10 +13737,11 @@
    "slides/v2/2027-01-28-20/05.jpg"
   ],
   "legenda": "Você que quer R$ 15 mil por mês de renda com kitnet...\n\nMesma kitnet, dois tipos de cidade. Salva pra comparar com a sua região.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula5-compra-locacao-15.json",
   "tese": "aluguel_temporada",
-  "quando_original": "2027-01-28T20:00:00-03:00"
+  "quando_original": "2027-01-28T20:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-26-20",
@@ -13786,10 +13814,11 @@
    "slides/v2/2027-01-30-20/05.jpg"
   ],
   "legenda": "Você que quer investir R$ 1 milhão em kitnets...\n\nO que fazer e o que evitar pra locação hoje. Salva e manda pra quem tá escolhendo imóvel.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula5-compra-locacao-20.json",
   "tese": "aluguel_normal",
-  "quando_original": "2027-01-30T20:00:00-03:00"
+  "quando_original": "2027-01-30T20:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-27-20",
@@ -13847,10 +13876,11 @@
    "slides/v2/2027-01-31-20/05.jpg"
   ],
   "legenda": "Você que tem um imóvel de R$ 600 mil alugado...\n\nQuanto do seu imóvel outra pessoa paga, em cada tipo de locação. Salva esse.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula5-compra-locacao-22.json",
   "tese": "aluguel_temporada",
-  "quando_original": "2027-01-31T20:00:00-03:00"
+  "quando_original": "2027-01-31T20:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-29-06",
@@ -13938,10 +13968,11 @@
    "slides/v2/2027-02-01-11/05.jpg"
   ],
   "legenda": "Você que paga R$ 3 mil de parcela e acabou de ser contemplado...\n\nQuando o imóvel começa a se pagar, você tem dois caminhos. Manda pra quem acabou de contemplar.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula6-escada-01.json",
   "tese": "aluguel_normal",
-  "quando_original": "2027-02-01T11:00:00-03:00"
+  "quando_original": "2027-02-01T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-29-20",
@@ -14054,10 +14085,11 @@
    "slides/v2/2027-02-03-11/04.jpg"
   ],
   "legenda": "Você que quer um patrimônio de R$ 1,6 milhão em imóvel...\n\nPatrimônio é o que te dá poder de decidir. Salva esse.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula6-escada-06.json",
   "tese": "aluguel_normal",
-  "quando_original": "2027-02-03T11:00:00-03:00"
+  "quando_original": "2027-02-03T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-01-31-06",
@@ -14130,10 +14162,11 @@
    "slides/v2/2027-02-03-20/05.jpg"
   ],
   "legenda": "Você que aporta R$ 3 mil por mês pra comprar imóveis...\n\nCada contemplação libera dinheiro pra próxima cota. Salva e acompanha a escada.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula6-escada-07.json",
   "tese": "aluguel_normal",
-  "quando_original": "2027-02-03T20:00:00-03:00"
+  "quando_original": "2027-02-03T20:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-02-01-13",
@@ -14191,10 +14224,11 @@
    "slides/v2/2027-02-05-20/05.jpg"
   ],
   "legenda": "Você que tem uma carta de R$ 500 mil esperando o sorteio...\n\nDuas formas de concorrer, uma cota a mais de chance. Salva e manda pra quem tá esperando o sorteio.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula6-escada-11.json",
   "tese": "revenda_cota",
-  "quando_original": "2027-02-05T20:00:00-03:00"
+  "quando_original": "2027-02-05T20:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-02-01-20",
@@ -14297,10 +14331,11 @@
    "slides/v2/2027-02-06-11/05.jpg"
   ],
   "legenda": "Você que tem R$ 20 mil por mês pra investir em imóvel...\n\nDo primeiro passo ao plano grande, cada orçamento tem um começo. Salva esse.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula6-escada-12.json",
   "tese": "aluguel_normal",
-  "quando_original": "2027-02-06T11:00:00-03:00"
+  "quando_original": "2027-02-06T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "2027-02-02-20",
@@ -14371,10 +14406,11 @@
    "slides/v2/2027-02-09-11/05.jpg"
   ],
   "legenda": "Você que tem um imóvel quitado de R$ 1 milhão parado...\n\nUm uso do consórcio que pouca gente conhece. Manda pra um empresário.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "reserva",
   "origem": "r2/aula7-liberdade-06.json",
   "tese": "aluguel_normal",
-  "quando_original": "2027-02-09T11:00:00-03:00"
+  "quando_original": "2027-02-09T11:00:00-03:00",
+  "reserva_motivo": "2026-12-28 Léo: tirar o carrossel das 20h (quase ninguém vê); volta trocando para pendente"
  },
  {
   "id": "removido-2027-02-03-20",
