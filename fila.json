@@ -10716,7 +10716,7 @@
   "publicado_em": "2026-12-29T14:10:14-03:00"
  },
  {
-  "status": "pendente",
+  "status": "publicado",
   "cta": false,
   "so_instagram": true,
   "impulsionar": false,
@@ -10724,9 +10724,9 @@
    "status": "nao"
   },
   "pp_status": "nao",
-  "tt_status": "nao",
-  "li_status": "nao",
-  "yt_status": "nao",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "yt_status": "publicado",
   "fb_status": "nao",
   "id": "novelinha-moedete-ep3",
   "tipo": "reel",
@@ -10748,7 +10748,19 @@
    "li",
    "tt"
   ],
-  "arquivo_yt": "videos/novelinha-moedete/episodio-3-sem-musica.mp4"
+  "arquivo_yt": "videos/novelinha-moedete/episodio-3-sem-musica.mp4",
+  "post_id": "18157022323480560",
+  "link": "https://www.instagram.com/reel/Dhi0DzVOhiW/",
+  "publicado_em": "2026-12-29T16:20:40-03:00",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7724807750031018005",
+  "tt_em": "2026-12-29T16:21:51-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7543758314904428545/",
+  "li_id": "urn:li:ugcPost:7543758314904428545",
+  "li_em": "2026-12-29T16:22:18-03:00",
+  "yt_link": "https://youtube.com/shorts/vC2tGEMa5xY",
+  "yt_id": "vC2tGEMa5xY",
+  "yt_em": "2026-12-29T16:22:23-03:00"
  },
  {
   "id": "removido-v022-c18",
