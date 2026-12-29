@@ -15106,5 +15106,35 @@
   "origem": "oferta",
   "quando_original": "2027-02-20T12:30:00-03:00",
   "motivo": "grade 3 por dia desde 27/12/2026 (historinha 10h, corte 16h, carrossel do corte 20h); volta com status pendente"
+ },
+ {
+  "tipo": "carrossel",
+  "cta": false,
+  "so_instagram": true,
+  "pp_status": "nao",
+  "tt_status": "nao",
+  "li_status": "nao",
+  "yt_status": "nao",
+  "fb_status": "nao",
+  "id": "historinha-heranca",
+  "quando": "2027-01-01T09:55:00-03:00",
+  "titulo": "Historinha a herança do avô, sem capa (MÁQUINA)",
+  "arquivos": [
+   "slides/historinha-heranca/01.jpg",
+   "slides/historinha-heranca/02.jpg",
+   "slides/historinha-heranca/03.jpg",
+   "slides/historinha-heranca/04.jpg",
+   "slides/historinha-heranca/05.jpg",
+   "slides/historinha-heranca/06.jpg",
+   "slides/historinha-heranca/07.jpg",
+   "slides/historinha-heranca/08.jpg",
+   "slides/historinha-heranca/09.jpg",
+   "slides/historinha-heranca/10.jpg",
+   "slides/historinha-heranca/11.jpg",
+   "slides/historinha-heranca/12.jpg",
+   "slides/historinha-heranca/13.jpg"
+  ],
+  "legenda": "\"O vô sempre gostou mais de você, Lucas.\"\n\nNa leitura do testamento, o Bruno nem esperou o advogado terminar. Mas o papel era claro: R$ 100 mil para cada neto. Partes iguais.\n\nEle não acreditou. No almoço de domingo, cochichava com a avó: \"aposto que ele levou mais por fora\".\n\nOs anos passaram. O Bruno deixou os R$ 100 mil na poupança. O Lucas continuou indo trabalhar de ônibus, de uniforme, e virou piada: \"tá guardando o dinheiro do vô debaixo do colchão?\"\n\nNinguém sabia que ele tinha usado o dinheiro como lance numa carta de crédito. Contemplado, comprou um apartamento e alugou. O aluguel ajudou a pagar o segundo.\n\nAté que o Bruno descobriu. \"Dois imóveis alugados? Eu sabia! O vô deu mais pra você!\"\n\nA avó colocou uma pasta velha na mesa: \"Ninguém deu nada a mais. O teu avô fez igual em 1985. Esta casa aqui era o primeiro imóvel de aluguel dele.\"\n\nA herança foi igual. O que cada um fez com ela, não.\n\nE você: deixava os R$ 100 mil na poupança ou colocava num imóvel para alugar?\n\nSe você é da minoria que leu até aqui: comente MÁQUINA que eu te mando no direct 1h30 de aula gratuita sobre como comprar imóveis para alugar com carta de crédito.\n\nHistória ilustrativa.",
+  "status": "aguardando_ok"
  }
 ]
