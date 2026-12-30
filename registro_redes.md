@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 30/12 00:10. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **24** (2 por dia → ~12 dias)
+Atualizado 30/12 10:29. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **23** (2 por dia → ~12 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| historinha-dona-cida Historinha as chaves da Dona Cida, sem c | carrossel | [2026-12-30](https://www.instagram.com/p/Dhkwtpzjdc2/) | — nao  | — nao  | — nao  |
 | novelinha-moedete-ep3-carrossel Carrossel da novelinha da Moedete, episó | carrossel | [2026-12-29](https://www.instagram.com/p/DhjNn_PjRYR/) | — nao  | — nao  | — nao  |
 | novelinha-moedete-ep3 Novelinha da Moedete, episódio 3 (PATRIM | reel | [2026-12-29](https://www.instagram.com/reel/Dhi0DzVOhiW/) | 📥 rascunho 2026-12-29 | ✅ [2026-12-29](https://www.linkedin.com/feed/update/urn:li:ugcPost:7543758314904428545/) | ✅ [2026-12-29](https://youtube.com/shorts/vC2tGEMa5xY) |
 | cuba-29-12 Notícia Cuba e o seu bolso (MÁQUINA), só | reel | [2026-12-29](https://www.instagram.com/reel/DhilIt_PehN/) | — nao  | — nao  | — nao  |
@@ -104,7 +105,7 @@ Atualizado 30/12 00:10. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-08-16 14% x 4,55% ao ano | reel | [2026-12-08](https://www.instagram.com/reel/DgstKedM-1x/) | —   | —   | —   |
 | 2026-12-08-13 Oferta detalhe [600000] | imagem | [2026-12-08](https://www.instagram.com/p/DgsVKYcHLoT/) | —   | —   | —   |
 | 2026-12-08-11 Estático: Financiar não é alavanca | imagem | [2026-12-08](https://www.instagram.com/p/DgsK4ZkkSvf/) | —   | —   | —   |
-| 2026-12-08-06 Financiar não é alavanca | reel | [2026-12-08](https://www.instagram.com/reel/DgrohM9sACF/) | —   | —   | —   |
+| 2026-12-08-06 Financiar não é alavanca | reel | [2026-12-08](https://www.instagram.com/reel/DgrohM9sACF/) | 📥 rascunho 2026-12-30 | —   | —   |
 | 2026-12-07-20 Estático: 35 anos pagando | imagem | [2026-12-07](https://www.instagram.com/p/DgqkBMyj_hW/) | 📥 rascunho 2026-12-29 | —   | —   |
 | 2026-12-07-16 35 anos pagando | reel | [2026-12-07](https://www.instagram.com/reel/DgqIZJAxlDi/) | 📥 rascunho 2026-12-29 | —   | —   |
 | 2026-12-07-13 Oferta numero [1000000] | imagem | [2026-12-07](https://www.instagram.com/p/DgpwZFuJe0D/) | 📥 rascunho 2026-12-28 | —   | —   |

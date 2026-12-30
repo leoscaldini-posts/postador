@@ -3020,7 +3020,12 @@
   "pp_em": "2026-12-22T08:05:44-03:00",
   "pp_fb_status": "publicado",
   "pp_fb_post_id": "1948152533221393",
-  "pp_fb_link": "https://www.facebook.com/reel/1948152533221393"
+  "pp_fb_link": "https://www.facebook.com/reel/1948152533221393",
+  "tt_historico": "2026-12-30",
+  "tt_status": "rascunho",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7725088252302952455",
+  "tt_em": "2026-12-30T10:29:31-03:00"
  },
  {
   "id": "removido-v065-c01",
@@ -6392,7 +6397,20 @@
   "li_em": "2026-12-16T08:10:09-03:00",
   "yt_link": "https://youtube.com/shorts/YCqQjesR70Y",
   "yt_id": "YCqQjesR70Y",
-  "yt_em": "2026-12-16T08:10:11-03:00"
+  "yt_em": "2026-12-16T08:10:11-03:00",
+  "pp_musica": {
+   "audio_id": "1781482885196088",
+   "titulo": "Gotta Go Faster",
+   "artista": "Kolektivo",
+   "busca": "instrumental"
+  },
+  "pp_status": "publicado",
+  "pp_post_id": "17878007115641556",
+  "pp_link": "https://www.instagram.com/reel/Dhkw4pjS3Nd/",
+  "pp_em": "2026-12-30T10:31:23-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "4691472254508988",
+  "pp_fb_link": "https://www.facebook.com/reel/4691472254508988"
  },
  {
   "id": "removido-ouro-2026-12-16-t0700",
@@ -10883,7 +10901,10 @@
    "slides/historinha-dona-cida/13.jpg"
   ],
   "legenda": "\"Alguém viu a Dona Cida entrando no 302 de noite? Ele tá vazio.\"\n\nFoi assim que começou no grupo do prédio. Depois veio o 508. A moradora do 6º avisou que ia chamar o síndico: \"essa mulher tem chave de tudo\".\n\nNa assembleia, o síndico apontou: \"A senhora tem explicação pra isso?\"\n\nEla colocou 4 chaves na mesa.\n\n15 anos antes, com o salário de zeladora, a Dona Cida entrou numa carta de crédito. Contemplada, comprou um apartamento no prédio que ela limpava. E alugou. O aluguel ajudou a pagar o segundo. Depois o terceiro e o quarto.\n\n\"Eu entro de noite porque de dia eu trabalho. Pra vocês.\"\n\nVocês contavam os passos dela. Ela contava os aluguéis.\n\nE aí: com 4 apartamentos alugados, ela devia continuar trabalhando de zeladora?\n\nSe você é da minoria que leu até aqui: comente MÁQUINA que eu te mando no direct 1h30 de aula gratuita sobre como comprar imóveis para alugar com carta de crédito.\n\nHistória ilustrativa.",
-  "status": "pendente"
+  "status": "publicado",
+  "post_id": "18396220678224614",
+  "link": "https://www.instagram.com/p/Dhkwtpzjdc2/",
+  "publicado_em": "2026-12-30T10:29:10-03:00"
  },
  {
   "id": "removido-v024-c19",
