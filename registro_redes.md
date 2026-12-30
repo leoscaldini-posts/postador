@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 30/12 14:05. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **23** (2 por dia → ~12 dias)
+Atualizado 30/12 16:18. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **23** (2 por dia → ~12 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2026-12-30-06 O negócio é exponencial | reel | [2026-12-30](https://www.instagram.com/reel/DhlYi3YhF9b/) | 📥 rascunho 2026-12-30 | ✅ [2026-12-30](https://www.linkedin.com/feed/update/urn:li:ugcPost:7544119814772985856/) | ✅ [2026-12-30](https://youtube.com/shorts/_uWv8AderlI) |
 | historinha-dona-cida Historinha as chaves da Dona Cida, sem c | carrossel | [2026-12-30](https://www.instagram.com/p/Dhkwtpzjdc2/) | — nao  | — nao  | — nao  |
 | novelinha-moedete-ep3-carrossel Carrossel da novelinha da Moedete, episó | carrossel | [2026-12-29](https://www.instagram.com/p/DhjNn_PjRYR/) | — nao  | — nao  | — nao  |
 | novelinha-moedete-ep3 Novelinha da Moedete, episódio 3 (PATRIM | reel | [2026-12-29](https://www.instagram.com/reel/Dhi0DzVOhiW/) | 📥 rascunho 2026-12-29 | ✅ [2026-12-29](https://www.linkedin.com/feed/update/urn:li:ugcPost:7543758314904428545/) | ✅ [2026-12-29](https://youtube.com/shorts/vC2tGEMa5xY) |

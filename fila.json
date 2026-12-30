@@ -6565,7 +6565,20 @@
   "li_em": "2026-12-16T16:06:48-03:00",
   "yt_link": "https://youtube.com/shorts/i9Ic3oxqVSs",
   "yt_id": "i9Ic3oxqVSs",
-  "yt_em": "2026-12-16T16:06:50-03:00"
+  "yt_em": "2026-12-16T16:06:50-03:00",
+  "pp_musica": {
+   "audio_id": "5513486825393122",
+   "titulo": "Hidden Beneath",
+   "artista": "Sam Marshall",
+   "busca": "lofi"
+  },
+  "pp_status": "publicado",
+  "pp_post_id": "18145156120626131",
+  "pp_link": "https://www.instagram.com/reel/DhlYwGthLL_/",
+  "pp_em": "2026-12-30T16:19:29-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "1534100108824303",
+  "pp_fb_link": "https://www.facebook.com/reel/1534100108824303"
  },
  {
   "id": "2026-12-16-animado",
@@ -10968,10 +10981,34 @@
    "videos/v2/aula6-escada/07-O-negocio-e-exponencial.mp4"
   ],
   "legenda": "Você que aporta R$ 3 mil por mês pra comprar imóveis...\n\nUm imóvel que paga por 2, que paga por 3... o negócio é exponencial.\n\nQuando a cota contempla e o imóvel começa a se pagar, seu orçamento fica livre pra comprar mais. O aporte que você fazia vai pra mais uma cota, e o que sobra do outro imóvel vai pra mais 3, mais 4.\n\nSalva e manda pra quem está começando no consórcio.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula6-escada-07.json",
   "tese": "aluguel_normal",
-  "quando_original": "2026-12-30T06:00:00-03:00"
+  "quando_original": "2026-12-30T06:00:00-03:00",
+  "musica": {
+   "audio_id": "1033455569449469",
+   "titulo": "Peace",
+   "artista": "LAVLO",
+   "busca": "lofi"
+  },
+  "post_id": "18159814516552908",
+  "link": "https://www.instagram.com/reel/DhlYi3YhF9b/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-30T16:17:44-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "yt_status": "publicado",
+  "fb_post_id": "30544074651864594",
+  "fb_link": "https://www.facebook.com/reel/30544074651864594",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7725178236325464065",
+  "tt_em": "2026-12-30T16:18:30-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7544119814772985856/",
+  "li_id": "urn:li:ugcPost:7544119814772985856",
+  "li_em": "2026-12-30T16:18:47-03:00",
+  "yt_link": "https://youtube.com/shorts/_uWv8AderlI",
+  "yt_id": "_uWv8AderlI",
+  "yt_em": "2026-12-30T16:18:48-03:00"
  },
  {
   "id": "2026-12-30-16",
