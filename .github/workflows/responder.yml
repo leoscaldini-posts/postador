@@ -1,11 +1,23 @@
 name: Responder comentários (palavra-chave)
 
 # Quem comenta a palavra-chave (ex.: MÁQUINA) recebe o direct e a resposta no comentário.
-# Roda a cada 5 minutos (o GitHub às vezes atrasa alguns minutos). Não publica nada.
+# Um vigia fica ~5h40 ligado, olhando os comentários a cada 5 minutos, e ao terminar chama o próximo.
+# O agendamento abaixo é só reserva: se a corrente parar, o próximo agendamento que sair religa o vigia.
+# A concorrência 'responder' garante um vigia por vez, então o mesmo comentário não recebe direct em dobro.
+# Não publica nada.
 on:
   schedule:
     - cron: '*/5 * * * *'
   workflow_dispatch:
+    inputs:
+      minutos:
+        description: 'Quanto tempo o vigia fica ligado (padrão 340)'
+        required: false
+        default: '340'
+      intervalo:
+        description: 'Segundos entre uma olhada e outra (padrão 300)'
+        required: false
+        default: '300'
 
 concurrency:
   group: responder
@@ -13,11 +25,12 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   responder:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
         with:
@@ -30,21 +43,35 @@ jobs:
             !/videos/
             !/slides/
 
-      - name: Responder
+      - name: Vigiar comentários (a cada 5 min, por ~5h40)
         env:
           IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN }}
           TZ: America/Sao_Paulo
           PYTHONUNBUFFERED: "1"
-        run: python3 postar.py --so-responder
-
-      - name: Salvar respondidos
-        if: always()
+          MINUTOS: ${{ inputs.minutos || '340' }}
+          INTERVALO: ${{ inputs.intervalo || '300' }}
         run: |
           git config user.name "postador"
           git config user.email "postador@users.noreply.github.com"
-          git checkout -- postador.log 2>/dev/null || true
-          if [ -e respondidos.json ]; then git add respondidos.json; fi
-          if ! git diff --cached --quiet; then
-            git commit -m "respondidos: $(date -u +%FT%TZ)"
-            for i in 1 2 3 4 5; do git pull --rebase --autostash origin main && git push origin HEAD:main && break; sleep $((i*5)); done
-          fi
+          fim=$(( $(date +%s) + MINUTOS*60 ))
+          while :; do
+            git checkout -- postador.log 2>/dev/null || true
+            git pull -q --rebase --autostash origin main || true
+            echo "olhada $(date +%H:%M:%S)"
+            python3 postar.py --so-responder || echo "responder: rodada com erro"
+            git checkout -- postador.log 2>/dev/null || true
+            if [ -e respondidos.json ]; then git add respondidos.json; fi
+            if ! git diff --cached --quiet; then
+              git commit -q -m "respondidos: $(date -u +%FT%TZ)"
+              for i in 1 2 3 4 5; do git pull -q --rebase --autostash origin main && git push -q origin HEAD:main && break; sleep $((i*5)); done
+            fi
+            [ $(( $(date +%s) + INTERVALO )) -lt $fim ] || break
+            sleep $INTERVALO
+          done
+
+      - name: Chamar o próximo vigia
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST repos/${{ github.repository }}/actions/workflows/responder.yml/dispatches -f ref=main
