@@ -44,6 +44,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   postar:
@@ -147,3 +148,12 @@ jobs:
             git commit -m "fila: $(date -u +%FT%TZ)"
             git pull --rebase origin main && git push origin HEAD:main
           fi
+
+      # o agendamento de 5 em 5 min do responder.yml às vezes fica horas sem rodar;
+      # toda rodada do postador (disparada pelo cron-job.org) também chama o responder
+      - name: Chamar o responder de comentários
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST repos/${{ github.repository }}/actions/workflows/responder.yml/dispatches -f ref=main
