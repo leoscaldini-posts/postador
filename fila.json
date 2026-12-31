@@ -11457,13 +11457,14 @@
   "tipo": "reel",
   "titulo": "Pra ganhar R$ 100 mil por mês",
   "arquivos": [
-   "videos/v2/aula7-liberdade/02-Pra-ganhar-100-mil-por-mes.mp4"
+   "videos/gancho/2027-01-01-ganhar-100-mil-novo.mp4"
   ],
   "legenda": "Você que quer R$ 100 mil por mês de renda com imóvel...\n\nQuer R$ 100 mil por mês? Você vai precisar de 10 imóveis desses.\n\nUm imóvel de R$ 1,1 milhão alugado por temporada no Airbnb rende cerca de R$ 11 mil. E o imóvel que vale R$ 500 mil hoje vai valer quase R$ 1,2 milhão em 18 anos. Por isso preciso saber sua meta: quanto quer ganhar e quanto quer deixar pra sua família.\n\nPra quem você quer deixar esse patrimônio? Comenta aqui.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
   "status": "pendente",
   "origem": "aula7-liberdade-02.json",
   "tese": "aluguel_temporada",
-  "quando_original": "2027-01-03T16:00:00-03:00"
+  "quando_original": "2027-01-03T16:00:00-03:00",
+  "arquivo_original": "videos/v2/aula7-liberdade/02-Pra-ganhar-100-mil-por-mes.mp4"
  },
  {
   "id": "2027-01-03-20",
@@ -11595,13 +11596,14 @@
   "tipo": "reel",
   "titulo": "A máquina tem 4 peças",
   "arquivos": [
-   "videos/v2/aula2-maquina-tc/01-A-maquina-tem-4-pecas-TELA-CHEIA.mp4"
+   "videos/gancho/2027-01-02-maquina-4-pecas-novo.mp4"
   ],
   "legenda": "Você que tem R$ 800 mil pra investir em imóvel...\n\nInvestir em imóvel não é uma decisão só. São quatro.\n\nCom que crédito você compra: à vista, financiado ou consórcio. Qual imóvel: apartamento, casa, kitnet ou comercial. Como você compra: na imobiliária ou arrematando no leilão. E como você aluga: normal ou por temporada.\n\nDá pra fazer diversas combinações. A escolha certa transforma a máquina numa potência. A errada pode te afundar em dívidas.\n\nHoje você compraria à vista, financiado ou no consórcio?\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
   "status": "pendente",
   "origem": "r2/aula2-maquina-01.json",
   "tese": "aluguel_normal",
-  "quando_original": "2027-01-05T16:00:00-03:00"
+  "quando_original": "2027-01-05T16:00:00-03:00",
+  "arquivo_original": "videos/v2/aula2-maquina-tc/01-A-maquina-tem-4-pecas-TELA-CHEIA.mp4"
  },
  {
   "id": "removido-v028-c21",
