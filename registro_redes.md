@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 31/12 11:30. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **21** (2 por dia → ~11 dias)
+Atualizado 31/12 17:01. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **21** (2 por dia → ~11 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2027-01-01-06 Lance fixo: 10x mais chance | reel | [2026-12-31](https://www.instagram.com/reel/DhoCNCth8o_/) | 📥 rascunho 2026-12-31 | ✅ [2026-12-31](https://www.linkedin.com/feed/update/urn:li:ugcPost:7544492939654328320/) | ✅ [2026-12-31](https://youtube.com/shorts/NeOuJQcJ0AY) |
 | historinha-reveillon Historinha a rodada do Réveillon, sem ca | carrossel | [2026-12-31](https://www.instagram.com/p/DhncfoujeMb/) | — nao  | — nao  | — nao  |
 | 2026-12-30-06 O negócio é exponencial | reel | [2026-12-30](https://www.instagram.com/reel/DhlYi3YhF9b/) | 📥 rascunho 2026-12-30 | ✅ [2026-12-30](https://www.linkedin.com/feed/update/urn:li:ugcPost:7544119814772985856/) | ✅ [2026-12-30](https://youtube.com/shorts/_uWv8AderlI) |
 | historinha-dona-cida Historinha as chaves da Dona Cida, sem c | carrossel | [2026-12-30](https://www.instagram.com/p/Dhkwtpzjdc2/) | — nao  | — nao  | — nao  |

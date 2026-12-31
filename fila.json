@@ -6865,7 +6865,20 @@
   "li_em": "2026-12-17T16:10:11-03:00",
   "yt_link": "https://youtube.com/shorts/pkwSxgFhmZg",
   "yt_id": "pkwSxgFhmZg",
-  "yt_em": "2026-12-17T16:10:13-03:00"
+  "yt_em": "2026-12-17T16:10:13-03:00",
+  "pp_musica": {
+   "audio_id": "1074778515202841",
+   "titulo": "Again",
+   "artista": "Giulio Cercato",
+   "busca": "motivacional"
+  },
+  "pp_status": "publicado",
+  "pp_post_id": "18159489700543848",
+  "pp_link": "https://www.instagram.com/reel/DhoCbopAnhZ/",
+  "pp_em": "2026-12-31T17:02:21-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "1217752424094456",
+  "pp_fb_link": "https://www.facebook.com/reel/1217752424094456"
  },
  {
   "id": "removido-ouro-2026-12-17-t1730",
@@ -11266,10 +11279,34 @@
    "videos/v2/aula6-escada/11-Lance-fixo-10x-mais-chance.mp4"
   ],
   "legenda": "Você que tem uma carta de R$ 500 mil esperando o sorteio...\n\nDá pra aumentar sua chance de contemplar em 10 vezes, sem tirar dinheiro do bolso.\n\nO lance fixo é pago com um pedaço da própria carta. Você concorre no sorteio normal e também no lance fixo, que desempata entre menos pessoas. E se você tiver 10 cotas, tem 10 vezes mais chance do que com uma só.\n\nSalva pra não esquecer.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula6-escada-11.json",
   "tese": "revenda_cota",
-  "quando_original": "2027-01-01T06:00:00-03:00"
+  "quando_original": "2027-01-01T06:00:00-03:00",
+  "musica": {
+   "audio_id": "750168916679326",
+   "titulo": "Piano For A Fallen World",
+   "artista": "Brent Bourgeois",
+   "busca": "motivacional"
+  },
+  "post_id": "17879150691649554",
+  "link": "https://www.instagram.com/reel/DhoCNCth8o_/",
+  "fb_status": "publicado",
+  "publicado_em": "2026-12-31T17:00:23-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "yt_status": "publicado",
+  "fb_post_id": "1656597049838154",
+  "fb_link": "https://www.facebook.com/reel/1656597049838154",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7725560507440105473",
+  "tt_em": "2026-12-31T17:01:09-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7544492939654328320/",
+  "li_id": "urn:li:ugcPost:7544492939654328320",
+  "li_em": "2026-12-31T17:01:27-03:00",
+  "yt_link": "https://youtube.com/shorts/NeOuJQcJ0AY",
+  "yt_id": "NeOuJQcJ0AY",
+  "yt_em": "2026-12-31T17:01:30-03:00"
  },
  {
   "id": "removido-v024-c23",
