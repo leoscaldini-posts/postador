@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 31/12 08:05. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **22** (2 por dia → ~11 dias)
+Atualizado 31/12 11:30. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **21** (2 por dia → ~11 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| historinha-reveillon Historinha a rodada do Réveillon, sem ca | carrossel | [2026-12-31](https://www.instagram.com/p/DhncfoujeMb/) | — nao  | — nao  | — nao  |
 | 2026-12-30-06 O negócio é exponencial | reel | [2026-12-30](https://www.instagram.com/reel/DhlYi3YhF9b/) | 📥 rascunho 2026-12-30 | ✅ [2026-12-30](https://www.linkedin.com/feed/update/urn:li:ugcPost:7544119814772985856/) | ✅ [2026-12-30](https://youtube.com/shorts/_uWv8AderlI) |
 | historinha-dona-cida Historinha as chaves da Dona Cida, sem c | carrossel | [2026-12-30](https://www.instagram.com/p/Dhkwtpzjdc2/) | — nao  | — nao  | — nao  |
 | novelinha-moedete-ep3-carrossel Carrossel da novelinha da Moedete, episó | carrossel | [2026-12-29](https://www.instagram.com/p/DhjNn_PjRYR/) | — nao  | — nao  | — nao  |
@@ -104,7 +105,7 @@ Atualizado 31/12 08:05. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-09-06 Taxa não é juros | reel | [2026-12-09](https://www.instagram.com/reel/DguNVVyK-PY/) | —   | —   | —   |
 | 2026-12-08-20 Carrossel: 14% x 4,55% ao ano | carrossel | [2026-12-08](https://www.instagram.com/p/DgtI-5jgX3w/) | —   | —   | —   |
 | 2026-12-08-16 14% x 4,55% ao ano | reel | [2026-12-08](https://www.instagram.com/reel/DgstKedM-1x/) | —   | —   | —   |
-| 2026-12-08-13 Oferta detalhe [600000] | imagem | [2026-12-08](https://www.instagram.com/p/DgsVKYcHLoT/) | —   | —   | —   |
+| 2026-12-08-13 Oferta detalhe [600000] | imagem | [2026-12-08](https://www.instagram.com/p/DgsVKYcHLoT/) | 📥 rascunho 2026-12-31 | —   | —   |
 | 2026-12-08-11 Estático: Financiar não é alavanca | imagem | [2026-12-08](https://www.instagram.com/p/DgsK4ZkkSvf/) | 📥 rascunho 2026-12-30 | —   | —   |
 | 2026-12-08-06 Financiar não é alavanca | reel | [2026-12-08](https://www.instagram.com/reel/DgrohM9sACF/) | 📥 rascunho 2026-12-30 | —   | —   |
 | 2026-12-07-20 Estático: 35 anos pagando | imagem | [2026-12-07](https://www.instagram.com/p/DgqkBMyj_hW/) | 📥 rascunho 2026-12-29 | —   | —   |

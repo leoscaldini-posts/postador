@@ -3263,7 +3263,12 @@
   "fb_link": "https://www.facebook.com/164943927543787_2216958722534293",
   "pp_tentativas": 1,
   "pp_erro": "{\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Não foi possível obter a mídia deste URI: https://plane-once-ddr-speech.trycloudflare.com/01.jpg.Verifique a seção de limitações no nosso documento de desenvolvimento para mais informações: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating\",\"error_user_title\":\"Falha ao",
-  "pp_status": "erro"
+  "pp_status": "erro",
+  "tt_historico": "2026-12-31",
+  "tt_status": "rascunho",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7725475381654734849",
+  "tt_em": "2026-12-31T11:30:28-03:00"
  },
  {
   "id": "removido-v075-c01",
@@ -11153,7 +11158,10 @@
    "slides/historinha-reveillon/13.jpg"
   ],
   "legenda": "\"E esse ano o Rafa paga a rodada? Brincadeira, ele nunca paga.\"\n\nTodo Réveillon era a mesma piada. A turma ria, o Rafa pagava só a própria água e ficava no canto olhando o mar. Os amigos mostravam as fotos da viagem do ano. Pelas costas, cochichavam: \"ele deve estar devendo, nunca viaja, nunca troca de carro\".\n\nNinguém sabia o que era aquele boleto que ele pagava todo mês.\n\nEra a parcela de uma carta de crédito, paga com o salário de vendedor. Contemplado, ele comprou uma kitnet e alugou. O aluguel ajudou a pagar a próxima.\n\nRéveillon de 2026, mesma praia. \"E aí, Rafa, esse ano vai pagar a rodada?\"\n\n\"A rodada de todo mundo. A noite toda.\"\n\nEle não era pão-duro. Ele só pagava a parcela antes da rodada.\n\nE você: viaja todo ano ou investe? Qual dos dois você é?\n\nSe você é da minoria que leu até aqui: comente MÁQUINA que eu te mando no direct 1h30 de aula gratuita sobre como comprar imóveis para alugar com carta de crédito.\n\nHistória ilustrativa.",
-  "status": "pendente"
+  "status": "publicado",
+  "post_id": "18012073037789568",
+  "link": "https://www.instagram.com/p/DhncfoujeMb/",
+  "publicado_em": "2026-12-31T11:30:12-03:00"
  },
  {
   "id": "removido-v054-c21",
