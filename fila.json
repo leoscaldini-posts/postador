@@ -3183,7 +3183,12 @@
   "fb_link": "https://www.facebook.com/164943927543787_2216863129210519",
   "pp_tentativas": 1,
   "pp_erro": "{\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Não foi possível obter a mídia deste URI: https://houses-grande-hour-mountain.trycloudflare.com/01.jpg.Verifique a seção de limitações no nosso documento de desenvolvimento para mais informações: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating\",\"error_user_title\":\"Fa",
-  "pp_status": "erro"
+  "pp_status": "erro",
+  "tt_historico": "2026-12-30",
+  "tt_status": "rascunho",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7725272872130660359",
+  "tt_em": "2026-12-30T22:26:47-03:00"
  },
  {
   "id": "2026-12-06-t2130",
@@ -6649,7 +6654,14 @@
   "tt_em": "2026-12-16T22:26:21-03:00",
   "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7539138890998321152/",
   "li_id": "urn:li:share:7539138890998321152",
-  "li_em": "2026-12-16T22:26:22-03:00"
+  "li_em": "2026-12-16T22:26:22-03:00",
+  "pp_status": "publicado",
+  "pp_post_id": "18108563873552078",
+  "pp_link": "https://www.instagram.com/p/DhmDAtnPP_D/",
+  "pp_em": "2026-12-30T22:28:18-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122235250814875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122235250814875869"
  },
  {
   "id": "removido-ouro-2026-12-16-t2130",
