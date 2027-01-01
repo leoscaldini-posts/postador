@@ -3410,7 +3410,12 @@
   "pp_em": "2026-12-22T16:19:35-03:00",
   "pp_fb_status": "publicado",
   "pp_fb_post_id": "1046181147827600",
-  "pp_fb_link": "https://www.facebook.com/reel/1046181147827600"
+  "pp_fb_link": "https://www.facebook.com/reel/1046181147827600",
+  "tt_historico": "2026-12-31",
+  "tt_status": "rascunho",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7725644475258931218",
+  "tt_em": "2026-12-31T22:29:12-03:00"
  },
  {
   "id": "removido-v077-c01",
@@ -6923,7 +6928,14 @@
   "tt_em": "2026-12-17T22:27:17-03:00",
   "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539501527971880960/",
   "li_id": "urn:li:ugcPost:7539501527971880960",
-  "li_em": "2026-12-17T22:27:21-03:00"
+  "li_em": "2026-12-17T22:27:21-03:00",
+  "pp_status": "publicado",
+  "pp_post_id": "18124120916607918",
+  "pp_link": "https://www.instagram.com/p/Dhon-uspor0/",
+  "pp_em": "2026-12-31T22:29:49-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122235387152875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122235387152875869"
  },
  {
   "id": "removido-v027-c04",

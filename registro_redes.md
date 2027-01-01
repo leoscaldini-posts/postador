@@ -1,6 +1,6 @@
 # Registro por rede
 
-Atualizado 31/12 20:23. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **21** (2 por dia → ~11 dias)
+Atualizado 31/12 22:29. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **20** (2 por dia → ~10 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
@@ -105,7 +105,7 @@ Atualizado 31/12 20:23. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-10-11 Carrossel: Lance não é custo | carrossel | [2026-12-10](https://www.instagram.com/p/DgxUnkQCZLm/) | —   | —   | —   |
 | 2026-12-09-06 Taxa não é juros | reel | [2026-12-09](https://www.instagram.com/reel/DguNVVyK-PY/) | —   | —   | —   |
 | 2026-12-08-20 Carrossel: 14% x 4,55% ao ano | carrossel | [2026-12-08](https://www.instagram.com/p/DgtI-5jgX3w/) | —   | —   | —   |
-| 2026-12-08-16 14% x 4,55% ao ano | reel | [2026-12-08](https://www.instagram.com/reel/DgstKedM-1x/) | —   | —   | —   |
+| 2026-12-08-16 14% x 4,55% ao ano | reel | [2026-12-08](https://www.instagram.com/reel/DgstKedM-1x/) | 📥 rascunho 2026-12-31 | —   | —   |
 | 2026-12-08-13 Oferta detalhe [600000] | imagem | [2026-12-08](https://www.instagram.com/p/DgsVKYcHLoT/) | 📥 rascunho 2026-12-31 | —   | —   |
 | 2026-12-08-11 Estático: Financiar não é alavanca | imagem | [2026-12-08](https://www.instagram.com/p/DgsK4ZkkSvf/) | 📥 rascunho 2026-12-30 | —   | —   |
 | 2026-12-08-06 Financiar não é alavanca | reel | [2026-12-08](https://www.instagram.com/reel/DgrohM9sACF/) | 📥 rascunho 2026-12-30 | —   | —   |
