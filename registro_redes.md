@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 01/01 06:56. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **20** (2 por dia → ~10 dias)
+Atualizado 01/01 15:22. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **19** (2 por dia → ~10 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| historinha-heranca Historinha a herança do avô, sem capa (M | carrossel | [2027-01-01](https://www.instagram.com/p/Dhqb3p3Ds56/) | — nao  | — nao  | — nao  |
 | 2027-01-01-06 Lance fixo: 10x mais chance | reel | [2026-12-31](https://www.instagram.com/reel/DhoCNCth8o_/) | 📥 rascunho 2026-12-31 | ✅ [2026-12-31](https://www.linkedin.com/feed/update/urn:li:ugcPost:7544492939654328320/) | ✅ [2026-12-31](https://youtube.com/shorts/NeOuJQcJ0AY) |
 | historinha-reveillon Historinha a rodada do Réveillon, sem ca | carrossel | [2026-12-31](https://www.instagram.com/p/DhncfoujeMb/) | — nao  | — nao  | — nao  |
 | 2026-12-30-06 O negócio é exponencial | reel | [2026-12-30](https://www.instagram.com/reel/DhlYi3YhF9b/) | 📥 rascunho 2026-12-30 | ✅ [2026-12-30](https://www.linkedin.com/feed/update/urn:li:ugcPost:7544119814772985856/) | ✅ [2026-12-30](https://youtube.com/shorts/_uWv8AderlI) |
@@ -104,7 +105,7 @@ Atualizado 01/01 06:56. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-10-13 Oferta detalhe [650000] | imagem | [2026-12-10](https://www.instagram.com/p/Dgxe8OiD1Y3/) | —   | —   | —   |
 | 2026-12-10-11 Carrossel: Lance não é custo | carrossel | [2026-12-10](https://www.instagram.com/p/DgxUnkQCZLm/) | —   | —   | —   |
 | 2026-12-09-06 Taxa não é juros | reel | [2026-12-09](https://www.instagram.com/reel/DguNVVyK-PY/) | —   | —   | —   |
-| 2026-12-08-20 Carrossel: 14% x 4,55% ao ano | carrossel | [2026-12-08](https://www.instagram.com/p/DgtI-5jgX3w/) | —   | —   | —   |
+| 2026-12-08-20 Carrossel: 14% x 4,55% ao ano | carrossel | [2026-12-08](https://www.instagram.com/p/DgtI-5jgX3w/) | 📥 rascunho 2027-01-01 | —   | —   |
 | 2026-12-08-16 14% x 4,55% ao ano | reel | [2026-12-08](https://www.instagram.com/reel/DgstKedM-1x/) | 📥 rascunho 2026-12-31 | —   | —   |
 | 2026-12-08-13 Oferta detalhe [600000] | imagem | [2026-12-08](https://www.instagram.com/p/DgsVKYcHLoT/) | 📥 rascunho 2026-12-31 | —   | —   |
 | 2026-12-08-11 Estático: Financiar não é alavanca | imagem | [2026-12-08](https://www.instagram.com/p/DgsK4ZkkSvf/) | 📥 rascunho 2026-12-30 | —   | —   |

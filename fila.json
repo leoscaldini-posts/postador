@@ -3553,7 +3553,12 @@
   "pp_em": "2026-12-22T22:32:44-03:00",
   "pp_fb_status": "publicado",
   "pp_fb_post_id": "677009262158621_122234061962875869",
-  "pp_fb_link": "https://www.facebook.com/677009262158621_122234061962875869"
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122234061962875869",
+  "tt_historico": "2027-01-01",
+  "tt_status": "rascunho",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7725906235899496449",
+  "tt_em": "2027-01-01T15:22:52-03:00"
  },
  {
   "id": "removido-v079-c01",
@@ -7005,7 +7010,20 @@
   "li_em": "2026-12-18T08:01:36-03:00",
   "yt_link": "https://youtube.com/shorts/KO76xVJOc1A",
   "yt_id": "KO76xVJOc1A",
-  "yt_em": "2026-12-18T08:01:38-03:00"
+  "yt_em": "2026-12-18T08:01:38-03:00",
+  "pp_musica": {
+   "audio_id": "617195401283615",
+   "titulo": "Catch The Spirit (Instrumental)",
+   "artista": "Global Genius",
+   "busca": "success"
+  },
+  "pp_status": "publicado",
+  "pp_post_id": "18103358303661737",
+  "pp_link": "https://www.instagram.com/reel/Dhqb8jRCmHS/",
+  "pp_em": "2027-01-01T15:23:36-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "2483478568849039",
+  "pp_fb_link": "https://www.facebook.com/reel/2483478568849039"
  },
  {
   "id": "removido-v028-c04",
@@ -11451,7 +11469,10 @@
    "slides/historinha-heranca/13.jpg"
   ],
   "legenda": "\"O vô sempre gostou mais de você, Lucas.\"\n\nNa leitura do testamento, o Bruno nem esperou o advogado terminar. Mas o papel era claro: R$ 100 mil para cada neto. Partes iguais.\n\nEle não acreditou. No almoço de domingo, cochichava com a avó: \"aposto que ele levou mais por fora\".\n\nOs anos passaram. O Bruno deixou os R$ 100 mil na poupança. O Lucas continuou indo trabalhar de ônibus, de uniforme, e virou piada: \"tá guardando o dinheiro do vô debaixo do colchão?\"\n\nNinguém sabia que ele tinha usado o dinheiro como lance numa carta de crédito. Contemplado, comprou um apartamento e alugou. O aluguel ajudou a pagar o segundo.\n\nAté que o Bruno descobriu. \"Dois imóveis alugados? Eu sabia! O vô deu mais pra você!\"\n\nA avó colocou uma pasta velha na mesa: \"Ninguém deu nada a mais. O teu avô fez igual em 1985. Esta casa aqui era o primeiro imóvel de aluguel dele.\"\n\nA herança foi igual. O que cada um fez com ela, não.\n\nE você: deixava os R$ 100 mil na poupança ou colocava num imóvel para alugar?\n\nSe você é da minoria que leu até aqui: comente MÁQUINA que eu te mando no direct 1h30 de aula gratuita sobre como comprar imóveis para alugar com carta de crédito.\n\nHistória ilustrativa.",
-  "status": "pendente"
+  "status": "publicado",
+  "post_id": "18174487678487480",
+  "link": "https://www.instagram.com/p/Dhqb3p3Ds56/",
+  "publicado_em": "2027-01-01T15:22:35-03:00"
  },
  {
   "id": "2027-01-01-13",
