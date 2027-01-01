@@ -7105,7 +7105,14 @@
   "tt_em": "2026-12-18T12:05:34-03:00",
   "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539707449239396352/",
   "li_id": "urn:li:ugcPost:7539707449239396352",
-  "li_em": "2026-12-18T12:05:37-03:00"
+  "li_em": "2026-12-18T12:05:37-03:00",
+  "pp_status": "publicado",
+  "pp_post_id": "18124480520110404",
+  "pp_link": "https://www.instagram.com/p/DhquLOAsuFC/",
+  "pp_em": "2027-01-01T18:02:24-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "677009262158621_122235513740875869",
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122235513740875869"
  },
  {
   "id": "2026-12-18-13",
@@ -11538,11 +11545,35 @@
    "videos/gancho/2027-01-01-ganhar-100-mil-novo.mp4"
   ],
   "legenda": "Você que quer R$ 100 mil por mês de renda com imóvel...\n\nQuer R$ 100 mil por mês? Você vai precisar de 10 imóveis desses.\n\nUm imóvel de R$ 1,1 milhão alugado por temporada no Airbnb rende cerca de R$ 11 mil. E o imóvel que vale R$ 500 mil hoje vai valer quase R$ 1,2 milhão em 18 anos. Por isso preciso saber sua meta: quanto quer ganhar e quanto quer deixar pra sua família.\n\nPra quem você quer deixar esse patrimônio? Comenta aqui.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
-  "status": "pendente",
+  "status": "publicado",
   "origem": "aula7-liberdade-02.json",
   "tese": "aluguel_temporada",
   "quando_original": "2027-01-03T16:00:00-03:00",
-  "arquivo_original": "videos/v2/aula7-liberdade/02-Pra-ganhar-100-mil-por-mes.mp4"
+  "arquivo_original": "videos/v2/aula7-liberdade/02-Pra-ganhar-100-mil-por-mes.mp4",
+  "musica": {
+   "audio_id": "1945352069623138",
+   "titulo": "Drift Away",
+   "artista": "Giulio Cercato",
+   "busca": "business"
+  },
+  "post_id": "18021838799968968",
+  "link": "https://www.instagram.com/reel/Dhqt58QtWXf/",
+  "fb_status": "publicado",
+  "publicado_em": "2027-01-01T18:00:46-03:00",
+  "tt_status": "rascunho",
+  "li_status": "publicado",
+  "yt_status": "publicado",
+  "fb_post_id": "1195865629595791",
+  "fb_link": "https://www.facebook.com/reel/1195865629595791",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "v_inbox_file~v2.7725947166539155508",
+  "tt_em": "2027-01-01T18:01:32-03:00",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7544870528155680769/",
+  "li_id": "urn:li:ugcPost:7544870528155680769",
+  "li_em": "2027-01-01T18:01:51-03:00",
+  "yt_link": "https://youtube.com/shorts/JrjBf19KvWs",
+  "yt_id": "JrjBf19KvWs",
+  "yt_em": "2027-01-01T18:01:53-03:00"
  },
  {
   "id": "2027-01-03-20",

@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 01/01 15:22. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **19** (2 por dia → ~10 dias)
+Atualizado 01/01 18:01. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **19** (2 por dia → ~10 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| 2027-01-03-16 Pra ganhar R$ 100 mil por mês | reel | [2027-01-01](https://www.instagram.com/reel/Dhqt58QtWXf/) | 📥 rascunho 2027-01-01 | ✅ [2027-01-01](https://www.linkedin.com/feed/update/urn:li:ugcPost:7544870528155680769/) | ✅ [2027-01-01](https://youtube.com/shorts/JrjBf19KvWs) |
 | historinha-heranca Historinha a herança do avô, sem capa (M | carrossel | [2027-01-01](https://www.instagram.com/p/Dhqb3p3Ds56/) | — nao  | — nao  | — nao  |
 | 2027-01-01-06 Lance fixo: 10x mais chance | reel | [2026-12-31](https://www.instagram.com/reel/DhoCNCth8o_/) | 📥 rascunho 2026-12-31 | ✅ [2026-12-31](https://www.linkedin.com/feed/update/urn:li:ugcPost:7544492939654328320/) | ✅ [2026-12-31](https://youtube.com/shorts/NeOuJQcJ0AY) |
 | historinha-reveillon Historinha a rodada do Réveillon, sem ca | carrossel | [2026-12-31](https://www.instagram.com/p/DhncfoujeMb/) | — nao  | — nao  | — nao  |
