@@ -12525,13 +12525,14 @@
   "tipo": "reel",
   "titulo": "Não é só a taxinha",
   "arquivos": [
-   "videos/v2/aula2-maquina-tc/08-922-mil-x-2-milhoes-TELA-CHEIA.mp4"
+   "videos/gancho/2027-01-07-922-mil-x-2-milhoes-novo.mp4"
   ],
   "legenda": "Você que quer um imóvel de R$ 500 mil e acha que consórcio é só taxa...\n\nConsórcio não é só aquela taxinha que o pessoal fala por aí. E eu vou ser transparente com você.\n\nAlém da taxa de administração, tem as correções. Colocando tudo na conta, um consórcio de R$ 500 mil custa no final R$ 922 mil.\n\nE o financiamento do mesmo valor? Na SAC, R$ 1,5 milhão. Na Price, R$ 2,13 milhões.\n\nSe fosse o seu dinheiro, qual desses três você escolheria? Comenta aqui.\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
   "status": "pendente",
   "origem": "r2/aula2-maquina-08.json",
   "tese": "sair_aluguel",
-  "quando_original": "2027-01-09T06:00:00-03:00"
+  "quando_original": "2027-01-09T06:00:00-03:00",
+  "arquivo_original": "videos/v2/aula2-maquina-tc/08-922-mil-x-2-milhoes-TELA-CHEIA.mp4"
  },
  {
   "id": "2027-01-09-11",
@@ -12600,13 +12601,14 @@
   "tipo": "reel",
   "titulo": "Por que não financiar",
   "arquivos": [
-   "videos/v2/aula3-financiar-tc/01-Por-que-nao-financiar-TELA-CHEIA.mp4"
+   "videos/gancho/2027-01-08-por-que-nao-financiar-novo.mp4"
   ],
   "legenda": "Você que paga aluguel e não tem R$ 100 mil de entrada...\n\nA maioria não tem R$ 100 mil parado na conta. E é isso que o banco pede só pra começar.\n\nEntrada de 20% já é uma barreira enorme. Depois vem a parcela alta e um custo total absurdamente maior.\n\nE tem a regra dos 30%: a parcela não pode passar disso da sua renda. Se a taxa sobe, o seu poder de compra cai, você acessa menos crédito e conquista um patrimônio menor.\n\nVocê já simulou um financiamento e se assustou com o custo total?\n\n#imoveis #consorcio #investimentoimobiliario #rendapassiva #educacaofinanceira",
   "status": "pendente",
   "origem": "r2/aula3-financiar-01.json",
   "tese": "sair_aluguel",
-  "quando_original": "2027-01-10T06:00:00-03:00"
+  "quando_original": "2027-01-10T06:00:00-03:00",
+  "arquivo_original": "videos/v2/aula3-financiar-tc/01-Por-que-nao-financiar-TELA-CHEIA.mp4"
  },
  {
   "id": "2027-01-10-11",
