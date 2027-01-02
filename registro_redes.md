@@ -1,9 +1,10 @@
 # Registro por rede
 
-Atualizado 02/01 03:48. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **18** (2 por dia → ~9 dias)
+Atualizado 02/01 10:43. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **17** (2 por dia → ~9 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
+| historinha-metalurgico Historinha o metalúrgico demitido, sem c | carrossel | [2027-01-02](https://www.instagram.com/p/DhsgsBWjeMV/) | — nao  | — nao  | — nao  |
 | 2027-01-03-16 Pra ganhar R$ 100 mil por mês | reel | [2027-01-01](https://www.instagram.com/reel/Dhqt58QtWXf/) | 📥 rascunho 2027-01-01 | ✅ [2027-01-01](https://www.linkedin.com/feed/update/urn:li:ugcPost:7544870528155680769/) | ✅ [2027-01-01](https://youtube.com/shorts/JrjBf19KvWs) |
 | historinha-heranca Historinha a herança do avô, sem capa (M | carrossel | [2027-01-01](https://www.instagram.com/p/Dhqb3p3Ds56/) | — nao  | — nao  | — nao  |
 | 2027-01-01-06 Lance fixo: 10x mais chance | reel | [2026-12-31](https://www.instagram.com/reel/DhoCNCth8o_/) | 📥 rascunho 2026-12-31 | ✅ [2026-12-31](https://www.linkedin.com/feed/update/urn:li:ugcPost:7544492939654328320/) | ✅ [2026-12-31](https://youtube.com/shorts/NeOuJQcJ0AY) |
@@ -104,7 +105,7 @@ Atualizado 02/01 03:48. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-10-20 Carrossel: Lance fixo | carrossel | [2026-12-10](https://www.instagram.com/p/DgySXqYjHVb/) | —   | —   | —   |
 | 2026-12-10-16 Lance fixo | reel | [2026-12-10](https://www.instagram.com/reel/Dgx2y1qMKXy/) | —   | —   | —   |
 | 2026-12-10-13 Oferta detalhe [650000] | imagem | [2026-12-10](https://www.instagram.com/p/Dgxe8OiD1Y3/) | —   | —   | —   |
-| 2026-12-10-11 Carrossel: Lance não é custo | carrossel | [2026-12-10](https://www.instagram.com/p/DgxUnkQCZLm/) | —   | —   | —   |
+| 2026-12-10-11 Carrossel: Lance não é custo | carrossel | [2026-12-10](https://www.instagram.com/p/DgxUnkQCZLm/) | 📥 rascunho 2027-01-02 | —   | —   |
 | 2026-12-09-06 Taxa não é juros | reel | [2026-12-09](https://www.instagram.com/reel/DguNVVyK-PY/) | 📥 rascunho 2027-01-01 | —   | —   |
 | 2026-12-08-20 Carrossel: 14% x 4,55% ao ano | carrossel | [2026-12-08](https://www.instagram.com/p/DgtI-5jgX3w/) | 📥 rascunho 2027-01-01 | —   | —   |
 | 2026-12-08-16 14% x 4,55% ao ano | reel | [2026-12-08](https://www.instagram.com/reel/DgstKedM-1x/) | 📥 rascunho 2026-12-31 | —   | —   |

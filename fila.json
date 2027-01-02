@@ -4189,7 +4189,12 @@
   "pp_em": "2026-12-24T12:15:48-03:00",
   "pp_fb_status": "publicado",
   "pp_fb_post_id": "677009262158621_122234324660875869",
-  "pp_fb_link": "https://www.facebook.com/677009262158621_122234324660875869"
+  "pp_fb_link": "https://www.facebook.com/677009262158621_122234324660875869",
+  "tt_historico": "2027-01-02",
+  "tt_status": "rascunho",
+  "tt_link": "caixa de entrada do app TikTok",
+  "tt_id": "p_inbox_url~v2.7726205168802580486",
+  "tt_em": "2027-01-02T10:43:26-03:00"
  },
  {
   "id": "removido-ouro-2026-12-10-t1230",
@@ -7331,7 +7336,20 @@
   "li_em": "2026-12-19T07:53:41-03:00",
   "yt_link": "https://youtube.com/shorts/BTn8Y11hpSM",
   "yt_id": "BTn8Y11hpSM",
-  "yt_em": "2026-12-19T07:53:44-03:00"
+  "yt_em": "2026-12-19T07:53:44-03:00",
+  "pp_musica": {
+   "audio_id": "1323883291847383",
+   "titulo": "Gunaah (Instrumental)",
+   "artista": "Derawat",
+   "busca": "success"
+  },
+  "pp_status": "publicado",
+  "pp_post_id": "18176498425468814",
+  "pp_link": "https://www.instagram.com/reel/DhsgwdqAuTk/",
+  "pp_em": "2027-01-02T10:44:04-03:00",
+  "pp_fb_status": "publicado",
+  "pp_fb_post_id": "2103977043636793",
+  "pp_fb_link": "https://www.facebook.com/reel/2103977043636793"
  },
  {
   "id": "removido-ouro-2026-12-19-t0700",
@@ -11678,7 +11696,10 @@
    "slides/historinha-metalurgico/13.jpg"
   ],
   "legenda": "\"Arlindo, você tem 58. Ano que vem a empresa vai te desligar.\"\n\nDias depois, o filho dele achou um papel na gaveta: carta de crédito, parcela 96. Correu contar para a mãe: \"O pai pegou empréstimo e não contou pra ninguém.\"\n\nMas a história começou 13 anos antes, no balcão de uma farmácia. O Arlindo viu o próprio pai contando moeda para comprar remédio.\n\nNo dia seguinte, ainda empregado, entrou numa carta de crédito com parte do salário. Contemplado, comprou o primeiro imóvel e alugou. O aluguel ajudou a pagar o segundo. E o terceiro.\n\nÚltimo dia na fábrica. \"Sinto muito, Arlindo. Vai sentir falta do salário?\"\n\nO celular vibrou. Pix de aluguel. Vibrou de novo. E de novo.\n\n\"Pai... aquilo não era dívida?\"\n\n\"Era o meu INSS.\"\n\nA empresa demitiu o Arlindo. Os inquilinos não.\n\nE você: vai contar só com o INSS ou vai construir o seu?\n\nSe você é da minoria que leu até aqui: comente MÁQUINA que eu te mando no direct 1h30 de aula gratuita sobre como comprar imóveis para alugar com carta de crédito.\n\nHistória ilustrativa.",
-  "status": "pendente"
+  "status": "publicado",
+  "post_id": "18172365091421751",
+  "link": "https://www.instagram.com/p/DhsgsBWjeMV/",
+  "publicado_em": "2027-01-02T10:43:09-03:00"
  },
  {
   "id": "2027-01-02-11",
