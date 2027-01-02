@@ -1,6 +1,6 @@
 # Registro por rede
 
-Atualizado 01/01 20:56. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **19** (2 por dia → ~10 dias)
+Atualizado 01/01 23:59. TikTok: modo **rascunho** · histórico que falta subir no TikTok: **18** (2 por dia → ~9 dias)
 
 | Conteúdo | Tipo | Instagram | TikTok | LinkedIn | YouTube |
 |---|---|---|---|---|---|
@@ -105,7 +105,7 @@ Atualizado 01/01 20:56. TikTok: modo **rascunho** · histórico que falta subir 
 | 2026-12-10-16 Lance fixo | reel | [2026-12-10](https://www.instagram.com/reel/Dgx2y1qMKXy/) | —   | —   | —   |
 | 2026-12-10-13 Oferta detalhe [650000] | imagem | [2026-12-10](https://www.instagram.com/p/Dgxe8OiD1Y3/) | —   | —   | —   |
 | 2026-12-10-11 Carrossel: Lance não é custo | carrossel | [2026-12-10](https://www.instagram.com/p/DgxUnkQCZLm/) | —   | —   | —   |
-| 2026-12-09-06 Taxa não é juros | reel | [2026-12-09](https://www.instagram.com/reel/DguNVVyK-PY/) | —   | —   | —   |
+| 2026-12-09-06 Taxa não é juros | reel | [2026-12-09](https://www.instagram.com/reel/DguNVVyK-PY/) | 📥 rascunho 2027-01-01 | —   | —   |
 | 2026-12-08-20 Carrossel: 14% x 4,55% ao ano | carrossel | [2026-12-08](https://www.instagram.com/p/DgtI-5jgX3w/) | 📥 rascunho 2027-01-01 | —   | —   |
 | 2026-12-08-16 14% x 4,55% ao ano | reel | [2026-12-08](https://www.instagram.com/reel/DgstKedM-1x/) | 📥 rascunho 2026-12-31 | —   | —   |
 | 2026-12-08-13 Oferta detalhe [600000] | imagem | [2026-12-08](https://www.instagram.com/p/DgsVKYcHLoT/) | 📥 rascunho 2026-12-31 | —   | —   |
